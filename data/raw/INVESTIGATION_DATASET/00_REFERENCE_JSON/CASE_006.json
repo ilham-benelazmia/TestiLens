@@ -1,0 +1,145 @@
+{
+  "facts": {
+    "case_id": "CASE_006",
+    "title": "L'Invité qui n'a pas signé",
+    "category": "Homicides et décès suspects",
+    "fictional": true,
+    "date": "18 mai 2025",
+    "site": "Domaine des Cyprès",
+    "street": "passage des Verriers",
+    "victim_or_subject": "Samir Idrissi",
+    "lead_person": "Maya Lahlou",
+    "incident": "décès après une réunion professionnelle",
+    "timeline_fact": "la réunion s'est terminée à 18 h 50",
+    "evidence_fact": "une feuille de présence comporte une signature ajoutée au stylo violet",
+    "reserve_fact": "la caméra du hall présente une interruption de sept minutes",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "18 h 50",
+    "time_following": "19 h 04",
+    "time_later": "19 h 21",
+    "reference_event_id": "EV-006",
+    "source_premise_from_previous_version": "Un entrepreneur meurt après une réunion dans un chalet. Le livre des visiteurs ne comporte aucune signature pour la dernière personne arrivée. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Chalet des Aiguilles, salon. Le dossier porte notamment sur : Victor Sorel, entrepreneur; découvert à 00 h 25. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "18 h 50",
+      "event": "la réunion s'est terminée à 18 h 50",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "19 h 04",
+      "event": "Dernier échange contextuel documenté entre Samir Idrissi et Maya Lahlou.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "19 h 21",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-006-01",
+      "description": "une feuille de présence comporte une signature ajoutée au stylo violet",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-006-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Omar Tahiri",
+      "role": "voisin de palier",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 18 mai 2025, j'étais à Domaine des Cyprès, côté passage des Verriers. À 18 h 50, j'ai personnellement constaté un élément lié à l'affaire : la réunion s'est terminée à 18 h 50. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin de palier à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 18 mai 2025, j'étais à Domaine des Cyprès, côté passage des Verriers. À 18 h 50, j'ai personnellement constaté un élément lié à l'affaire : la réunion s'est terminée à 18 h 50. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la caméra du hall présente une interruption de sept minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Jade Gharbi",
+      "role": "serveuse de la réception",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Domaine des Cyprès. Le document que j'ai consulté indique : une feuille de présence comporte une signature ajoutée au stylo violet. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Samir Idrissi au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis serveuse de la réception à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Domaine des Cyprès. Le document que j'ai consulté indique : une feuille de présence comporte une signature ajoutée au stylo violet. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Samir Idrissi au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la caméra du hall présente une interruption de sept minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Karim Belkacem",
+      "role": "médecin de garde",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Samir Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 19 h 04, à proximité de Domaine des Cyprès. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis médecin de garde à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Samir Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 19 h 04, à proximité de Domaine des Cyprès. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la caméra du hall présente une interruption de sept minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Sofia El Mansouri",
+      "role": "collègue de la victime",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 18 mai 2025, j'ai enregistré une opération à 19 h 21. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis collègue de la victime à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 18 mai 2025, j'ai enregistré une opération à 19 h 21. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la caméra du hall présente une interruption de sept minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

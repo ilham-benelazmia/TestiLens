@@ -1,0 +1,28 @@
+{
+  "dataset": "INVESTIGATION_DATASET",
+  "version": "2.0",
+  "fictional": true,
+  "case_count": 60,
+  "scenario_pdf_count": 60,
+  "interview_pdf_count": 215,
+  "reference_json_count": 60,
+  "categories": [
+    "Homicides et décès suspects",
+    "Disparitions",
+    "Vols et cambriolages",
+    "Fraudes financières",
+    "Enlèvements et chantage",
+    "Agressions et incidents",
+    "Incendies et sabotages",
+    "Usurpations et secrets d'identité",
+    "Espionnage et fuite d'informations",
+    "Mystères et affaires complexes"
+  ],
+  "interview_distribution": {
+    "3": 20,
+    "4": 15,
+    "2": 10,
+    "5": 15
+  },
+  "validation_note": "Contrôles automatiques effectués. Une validation humaine reste nécessaire avant usage comme benchmark scientifique."
+}

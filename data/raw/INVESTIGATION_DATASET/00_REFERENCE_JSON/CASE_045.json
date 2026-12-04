@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_045",
+    "title": "La Voix empruntée",
+    "category": "Usurpations et secrets d'identité",
+    "fictional": true,
+    "date": "10 septembre 2025",
+    "site": "Port des Brumes",
+    "street": "boulevard des Écoles",
+    "victim_or_subject": "Leïla El Mansouri",
+    "lead_person": "Anas Tazi",
+    "incident": "imitation de la voix d'une dirigeante",
+    "timeline_fact": "deux instructions vocales ont été envoyées au service comptable",
+    "evidence_fact": "les fichiers ont été compressés par deux applications différentes",
+    "reserve_fact": "la dirigeante nie avoir enregistré ces messages",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "11 h 03",
+    "time_following": "11 h 17",
+    "time_later": "11 h 34",
+    "reference_event_id": "EV-045",
+    "source_premise_from_previous_version": "Une personne utilise la voix d'une directrice pour autoriser des dépenses par téléphone. Les employés ne s'accordent pas sur les appels reçus. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Société Novalys, service financier. fraude signalée le 9 juin.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "11 h 03",
+      "event": "deux instructions vocales ont été envoyées au service comptable",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "11 h 17",
+      "event": "Dernier échange contextuel documenté entre Leïla El Mansouri et Anas Tazi.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "11 h 34",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-045-01",
+      "description": "les fichiers ont été compressés par deux applications différentes",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-045-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Inès Chraïbi",
+      "role": "agent d'état civil",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 10 septembre 2025, j'étais à Port des Brumes, côté boulevard des Écoles. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : deux instructions vocales ont été envoyées au service comptable. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent d'état civil à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 10 septembre 2025, j'étais à Port des Brumes, côté boulevard des Écoles. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : deux instructions vocales ont été envoyées au service comptable. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la dirigeante nie avoir enregistré ces messages Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Hicham Kettani",
+      "role": "collègue",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : les fichiers ont été compressés par deux applications différentes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Leïla El Mansouri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis collègue à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : les fichiers ont été compressés par deux applications différentes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Leïla El Mansouri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la dirigeante nie avoir enregistré ces messages Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Nadia Saïdi",
+      "role": "voisine",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Leïla El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 11 h 17, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisine à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Leïla El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 11 h 17, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la dirigeante nie avoir enregistré ces messages Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

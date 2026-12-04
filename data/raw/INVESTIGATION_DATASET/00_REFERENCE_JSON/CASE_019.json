@@ -1,0 +1,101 @@
+{
+  "facts": {
+    "case_id": "CASE_019",
+    "title": "Les Comptes dormants",
+    "category": "Fraudes financières",
+    "fictional": true,
+    "date": "07 juin 2025",
+    "site": "Bureau des Archives",
+    "street": "rue du Belvédère",
+    "victim_or_subject": "Amira Berrada",
+    "lead_person": "Yanis Mouline",
+    "incident": "virements récurrents depuis les comptes d'une association",
+    "timeline_fact": "six transferts de 4 800 euros ont été exécutés le 5 de chaque mois",
+    "evidence_fact": "le bénéficiaire porte un nom proche de celui du prestataire habituel",
+    "reserve_fact": "le mandat de paiement ne comporte pas le second visa prévu",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "16 h 25",
+    "time_following": "16 h 39",
+    "time_later": "16 h 56",
+    "reference_event_id": "EV-019",
+    "source_premise_from_previous_version": "Une association découvre des virements réguliers vers des comptes inactifs. La trésorière affirme que les opérations sont anciennes. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Association Horizon, bureau comptable. Le dossier porte notamment sur : 84 600 € en virements fractionnés. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "16 h 25",
+      "event": "six transferts de 4 800 euros ont été exécutés le 5 de chaque mois",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "16 h 39",
+      "event": "Dernier échange contextuel documenté entre Amira Berrada et Yanis Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "16 h 56",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-019-01",
+      "description": "le bénéficiaire porte un nom proche de celui du prestataire habituel",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-019-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Lina Zerouali",
+      "role": "comptable",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 07 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À 16 h 25, j'ai personnellement constaté un élément lié à l'affaire : six transferts de 4 800 euros ont été exécutés le 5 de chaque mois. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis comptable à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 07 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À 16 h 25, j'ai personnellement constaté un élément lié à l'affaire : six transferts de 4 800 euros ont été exécutés le 5 de chaque mois. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le mandat de paiement ne comporte pas le second visa prévu Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Samir Ouhaddou",
+      "role": "assistante administrative",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : le bénéficiaire porte un nom proche de celui du prestataire habituel. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis assistante administrative à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : le bénéficiaire porte un nom proche de celui du prestataire habituel. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le mandat de paiement ne comporte pas le second visa prévu Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

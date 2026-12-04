@@ -1,0 +1,145 @@
+{
+  "facts": {
+    "case_id": "CASE_022",
+    "title": "La Facture de trop",
+    "category": "Fraudes financières",
+    "fictional": true,
+    "date": "16 septembre 2025",
+    "site": "Clinique des Tilleuls",
+    "street": "passage des Verriers",
+    "victim_or_subject": "Karim Idrissi",
+    "lead_person": "Sofia Lahlou",
+    "incident": "double paiement d'une même prestation",
+    "timeline_fact": "deux factures portent le même numéro mais des dates différentes",
+    "evidence_fact": "le premier paiement a été validé par le service achats",
+    "reserve_fact": "le second a été enregistré depuis un compte utilisateur partagé",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "14 h 08",
+    "time_following": "14 h 22",
+    "time_later": "14 h 39",
+    "reference_event_id": "EV-022",
+    "source_premise_from_previous_version": "Une entreprise paie deux fois une prestation jamais livrée. Le bon de réception comporte une signature d'un salarié absent. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Entrepôt Nordex, service achats. Le dossier porte notamment sur : élément central de l'affaire. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "14 h 08",
+      "event": "deux factures portent le même numéro mais des dates différentes",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "14 h 22",
+      "event": "Dernier échange contextuel documenté entre Karim Idrissi et Sofia Lahlou.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "14 h 39",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-022-01",
+      "description": "le premier paiement a été validé par le service achats",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-022-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Nabil Tahiri",
+      "role": "comptable",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 16 septembre 2025, j'étais à Clinique des Tilleuls, côté passage des Verriers. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : deux factures portent le même numéro mais des dates différentes. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis comptable à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 16 septembre 2025, j'étais à Clinique des Tilleuls, côté passage des Verriers. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : deux factures portent le même numéro mais des dates différentes. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le second a été enregistré depuis un compte utilisateur partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Salma Gharbi",
+      "role": "assistante administrative",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : le premier paiement a été validé par le service achats. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Karim Idrissi au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis assistante administrative à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : le premier paiement a été validé par le service achats. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Karim Idrissi au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le second a été enregistré depuis un compte utilisateur partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Adam Belkacem",
+      "role": "chargé de clientèle bancaire",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Karim Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Clinique des Tilleuls. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis chargé de clientèle bancaire à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Karim Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Clinique des Tilleuls. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le second a été enregistré depuis un compte utilisateur partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Yasmine El Mansouri",
+      "role": "fournisseur",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 16 septembre 2025, j'ai enregistré une opération à 14 h 39. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis fournisseur à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 16 septembre 2025, j'ai enregistré une opération à 14 h 39. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le second a été enregistré depuis un compte utilisateur partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

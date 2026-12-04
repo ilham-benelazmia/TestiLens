@@ -1,0 +1,167 @@
+{
+  "facts": {
+    "case_id": "CASE_048",
+    "title": "Le Portrait de famille",
+    "category": "Usurpations et secrets d'identité",
+    "fictional": true,
+    "date": "19 octobre 2025",
+    "site": "Résidence Alizé",
+    "street": "impasse des Lilas",
+    "victim_or_subject": "Yanis Naciri",
+    "lead_person": "Lina Rami",
+    "incident": "portrait familial révélant une identité inconnue",
+    "timeline_fact": "une photographie datée de 1998 montre une personne absente des archives familiales",
+    "evidence_fact": "le verso porte une inscription au crayon bleu",
+    "reserve_fact": "la date de prise de vue n'a pas été authentifiée",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "09 h 26",
+    "time_following": "09 h 40",
+    "time_later": "09 h 57",
+    "reference_event_id": "EV-048",
+    "source_premise_from_previous_version": "Une famille découvre qu'un portrait présenté comme celui d'un ancêtre représente peut-être une autre personne. Cette découverte menace une succession. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Maison familiale des Aulnes. Le dossier porte notamment sur : portrait daté de 1911. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "09 h 26",
+      "event": "une photographie datée de 1998 montre une personne absente des archives familiales",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "09 h 40",
+      "event": "Dernier échange contextuel documenté entre Yanis Naciri et Lina Rami.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "09 h 57",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-048-01",
+      "description": "le verso porte une inscription au crayon bleu",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-048-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Samir Bennani",
+      "role": "agent d'état civil",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 19 octobre 2025, j'étais à Résidence Alizé, côté impasse des Lilas. À 09 h 26, j'ai personnellement constaté un élément lié à l'affaire : une photographie datée de 1998 montre une personne absente des archives familiales. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent d'état civil à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 19 octobre 2025, j'étais à Résidence Alizé, côté impasse des Lilas. À 09 h 26, j'ai personnellement constaté un élément lié à l'affaire : une photographie datée de 1998 montre une personne absente des archives familiales. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Maya Amrani",
+      "role": "collègue",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : le verso porte une inscription au crayon bleu. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yanis Naciri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis collègue à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : le verso porte une inscription au crayon bleu. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yanis Naciri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Omar Fassi",
+      "role": "voisine",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Yanis Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Résidence Alizé. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisine à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Yanis Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Résidence Alizé. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Jade Berrada",
+      "role": "responsable des admissions",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 19 octobre 2025, j'ai enregistré une opération à 09 h 57. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis responsable des admissions à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 19 octobre 2025, j'ai enregistré une opération à 09 h 57. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_005",
+      "name": "Karim Mouline",
+      "role": "ancien associé",
+      "knowledge_scope": "Constat postérieur et limité; aucune attribution de responsabilité.",
+      "statement": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que la date de prise de vue n'a pas été authentifiée. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis ancien associé à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que la date de prise de vue n'a pas été authentifiée. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

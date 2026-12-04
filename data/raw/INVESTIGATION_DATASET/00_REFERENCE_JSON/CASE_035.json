@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_035",
+    "title": "Le Verre renversé",
+    "category": "Agressions et incidents",
+    "fictional": true,
+    "date": "05 octobre 2025",
+    "site": "Centre Atlas",
+    "street": "rue du Belvédère",
+    "victim_or_subject": "Maya Berrada",
+    "lead_person": "Omar Mouline",
+    "incident": "incident lors d'une réception",
+    "timeline_fact": "un verre s'est brisé à 22 h 16 près de la baie vitrée",
+    "evidence_fact": "le personnel a isolé la zone à 22 h 21",
+    "reserve_fact": "aucun témoin ne confirme avoir vu le verre tomber",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "11 h 03",
+    "time_following": "11 h 17",
+    "time_later": "11 h 34",
+    "reference_event_id": "EV-035",
+    "source_premise_from_previous_version": "Lors d'une réception, un invité affirme avoir été volontairement intoxiqué. Les convives ont échangé leurs verres pendant un jeu. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Hôtel particulier Lormier, salon. Le dossier porte notamment sur : élément central de l'affaire. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "11 h 03",
+      "event": "un verre s'est brisé à 22 h 16 près de la baie vitrée",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "11 h 17",
+      "event": "Dernier échange contextuel documenté entre Maya Berrada et Omar Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "11 h 34",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-035-01",
+      "description": "le personnel a isolé la zone à 22 h 21",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-035-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Jade Zerouali",
+      "role": "personne présente sur place",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 05 octobre 2025, j'étais à Centre Atlas, côté rue du Belvédère. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : un verre s'est brisé à 22 h 16 près de la baie vitrée. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis personne présente sur place à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 05 octobre 2025, j'étais à Centre Atlas, côté rue du Belvédère. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : un verre s'est brisé à 22 h 16 près de la baie vitrée. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucun témoin ne confirme avoir vu le verre tomber Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Karim Ouhaddou",
+      "role": "agent d'accueil",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le personnel a isolé la zone à 22 h 21. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent d'accueil à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le personnel a isolé la zone à 22 h 21. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucun témoin ne confirme avoir vu le verre tomber Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Sofia Alaoui",
+      "role": "secouriste",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Maya Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 11 h 17, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis secouriste à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Maya Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 11 h 17, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucun témoin ne confirme avoir vu le verre tomber Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

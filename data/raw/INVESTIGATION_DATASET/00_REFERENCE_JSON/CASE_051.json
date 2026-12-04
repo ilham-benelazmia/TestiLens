@@ -1,0 +1,101 @@
+{
+  "facts": {
+    "case_id": "CASE_051",
+    "title": "Le Carnet chiffré",
+    "category": "Espionnage et fuite d'informations",
+    "fictional": true,
+    "date": "03 avril 2025",
+    "site": "Entrepôt des Orangers",
+    "street": "rue du Belvédère",
+    "victim_or_subject": "Sofia Berrada",
+    "lead_person": "Nabil Mouline",
+    "incident": "carnet chiffré retrouvé dans une consigne",
+    "timeline_fact": "le carnet contient 14 pages de codes manuscrits",
+    "evidence_fact": "une page a été arrachée proprement",
+    "reserve_fact": "la consigne a été ouverte avec un ticket acheté en espèces",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "07 h 42",
+    "time_following": "07 h 56",
+    "time_later": "08 h 13",
+    "reference_event_id": "EV-051",
+    "source_premise_from_previous_version": "Un carnet contenant des notes codées est découvert dans un train. Trois personnes affirment qu'il leur appartient. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Train régional 812, voiture 3. Le dossier porte notamment sur : carnet noir; remis aux autorités à 19 h 06. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "07 h 42",
+      "event": "le carnet contient 14 pages de codes manuscrits",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "07 h 56",
+      "event": "Dernier échange contextuel documenté entre Sofia Berrada et Nabil Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "08 h 13",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-051-01",
+      "description": "une page a été arrachée proprement",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-051-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Salma Zerouali",
+      "role": "administratrice réseau",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 03 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère. À 07 h 42, j'ai personnellement constaté un élément lié à l'affaire : le carnet contient 14 pages de codes manuscrits. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis administratrice réseau à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 03 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère. À 07 h 42, j'ai personnellement constaté un élément lié à l'affaire : le carnet contient 14 pages de codes manuscrits. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la consigne a été ouverte avec un ticket acheté en espèces Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Adam Ouhaddou",
+      "role": "agent d'accueil",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : une page a été arrachée proprement. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent d'accueil à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : une page a été arrachée proprement. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la consigne a été ouverte avec un ticket acheté en espèces Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

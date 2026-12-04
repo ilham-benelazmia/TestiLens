@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_059",
+    "title": "Le Rendez-vous de personne",
+    "category": "Mystères et affaires complexes",
+    "fictional": true,
+    "date": "27 octobre 2025",
+    "site": "Centre Atlas",
+    "street": "rue du Belvédère",
+    "victim_or_subject": "Amira Berrada",
+    "lead_person": "Yanis Mouline",
+    "incident": "rendez-vous auquel personne ne reconnaît avoir participé",
+    "timeline_fact": "deux agendas mentionnent le même rendez-vous à 15 h",
+    "evidence_fact": "le lieu indiqué était fermé ce jour-là",
+    "reserve_fact": "le message de confirmation a été envoyé depuis un compte collectif",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "16 h 25",
+    "time_following": "16 h 39",
+    "time_later": "16 h 56",
+    "reference_event_id": "EV-059",
+    "source_premise_from_previous_version": "Deux personnes se présentent au même lieu pour rencontrer une personne qui n'existe pas sous le nom indiqué. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Café des Lanternes, table 8. rendez-vous signalé le 11 novembre à 16 h.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "16 h 25",
+      "event": "deux agendas mentionnent le même rendez-vous à 15 h",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "16 h 39",
+      "event": "Dernier échange contextuel documenté entre Amira Berrada et Yanis Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "16 h 56",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-059-01",
+      "description": "le lieu indiqué était fermé ce jour-là",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-059-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Lina Zerouali",
+      "role": "archiviste",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 27 octobre 2025, j'étais à Centre Atlas, côté rue du Belvédère. À 16 h 25, j'ai personnellement constaté un élément lié à l'affaire : deux agendas mentionnent le même rendez-vous à 15 h. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis archiviste à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 27 octobre 2025, j'étais à Centre Atlas, côté rue du Belvédère. À 16 h 25, j'ai personnellement constaté un élément lié à l'affaire : deux agendas mentionnent le même rendez-vous à 15 h. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le message de confirmation a été envoyé depuis un compte collectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Samir Ouhaddou",
+      "role": "photographe",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le lieu indiqué était fermé ce jour-là. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis photographe à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le lieu indiqué était fermé ce jour-là. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le message de confirmation a été envoyé depuis un compte collectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Maya Alaoui",
+      "role": "voisin",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Amira Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 16 h 39, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Amira Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 16 h 39, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le message de confirmation a été envoyé depuis un compte collectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

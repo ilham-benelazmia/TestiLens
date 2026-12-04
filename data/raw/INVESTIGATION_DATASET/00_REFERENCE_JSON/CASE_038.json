@@ -1,0 +1,145 @@
+{
+  "facts": {
+    "case_id": "CASE_038",
+    "title": "Le Feu de la scène",
+    "category": "Incendies et sabotages",
+    "fictional": true,
+    "date": "14 mars 2025",
+    "site": "Maison des Verrières",
+    "street": "passage des Verriers",
+    "victim_or_subject": "Adam Idrissi",
+    "lead_person": "Yasmine Lahlou",
+    "incident": "feu limité aux coulisses d'un théâtre",
+    "timeline_fact": "la première alerte a été donnée à 19 h 06",
+    "evidence_fact": "un projecteur a été déplacé avant l'ouverture des portes",
+    "reserve_fact": "le carnet de régie ne mentionne pas ce déplacement",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "09 h 26",
+    "time_following": "09 h 40",
+    "time_later": "09 h 57",
+    "reference_event_id": "EV-038",
+    "source_premise_from_previous_version": "Un théâtre subit un incendie limité aux coulisses avant une première. Plusieurs accessoires ont été déplacés la veille. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Théâtre du Levant, coulisses. sinistre à 18 h 55.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "09 h 26",
+      "event": "la première alerte a été donnée à 19 h 06",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "09 h 40",
+      "event": "Dernier échange contextuel documenté entre Adam Idrissi et Yasmine Lahlou.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "09 h 57",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-038-01",
+      "description": "un projecteur a été déplacé avant l'ouverture des portes",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-038-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Rachid Tahiri",
+      "role": "gardien de nuit",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 14 mars 2025, j'étais à Maison des Verrières, côté passage des Verriers. À 09 h 26, j'ai personnellement constaté un élément lié à l'affaire : la première alerte a été donnée à 19 h 06. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis gardien de nuit à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 14 mars 2025, j'étais à Maison des Verrières, côté passage des Verriers. À 09 h 26, j'ai personnellement constaté un élément lié à l'affaire : la première alerte a été donnée à 19 h 06. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le carnet de régie ne mentionne pas ce déplacement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Leïla Gharbi",
+      "role": "technicien de maintenance",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : un projecteur a été déplacé avant l'ouverture des portes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Adam Idrissi au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis technicien de maintenance à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : un projecteur a été déplacé avant l'ouverture des portes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Adam Idrissi au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le carnet de régie ne mentionne pas ce déplacement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Anas Belkacem",
+      "role": "voisin du bâtiment",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Adam Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Maison des Verrières. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin du bâtiment à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Adam Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Maison des Verrières. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le carnet de régie ne mentionne pas ce déplacement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Inès El Mansouri",
+      "role": "responsable de production",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 14 mars 2025, j'ai enregistré une opération à 09 h 57. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis responsable de production à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 14 mars 2025, j'ai enregistré une opération à 09 h 57. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le carnet de régie ne mentionne pas ce déplacement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "facts": {
+    "case_id": "CASE_014",
+    "title": "Le Coffre de la chambre 12",
+    "category": "Vols et cambriolages",
+    "fictional": true,
+    "date": "17 mars 2025",
+    "site": "Maison des Verrières",
+    "street": "passage des Verriers",
+    "victim_or_subject": "Anas Idrissi",
+    "lead_person": "Inès Lahlou",
+    "incident": "vol de bijoux dans une chambre d'hôtel",
+    "timeline_fact": "le coffre a été ouvert avec un code valide à 09 h 26",
+    "evidence_fact": "la carte d'accès de service a été utilisée au même étage",
+    "reserve_fact": "aucune trace de forçage n'a été relevée sur la porte",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "22 h 16",
+    "time_following": "22 h 30",
+    "time_later": "22 h 47",
+    "reference_event_id": "EV-014",
+    "source_premise_from_previous_version": "Des bijoux disparaissent d'un coffre d'hôtel sans trace d'effraction. Le code a été changé la veille. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Hôtel des Voyageurs, chambre 1",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "22 h 16",
+      "event": "le coffre a été ouvert avec un code valide à 09 h 26",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "22 h 30",
+      "event": "Dernier échange contextuel documenté entre Anas Idrissi et Inès Lahlou.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "22 h 47",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-014-01",
+      "description": "la carte d'accès de service a été utilisée au même étage",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-014-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Hicham Tahiri",
+      "role": "agent de sécurité",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 17 mars 2025, j'étais à Maison des Verrières, côté passage des Verriers. À 22 h 16, j'ai personnellement constaté un élément lié à l'affaire : le coffre a été ouvert avec un code valide à 09 h 26. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent de sécurité à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 17 mars 2025, j'étais à Maison des Verrières, côté passage des Verriers. À 22 h 16, j'ai personnellement constaté un élément lié à l'affaire : le coffre a été ouvert avec un code valide à 09 h 26. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucune trace de forçage n'a été relevée sur la porte Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Nadia Gharbi",
+      "role": "technicien d'alarme",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : la carte d'accès de service a été utilisée au même étage. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Anas Idrissi au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis technicien d'alarme à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : la carte d'accès de service a été utilisée au même étage. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Anas Idrissi au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucune trace de forçage n'a été relevée sur la porte Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Mehdi Belkacem",
+      "role": "employée de salle",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Anas Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Maison des Verrières. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis employée de salle à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Anas Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Maison des Verrières. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucune trace de forçage n'a été relevée sur la porte Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Amira El Mansouri",
+      "role": "livreur",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 17 mars 2025, j'ai enregistré une opération à 22 h 47. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis livreur à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 17 mars 2025, j'ai enregistré une opération à 22 h 47. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucune trace de forçage n'a été relevée sur la porte Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

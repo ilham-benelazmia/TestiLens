@@ -1,0 +1,167 @@
+{
+  "facts": {
+    "case_id": "CASE_056",
+    "title": "Les Quatre versions",
+    "category": "Mystères et affaires complexes",
+    "fictional": true,
+    "date": "18 juin 2025",
+    "site": "Galerie du Passage",
+    "street": "impasse des Lilas",
+    "victim_or_subject": "Rachid Naciri",
+    "lead_person": "Leïla Rami",
+    "incident": "réunion racontée en quatre versions",
+    "timeline_fact": "quatre participants situent le début de réunion à des heures différentes",
+    "evidence_fact": "le compte rendu officiel a été modifié le lendemain",
+    "reserve_fact": "l'enregistrement audio ne couvre que les onze dernières minutes",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "18 h 50",
+    "time_following": "19 h 04",
+    "time_later": "19 h 21",
+    "reference_event_id": "EV-056",
+    "source_premise_from_previous_version": "Quatre témoins racontent une réunion dont chacun situe le début à une heure différente. Aucun ne semble avoir menti sur le reste. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Maison des Associations, salle",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "18 h 50",
+      "event": "quatre participants situent le début de réunion à des heures différentes",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "19 h 04",
+      "event": "Dernier échange contextuel documenté entre Rachid Naciri et Leïla Rami.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "19 h 21",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-056-01",
+      "description": "le compte rendu officiel a été modifié le lendemain",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-056-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Anas Bennani",
+      "role": "archiviste",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 18 juin 2025, j'étais à Galerie du Passage, côté impasse des Lilas. À 18 h 50, j'ai personnellement constaté un élément lié à l'affaire : quatre participants situent le début de réunion à des heures différentes. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis archiviste à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 18 juin 2025, j'étais à Galerie du Passage, côté impasse des Lilas. À 18 h 50, j'ai personnellement constaté un élément lié à l'affaire : quatre participants situent le début de réunion à des heures différentes. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Inès Amrani",
+      "role": "photographe",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : le compte rendu officiel a été modifié le lendemain. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis photographe à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : le compte rendu officiel a été modifié le lendemain. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Hicham Fassi",
+      "role": "voisin",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Rachid Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 19 h 04, à proximité de Galerie du Passage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Rachid Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 19 h 04, à proximité de Galerie du Passage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Nadia Berrada",
+      "role": "organisatrice de l'événement",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 18 juin 2025, j'ai enregistré une opération à 19 h 21. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis organisatrice de l'événement à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 18 juin 2025, j'ai enregistré une opération à 19 h 21. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_005",
+      "name": "Mehdi Mouline",
+      "role": "technicien",
+      "knowledge_scope": "Constat postérieur et limité; aucune attribution de responsabilité.",
+      "statement": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que l'enregistrement audio ne couvre que les onze dernières minutes. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis technicien à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que l'enregistrement audio ne couvre que les onze dernières minutes. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

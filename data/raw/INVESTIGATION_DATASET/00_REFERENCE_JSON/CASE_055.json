@@ -1,0 +1,101 @@
+{
+  "facts": {
+    "case_id": "CASE_055",
+    "title": "La Lettre de dix ans",
+    "category": "Mystères et affaires complexes",
+    "fictional": true,
+    "date": "15 juin 2025",
+    "site": "Bureau des Archives",
+    "street": "place des Tisserands",
+    "victim_or_subject": "Maya Berrada",
+    "lead_person": "Omar Mouline",
+    "incident": "lettre anonyme décrivant un événement ancien",
+    "timeline_fact": "la lettre mentionne une panne survenue dix ans plus tôt",
+    "evidence_fact": "le papier porte un filigrane produit après la date alléguée",
+    "reserve_fact": "l'enveloppe a été oblitérée dans une autre région",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "11 h 03",
+    "time_following": "11 h 17",
+    "time_later": "11 h 34",
+    "reference_event_id": "EV-055",
+    "source_premise_from_previous_version": "Une lettre anonyme décrit un événement qui ne sera découvert que dix ans plus tard. Plusieurs détails sont exacts, un seul semble impossible. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Archives municipales, boîte 44. Le dossier porte notamment sur : lettre datée du 3 avril, retrouvée dix ans plus tard. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "11 h 03",
+      "event": "la lettre mentionne une panne survenue dix ans plus tôt",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "11 h 17",
+      "event": "Dernier échange contextuel documenté entre Maya Berrada et Omar Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "11 h 34",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-055-01",
+      "description": "le papier porte un filigrane produit après la date alléguée",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-055-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Jade Zerouali",
+      "role": "archiviste",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 15 juin 2025, j'étais à Bureau des Archives, côté place des Tisserands. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : la lettre mentionne une panne survenue dix ans plus tôt. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis archiviste à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 15 juin 2025, j'étais à Bureau des Archives, côté place des Tisserands. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : la lettre mentionne une panne survenue dix ans plus tôt. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enveloppe a été oblitérée dans une autre région Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Karim Ouhaddou",
+      "role": "photographe",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : le papier porte un filigrane produit après la date alléguée. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis photographe à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : le papier porte un filigrane produit après la date alléguée. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enveloppe a été oblitérée dans une autre région Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "facts": {
+    "case_id": "CASE_058",
+    "title": "La Pièce qui manque",
+    "category": "Mystères et affaires complexes",
+    "fictional": true,
+    "date": "24 septembre 2025",
+    "site": "Clinique des Tilleuls",
+    "street": "quai des Brumes",
+    "victim_or_subject": "Adam Idrissi",
+    "lead_person": "Yasmine Lahlou",
+    "incident": "pièce manquante dans un puzzle ancien",
+    "timeline_fact": "le puzzle comporte 499 pièces au lieu de 500",
+    "evidence_fact": "la boîte a été ouverte lors d'une vente en 2016",
+    "reserve_fact": "une pièce de couleur proche a été retrouvée dans un autre lot",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "09 h 26",
+    "time_following": "09 h 40",
+    "time_later": "09 h 57",
+    "reference_event_id": "EV-058",
+    "source_premise_from_previous_version": "Un collectionneur reconstitue un puzzle ancien et découvre qu'une pièce manquante correspond à une photographie disparue. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Appartement de collectionneur, bibliothèque. Le dossier porte notamment sur : puzzle ancien et photographie d'archive. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "09 h 26",
+      "event": "le puzzle comporte 499 pièces au lieu de 500",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "09 h 40",
+      "event": "Dernier échange contextuel documenté entre Adam Idrissi et Yasmine Lahlou.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "09 h 57",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-058-01",
+      "description": "la boîte a été ouverte lors d'une vente en 2016",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-058-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Rachid Tahiri",
+      "role": "archiviste",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 24 septembre 2025, j'étais à Clinique des Tilleuls, côté quai des Brumes. À 09 h 26, j'ai personnellement constaté un élément lié à l'affaire : le puzzle comporte 499 pièces au lieu de 500. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis archiviste à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 24 septembre 2025, j'étais à Clinique des Tilleuls, côté quai des Brumes. À 09 h 26, j'ai personnellement constaté un élément lié à l'affaire : le puzzle comporte 499 pièces au lieu de 500. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "une pièce de couleur proche a été retrouvée dans un autre lot Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Leïla Gharbi",
+      "role": "photographe",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : la boîte a été ouverte lors d'une vente en 2016. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Adam Idrissi au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis photographe à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : la boîte a été ouverte lors d'une vente en 2016. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Adam Idrissi au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "une pièce de couleur proche a été retrouvée dans un autre lot Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Anas Belkacem",
+      "role": "voisin",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Adam Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Clinique des Tilleuls. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Adam Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Clinique des Tilleuls. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "une pièce de couleur proche a été retrouvée dans un autre lot Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Inès El Mansouri",
+      "role": "organisatrice de l'événement",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 24 septembre 2025, j'ai enregistré une opération à 09 h 57. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis organisatrice de l'événement à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 24 septembre 2025, j'ai enregistré une opération à 09 h 57. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "une pièce de couleur proche a été retrouvée dans un autre lot Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

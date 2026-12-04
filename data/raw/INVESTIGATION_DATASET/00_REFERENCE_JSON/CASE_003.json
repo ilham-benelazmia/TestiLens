@@ -1,0 +1,101 @@
+{
+  "facts": {
+    "case_id": "CASE_003",
+    "title": "La Note au dos du miroir",
+    "category": "Homicides et décès suspects",
+    "fictional": true,
+    "date": "09 avril 2025",
+    "site": "Entrepôt des Orangers",
+    "street": "rue du Belvédère",
+    "victim_or_subject": "Inès Berrada",
+    "lead_person": "Hicham Mouline",
+    "incident": "corps découvert dans un bureau fermé",
+    "timeline_fact": "la dernière activité informatique attribuée à la victime date de 19 h 47",
+    "evidence_fact": "la fenêtre était verrouillée de l'intérieur lors de la découverte",
+    "reserve_fact": "le double de la clé n'a pas été retrouvé dans l'armoire",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "19 h 12",
+    "time_following": "19 h 26",
+    "time_later": "19 h 43",
+    "reference_event_id": "EV-003",
+    "source_premise_from_previous_version": "Un professeur est retrouvé sans vie dans son bureau. Une note manuscrite semble annoncer un rendez-vous, mais son heure est contestée. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Institut Saint-Clair, bureau 2B. Le dossier porte notamment sur : Dr Samuel Renaud; découvert à 07 h 05. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "19 h 12",
+      "event": "la dernière activité informatique attribuée à la victime date de 19 h 47",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "19 h 26",
+      "event": "Dernier échange contextuel documenté entre Inès Berrada et Hicham Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "19 h 43",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-003-01",
+      "description": "la fenêtre était verrouillée de l'intérieur lors de la découverte",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-003-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Nadia Zerouali",
+      "role": "voisin de palier",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 09 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : la dernière activité informatique attribuée à la victime date de 19 h 47. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin de palier à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 09 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : la dernière activité informatique attribuée à la victime date de 19 h 47. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Mehdi Ouhaddou",
+      "role": "serveuse de la réception",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : la fenêtre était verrouillée de l'intérieur lors de la découverte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis serveuse de la réception à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : la fenêtre était verrouillée de l'intérieur lors de la découverte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

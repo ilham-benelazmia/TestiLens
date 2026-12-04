@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_025",
+    "title": "Le Message à 03 h 07",
+    "category": "Enlèvements et chantage",
+    "fictional": true,
+    "date": "25 mars 2025",
+    "site": "Hôtel des Arcades",
+    "street": "rue des Forges",
+    "victim_or_subject": "Leïla El Mansouri",
+    "lead_person": "Anas Tazi",
+    "incident": "vidéo de menace reçue à 03 h 07",
+    "timeline_fact": "le fichier a été reçu à 03 h 07 sur une messagerie dédiée",
+    "evidence_fact": "l'horodatage interne du fichier indique 02 h 41",
+    "reserve_fact": "la voix entendue ne permet pas une identification fiable",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "11 h 03",
+    "time_following": "11 h 17",
+    "time_later": "11 h 34",
+    "reference_event_id": "EV-025",
+    "source_premise_from_previous_version": "La famille d'un industriel reçoit une vidéo exigeant un paiement. L'horodatage du fichier ne correspond pas à l'heure de réception. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Maison Delcourt et périphérie. Le dossier porte notamment sur : Émile Delcourt, introuvable; vidéo reçue à 03 h 07. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "11 h 03",
+      "event": "le fichier a été reçu à 03 h 07 sur une messagerie dédiée",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "11 h 17",
+      "event": "Dernier échange contextuel documenté entre Leïla El Mansouri et Anas Tazi.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "11 h 34",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-025-01",
+      "description": "l'horodatage interne du fichier indique 02 h 41",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-025-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Inès Chraïbi",
+      "role": "proche de la personne visée",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 25 mars 2025, j'étais à Hôtel des Arcades, côté rue des Forges. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : le fichier a été reçu à 03 h 07 sur une messagerie dédiée. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis proche de la personne visée à Hôtel des Arcades. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 25 mars 2025, j'étais à Hôtel des Arcades, côté rue des Forges. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : le fichier a été reçu à 03 h 07 sur une messagerie dédiée. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la voix entendue ne permet pas une identification fiable Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Hicham Kettani",
+      "role": "standardiste",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : l'horodatage interne du fichier indique 02 h 41. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Leïla El Mansouri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis standardiste à Hôtel des Arcades. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : l'horodatage interne du fichier indique 02 h 41. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Leïla El Mansouri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la voix entendue ne permet pas une identification fiable Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Nadia Saïdi",
+      "role": "chauffeur",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Leïla El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 11 h 17, à proximité de Hôtel des Arcades. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis chauffeur à Hôtel des Arcades. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Leïla El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 11 h 17, à proximité de Hôtel des Arcades. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la voix entendue ne permet pas une identification fiable Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

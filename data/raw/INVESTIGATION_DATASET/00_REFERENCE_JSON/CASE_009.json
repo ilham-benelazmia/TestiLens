@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_009",
+    "title": "Le Profil désactivé",
+    "category": "Disparitions",
+    "fictional": true,
+    "date": "27 septembre 2025",
+    "site": "Port des Brumes",
+    "street": "rue des Forges",
+    "victim_or_subject": "Salma El Mansouri",
+    "lead_person": "Adam Tazi",
+    "incident": "rupture soudaine des communications",
+    "timeline_fact": "le dernier message envoyé date de mardi à 18 h 12",
+    "evidence_fact": "l'ordinateur personnel est resté connecté au compte local",
+    "reserve_fact": "aucune connexion ultérieure n'apparaît dans les journaux fournis",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "16 h 25",
+    "time_following": "16 h 39",
+    "time_later": "16 h 56",
+    "reference_event_id": "EV-009",
+    "source_premise_from_previous_version": "Une étudiante cesse toute communication après avoir supprimé ses comptes. Ses amis reçoivent des messages programmés après sa disparition. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Résidence universitaire des Érables. Le dossier porte notamment sur : Lina Mercier, étudiante; dernier cours à 16 h 05. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "16 h 25",
+      "event": "le dernier message envoyé date de mardi à 18 h 12",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "16 h 39",
+      "event": "Dernier échange contextuel documenté entre Salma El Mansouri et Adam Tazi.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "16 h 56",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-009-01",
+      "description": "l'ordinateur personnel est resté connecté au compte local",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-009-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Yasmine Chraïbi",
+      "role": "voisine",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 27 septembre 2025, j'étais à Port des Brumes, côté rue des Forges. À 16 h 25, j'ai personnellement constaté un élément lié à l'affaire : le dernier message envoyé date de mardi à 18 h 12. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisine à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 27 septembre 2025, j'étais à Port des Brumes, côté rue des Forges. À 16 h 25, j'ai personnellement constaté un élément lié à l'affaire : le dernier message envoyé date de mardi à 18 h 12. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucune connexion ultérieure n'apparaît dans les journaux fournis Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Rachid Kettani",
+      "role": "agent de gare",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : l'ordinateur personnel est resté connecté au compte local. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent de gare à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : l'ordinateur personnel est resté connecté au compte local. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucune connexion ultérieure n'apparaît dans les journaux fournis Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Leïla Saïdi",
+      "role": "collègue de la personne disparue",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Salma El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 16 h 39, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis collègue de la personne disparue à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Salma El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 16 h 39, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "aucune connexion ultérieure n'apparaît dans les journaux fournis Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

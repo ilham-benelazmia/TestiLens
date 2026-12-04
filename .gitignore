@@ -1,0 +1,43 @@
+# Virtual environments
+testilens/
+venv/
+.venv/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+data/db/*.sqlite
+data/db/*.db
+*.sqlite-journal
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+.~lock.*#
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db

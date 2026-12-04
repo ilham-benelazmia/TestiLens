@@ -1,0 +1,101 @@
+{
+  "facts": {
+    "case_id": "CASE_043",
+    "title": "L'Homme aux trois signatures",
+    "category": "Usurpations et secrets d'identité",
+    "fictional": true,
+    "date": "04 juin 2025",
+    "site": "Bureau des Archives",
+    "street": "rue du Belvédère",
+    "victim_or_subject": "Inès Berrada",
+    "lead_person": "Hicham Mouline",
+    "incident": "un individu associé à trois signatures",
+    "timeline_fact": "trois dossiers utilisent des signatures presque identiques",
+    "evidence_fact": "les dates de naissance déclarées diffèrent de deux jours",
+    "reserve_fact": "les photographies d'identité présentent un même détail d'oreille",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "19 h 12",
+    "time_following": "19 h 26",
+    "time_later": "19 h 43",
+    "reference_event_id": "EV-043",
+    "source_premise_from_previous_version": "Un même individu semble avoir signé trois contrats sous des noms différents. Les photos d'identité sont ressemblantes sans être identiques. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Cabinet immobilier Rivage. Le dossier porte notamment sur : élément central de l'affaire. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "19 h 12",
+      "event": "trois dossiers utilisent des signatures presque identiques",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "19 h 26",
+      "event": "Dernier échange contextuel documenté entre Inès Berrada et Hicham Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "19 h 43",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-043-01",
+      "description": "les dates de naissance déclarées diffèrent de deux jours",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-043-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Nadia Zerouali",
+      "role": "agent d'état civil",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 04 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : trois dossiers utilisent des signatures presque identiques. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent d'état civil à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 04 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : trois dossiers utilisent des signatures presque identiques. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "les photographies d'identité présentent un même détail d'oreille Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Mehdi Ouhaddou",
+      "role": "collègue",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : les dates de naissance déclarées diffèrent de deux jours. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis collègue à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : les dates de naissance déclarées diffèrent de deux jours. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "les photographies d'identité présentent un même détail d'oreille Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

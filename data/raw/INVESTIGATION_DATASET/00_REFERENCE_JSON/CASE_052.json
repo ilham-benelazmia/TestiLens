@@ -1,0 +1,167 @@
+{
+  "facts": {
+    "case_id": "CASE_052",
+    "title": "L'Accès invité",
+    "category": "Espionnage et fuite d'informations",
+    "fictional": true,
+    "date": "06 avril 2025",
+    "site": "Atelier Saint-Clair",
+    "street": "avenue du Parc",
+    "victim_or_subject": "Hicham Naciri",
+    "lead_person": "Nadia Rami",
+    "incident": "visiteur ayant obtenu des informations internes",
+    "timeline_fact": "le visiteur a été enregistré comme invité à 10 h 04",
+    "evidence_fact": "son badge autorisait uniquement le hall et la salle d'attente",
+    "reserve_fact": "une porte secondaire a été ouverte avec un badge non attribué",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "14 h 08",
+    "time_following": "14 h 22",
+    "time_later": "14 h 39",
+    "reference_event_id": "EV-052",
+    "source_premise_from_previous_version": "Un visiteur obtient des informations confidentielles après une réunion ouverte. Le registre mentionne un badge visiteur réutilisé. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Institut de prospective, bâtiment C. incident signalé le 16 février.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "14 h 08",
+      "event": "le visiteur a été enregistré comme invité à 10 h 04",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "14 h 22",
+      "event": "Dernier échange contextuel documenté entre Hicham Naciri et Nadia Rami.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "14 h 39",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-052-01",
+      "description": "son badge autorisait uniquement le hall et la salle d'attente",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-052-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Mehdi Bennani",
+      "role": "administratrice réseau",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 06 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : le visiteur a été enregistré comme invité à 10 h 04. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis administratrice réseau à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 06 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : le visiteur a été enregistré comme invité à 10 h 04. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Amira Amrani",
+      "role": "agent d'accueil",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : son badge autorisait uniquement le hall et la salle d'attente. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Hicham Naciri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent d'accueil à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : son badge autorisait uniquement le hall et la salle d'attente. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Hicham Naciri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Yanis Fassi",
+      "role": "analyste",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Hicham Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis analyste à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Hicham Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Lina Berrada",
+      "role": "prestataire informatique",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 06 avril 2025, j'ai enregistré une opération à 14 h 39. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis prestataire informatique à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 06 avril 2025, j'ai enregistré une opération à 14 h 39. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_005",
+      "name": "Samir Mouline",
+      "role": "responsable des accès",
+      "knowledge_scope": "Constat postérieur et limité; aucune attribution de responsabilité.",
+      "statement": "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que une porte secondaire a été ouverte avec un badge non attribué. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis responsable des accès à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que une porte secondaire a été ouverte avec un badge non attribué. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

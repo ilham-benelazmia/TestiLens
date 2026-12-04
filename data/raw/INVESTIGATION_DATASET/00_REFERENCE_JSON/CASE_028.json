@@ -1,0 +1,167 @@
+{
+  "facts": {
+    "case_id": "CASE_028",
+    "title": "Le Rendez-vous au kiosque",
+    "category": "Enlèvements et chantage",
+    "fictional": true,
+    "date": "09 avril 2025",
+    "site": "Atelier Saint-Clair",
+    "street": "avenue du Parc",
+    "victim_or_subject": "Yanis Naciri",
+    "lead_person": "Lina Rami",
+    "incident": "adolescent retrouvé après un rendez-vous imposé",
+    "timeline_fact": "le rendez-vous était fixé près du kiosque à 18 h 30",
+    "evidence_fact": "un témoin a vu l'adolescent monter dans un véhicule blanc",
+    "reserve_fact": "l'adolescent a refusé de décrire le conducteur lors du premier entretien",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "09 h 26",
+    "time_following": "09 h 40",
+    "time_later": "09 h 57",
+    "reference_event_id": "EV-028",
+    "source_premise_from_previous_version": "Un adolescent est retrouvé sain et sauf après un rendez-vous secret. Il refuse d'expliquer pourquoi il a quitté son domicile. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Place des Tanneurs, kiosque. Le dossier porte notamment sur : Théo Martin, 16 ans; retrouvé à 19 h 50. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "09 h 26",
+      "event": "le rendez-vous était fixé près du kiosque à 18 h 30",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "09 h 40",
+      "event": "Dernier échange contextuel documenté entre Yanis Naciri et Lina Rami.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "09 h 57",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-028-01",
+      "description": "un témoin a vu l'adolescent monter dans un véhicule blanc",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-028-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Samir Bennani",
+      "role": "proche de la personne visée",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 09 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 09 h 26, j'ai personnellement constaté un élément lié à l'affaire : le rendez-vous était fixé près du kiosque à 18 h 30. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis proche de la personne visée à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 09 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 09 h 26, j'ai personnellement constaté un élément lié à l'affaire : le rendez-vous était fixé près du kiosque à 18 h 30. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Maya Amrani",
+      "role": "standardiste",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : un témoin a vu l'adolescent monter dans un véhicule blanc. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yanis Naciri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis standardiste à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : un témoin a vu l'adolescent monter dans un véhicule blanc. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yanis Naciri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Omar Fassi",
+      "role": "chauffeur",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Yanis Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis chauffeur à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Yanis Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Jade Berrada",
+      "role": "agent de sécurité",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 09 avril 2025, j'ai enregistré une opération à 09 h 57. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent de sécurité à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 09 avril 2025, j'ai enregistré une opération à 09 h 57. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_005",
+      "name": "Karim Mouline",
+      "role": "collègue",
+      "knowledge_scope": "Constat postérieur et limité; aucune attribution de responsabilité.",
+      "statement": "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que l'adolescent a refusé de décrire le conducteur lors du premier entretien. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis collègue à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que l'adolescent a refusé de décrire le conducteur lors du premier entretien. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

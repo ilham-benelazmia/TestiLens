@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_011",
+    "title": "La Maison aux deux sonnettes",
+    "category": "Disparitions",
+    "fictional": true,
+    "date": "08 octobre 2025",
+    "site": "Centre Atlas",
+    "street": "rue du Belvédère",
+    "victim_or_subject": "Sofia Berrada",
+    "lead_person": "Nabil Mouline",
+    "incident": "propriétaire introuvable dans sa maison",
+    "timeline_fact": "la porte principale a été trouvée fermée sans trace d'effraction",
+    "evidence_fact": "deux sonnettes distinctes sont reliées à des entrées différentes",
+    "reserve_fact": "le courrier du jour était encore dans la boîte",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "07 h 42",
+    "time_following": "07 h 56",
+    "time_later": "08 h 13",
+    "reference_event_id": "EV-011",
+    "source_premise_from_previous_version": "Une propriétaire disparaît de sa maison. Deux voisins décrivent des visiteurs différents utilisant la même entrée à quelques minutes d'écart. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Rue des Forges, maison 27. Le dossier porte notamment sur : Claire Dumas, architecte; dernier appel à 19 h 44. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "07 h 42",
+      "event": "la porte principale a été trouvée fermée sans trace d'effraction",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "07 h 56",
+      "event": "Dernier échange contextuel documenté entre Sofia Berrada et Nabil Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "08 h 13",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-011-01",
+      "description": "deux sonnettes distinctes sont reliées à des entrées différentes",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-011-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Salma Zerouali",
+      "role": "voisine",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 08 octobre 2025, j'étais à Centre Atlas, côté rue du Belvédère. À 07 h 42, j'ai personnellement constaté un élément lié à l'affaire : la porte principale a été trouvée fermée sans trace d'effraction. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisine à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 08 octobre 2025, j'étais à Centre Atlas, côté rue du Belvédère. À 07 h 42, j'ai personnellement constaté un élément lié à l'affaire : la porte principale a été trouvée fermée sans trace d'effraction. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le courrier du jour était encore dans la boîte Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Adam Ouhaddou",
+      "role": "agent de gare",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : deux sonnettes distinctes sont reliées à des entrées différentes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent de gare à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : deux sonnettes distinctes sont reliées à des entrées différentes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le courrier du jour était encore dans la boîte Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Yasmine Alaoui",
+      "role": "collègue de la personne disparue",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Sofia Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 07 h 56, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis collègue de la personne disparue à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Sofia Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 07 h 56, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le courrier du jour était encore dans la boîte Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

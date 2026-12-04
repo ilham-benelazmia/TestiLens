@@ -1,0 +1,167 @@
+{
+  "facts": {
+    "case_id": "CASE_040",
+    "title": "Le Hangar 14",
+    "category": "Incendies et sabotages",
+    "fictional": true,
+    "date": "20 avril 2025",
+    "site": "Atelier Saint-Clair",
+    "street": "impasse des Lilas",
+    "victim_or_subject": "Nabil Naciri",
+    "lead_person": "Salma Rami",
+    "incident": "hangar détruit après l'inventaire",
+    "timeline_fact": "l'inventaire a été clôturé à 18 h 32",
+    "evidence_fact": "un véhicule est entré sur le site à 19 h 14",
+    "reserve_fact": "la plaque est partiellement masquée sur l'image",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "20 h 41",
+    "time_following": "20 h 55",
+    "time_later": "21 h 12",
+    "reference_event_id": "EV-040",
+    "source_premise_from_previous_version": "Un hangar est détruit par un incendie peu après l'inventaire. Le registre indique qu'un lot de marchandises avait déjà été retiré. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Zone portuaire, hangar 14. sinistre à 01 h 28.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "20 h 41",
+      "event": "l'inventaire a été clôturé à 18 h 32",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "20 h 55",
+      "event": "Dernier échange contextuel documenté entre Nabil Naciri et Salma Rami.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "21 h 12",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-040-01",
+      "description": "un véhicule est entré sur le site à 19 h 14",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-040-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Adam Bennani",
+      "role": "gardien de nuit",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 20 avril 2025, j'étais à Atelier Saint-Clair, côté impasse des Lilas. À 20 h 41, j'ai personnellement constaté un élément lié à l'affaire : l'inventaire a été clôturé à 18 h 32. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis gardien de nuit à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 20 avril 2025, j'étais à Atelier Saint-Clair, côté impasse des Lilas. À 20 h 41, j'ai personnellement constaté un élément lié à l'affaire : l'inventaire a été clôturé à 18 h 32. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la plaque est partiellement masquée sur l'image Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Yasmine Amrani",
+      "role": "technicien de maintenance",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : un véhicule est entré sur le site à 19 h 14. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nabil Naciri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis technicien de maintenance à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : un véhicule est entré sur le site à 19 h 14. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nabil Naciri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la plaque est partiellement masquée sur l'image Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Rachid Fassi",
+      "role": "voisin du bâtiment",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Nabil Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 20 h 55, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin du bâtiment à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Nabil Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 20 h 55, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la plaque est partiellement masquée sur l'image Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Leïla Berrada",
+      "role": "responsable de production",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 20 avril 2025, j'ai enregistré une opération à 21 h 12. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis responsable de production à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 20 avril 2025, j'ai enregistré une opération à 21 h 12. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la plaque est partiellement masquée sur l'image Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_005",
+      "name": "Anas Mouline",
+      "role": "pompier premier intervenant",
+      "knowledge_scope": "Constat postérieur et limité; aucune attribution de responsabilité.",
+      "statement": "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que la plaque est partiellement masquée sur l'image. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis pompier premier intervenant à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que la plaque est partiellement masquée sur l'image. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la plaque est partiellement masquée sur l'image Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

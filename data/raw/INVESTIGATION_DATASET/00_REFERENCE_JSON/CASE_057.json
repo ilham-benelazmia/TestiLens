@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_057",
+    "title": "Le Détail sur la photographie",
+    "category": "Mystères et affaires complexes",
+    "fictional": true,
+    "date": "21 septembre 2025",
+    "site": "Port des Brumes",
+    "street": "rue des Forges",
+    "victim_or_subject": "Lina El Mansouri",
+    "lead_person": "Samir Tazi",
+    "incident": "détail inattendu sur une photographie de groupe",
+    "timeline_fact": "une ombre apparaît derrière la fenêtre du fond",
+    "evidence_fact": "le négatif original n'a pas encore été retrouvé",
+    "reserve_fact": "la date inscrite au dos contredit le registre de l'événement",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "21 h 18",
+    "time_following": "21 h 32",
+    "time_later": "21 h 49",
+    "reference_event_id": "EV-057",
+    "source_premise_from_previous_version": "Une photographie de groupe semble montrer une personne qui affirme ne jamais avoir assisté à l'événement. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Maison de la Culture, vernissage. Le dossier porte notamment sur : photographie argentique retrouvée dans une enveloppe. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "21 h 18",
+      "event": "une ombre apparaît derrière la fenêtre du fond",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "21 h 32",
+      "event": "Dernier échange contextuel documenté entre Lina El Mansouri et Samir Tazi.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "21 h 49",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-057-01",
+      "description": "le négatif original n'a pas encore été retrouvé",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-057-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Maya Chraïbi",
+      "role": "archiviste",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 21 septembre 2025, j'étais à Port des Brumes, côté rue des Forges. À 21 h 18, j'ai personnellement constaté un élément lié à l'affaire : une ombre apparaît derrière la fenêtre du fond. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis archiviste à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 21 septembre 2025, j'étais à Port des Brumes, côté rue des Forges. À 21 h 18, j'ai personnellement constaté un élément lié à l'affaire : une ombre apparaît derrière la fenêtre du fond. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la date inscrite au dos contredit le registre de l'événement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Omar Kettani",
+      "role": "photographe",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : le négatif original n'a pas encore été retrouvé. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis photographe à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : le négatif original n'a pas encore été retrouvé. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la date inscrite au dos contredit le registre de l'événement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Jade Saïdi",
+      "role": "voisin",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la date inscrite au dos contredit le registre de l'événement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

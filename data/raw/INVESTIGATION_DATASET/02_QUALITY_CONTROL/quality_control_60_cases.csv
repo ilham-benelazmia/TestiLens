@@ -1,0 +1,61 @@
+﻿case_id;title;category;interviews;scenario_pdf;reference_json;alternative_formulations;placeholders;duplicate_long_sentences;witness_scope_defined;limitations_present;review_status
+CASE_001;La Chambre aux rideaux bleus;Homicides et décès suspects;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_002;Le Toast interrompu;Homicides et décès suspects;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_003;La Note au dos du miroir;Homicides et décès suspects;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_004;Le Dernier rappel;Homicides et décès suspects;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_005;La Place vide;Homicides et décès suspects;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_006;L'Invité qui n'a pas signé;Homicides et décès suspects;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_007;La Valise restée ouverte;Disparitions;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_008;Le Jardin des rendez-vous;Disparitions;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_009;Le Profil désactivé;Disparitions;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_010;Le Quai sans départ;Disparitions;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_011;La Maison aux deux sonnettes;Disparitions;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_012;Le Nom sur la réservation;Disparitions;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_013;Le Tableau invisible;Vols et cambriolages;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_014;Le Coffre de la chambre 12;Vols et cambriolages;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_015;La Clé du musée;Vols et cambriolages;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_016;Le Sac de la rame 6;Vols et cambriolages;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_017;La Chambre témoin;Vols et cambriolages;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_018;Le Billet déchiré;Vols et cambriolages;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_019;Les Comptes dormants;Fraudes financières;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_020;La Signature jumelle;Fraudes financières;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_021;Le Donateur anonyme;Fraudes financières;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_022;La Facture de trop;Fraudes financières;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_023;L'Héritage en cascade;Fraudes financières;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_024;Le Budget fantôme;Fraudes financières;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_025;Le Message à 03 h 07;Enlèvements et chantage;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_026;La Dette de silence;Enlèvements et chantage;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_027;La Voix derrière la porte;Enlèvements et chantage;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_028;Le Rendez-vous au kiosque;Enlèvements et chantage;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_029;Les Trois enveloppes;Enlèvements et chantage;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_030;Le Dernier délai;Enlèvements et chantage;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_031;La Seconde de trop;Agressions et incidents;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_032;Le Visage dans la vitre;Agressions et incidents;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_033;Le Couloir B;Agressions et incidents;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_034;Le Match rejoué;Agressions et incidents;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_035;Le Verre renversé;Agressions et incidents;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_036;La Porte qui claque;Agressions et incidents;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_037;Les Cendres du laboratoire;Incendies et sabotages;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_038;Le Feu de la scène;Incendies et sabotages;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_039;La Panne orchestrée;Incendies et sabotages;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_040;Le Hangar 14;Incendies et sabotages;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_041;La Maison sans fumée;Incendies et sabotages;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_042;Le Signal rouge;Incendies et sabotages;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_043;L'Homme aux trois signatures;Usurpations et secrets d'identité;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_044;Le Faux héritier;Usurpations et secrets d'identité;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_045;La Voix empruntée;Usurpations et secrets d'identité;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_046;Le Dossier effacé;Usurpations et secrets d'identité;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_047;La Chambre 204;Usurpations et secrets d'identité;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_048;Le Portrait de famille;Usurpations et secrets d'identité;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_049;La Fuite du lundi;Espionnage et fuite d'informations;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_050;Le Serveur 9;Espionnage et fuite d'informations;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_051;Le Carnet chiffré;Espionnage et fuite d'informations;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_052;L'Accès invité;Espionnage et fuite d'informations;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_053;La Carte des absents;Espionnage et fuite d'informations;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_054;Le Témoin sous couverture;Espionnage et fuite d'informations;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_055;La Lettre de dix ans;Mystères et affaires complexes;2;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_056;Les Quatre versions;Mystères et affaires complexes;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_057;Le Détail sur la photographie;Mystères et affaires complexes;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_058;La Pièce qui manque;Mystères et affaires complexes;4;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_059;Le Rendez-vous de personne;Mystères et affaires complexes;3;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée
+CASE_060;Le Plan inversé;Mystères et affaires complexes;5;OK;OK;0;0;0;True;True;Contrôle automatique effectué — validation humaine recommandée

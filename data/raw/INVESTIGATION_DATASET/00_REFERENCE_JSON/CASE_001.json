@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_001",
+    "title": "La Chambre aux rideaux bleus",
+    "category": "Homicides et décès suspects",
+    "fictional": true,
+    "date": "03 mars 2025",
+    "site": "Hôtel des Arcades",
+    "street": "rue des Forges",
+    "victim_or_subject": "Nadia El Mansouri",
+    "lead_person": "Mehdi Tazi",
+    "incident": "décès découvert dans une salle de réception",
+    "timeline_fact": "la victime a été vue vivante à 21 h 18 près du vestiaire",
+    "evidence_fact": "un verre portant une empreinte partielle a été isolé sur une desserte",
+    "reserve_fact": "le registre du personnel mentionne une sortie à 21 h 32",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "07 h 42",
+    "time_following": "07 h 56",
+    "time_later": "08 h 13",
+    "reference_event_id": "EV-001",
+    "source_premise_from_previous_version": "Un restaurateur est retrouvé mort dans une chambre d'hôtel verrouillée de l'intérieur, quelques heures après une dégustation privée. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Hôtel Mirabeau, chambre 308. Le dossier porte notamment sur : Étienne Valois, restaurateur; décès découvert à 23 h 18. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "07 h 42",
+      "event": "la victime a été vue vivante à 21 h 18 près du vestiaire",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "07 h 56",
+      "event": "Dernier échange contextuel documenté entre Nadia El Mansouri et Mehdi Tazi.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "08 h 13",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-001-01",
+      "description": "un verre portant une empreinte partielle a été isolé sur une desserte",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-001-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Amira Chraïbi",
+      "role": "voisin de palier",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 03 mars 2025, j'étais à Hôtel des Arcades, côté rue des Forges. À 07 h 42, j'ai personnellement constaté un élément lié à l'affaire : la victime a été vue vivante à 21 h 18 près du vestiaire. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin de palier à Hôtel des Arcades. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 03 mars 2025, j'étais à Hôtel des Arcades, côté rue des Forges. À 07 h 42, j'ai personnellement constaté un élément lié à l'affaire : la victime a été vue vivante à 21 h 18 près du vestiaire. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le registre du personnel mentionne une sortie à 21 h 32 Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Yanis Kettani",
+      "role": "serveuse de la réception",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis serveuse de la réception à Hôtel des Arcades. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le registre du personnel mentionne une sortie à 21 h 32 Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Lina Saïdi",
+      "role": "médecin de garde",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Nadia El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 07 h 56, à proximité de Hôtel des Arcades. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis médecin de garde à Hôtel des Arcades. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Nadia El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 07 h 56, à proximité de Hôtel des Arcades. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le registre du personnel mentionne une sortie à 21 h 32 Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "facts": {
+    "case_id": "CASE_024",
+    "title": "Le Budget fantôme",
+    "category": "Fraudes financières",
+    "fictional": true,
+    "date": "22 octobre 2025",
+    "site": "Résidence Alizé",
+    "street": "impasse des Lilas",
+    "victim_or_subject": "Omar Naciri",
+    "lead_person": "Jade Rami",
+    "incident": "écarts dans le budget d'un festival",
+    "timeline_fact": "les dépenses de location dépassent le devis signé de 32 %",
+    "evidence_fact": "quatre factures mentionnent un même numéro de téléphone",
+    "reserve_fact": "le responsable technique dit n'avoir jamais reçu les équipements facturés",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "22 h 16",
+    "time_following": "22 h 30",
+    "time_later": "22 h 47",
+    "reference_event_id": "EV-024",
+    "source_premise_from_previous_version": "Les comptes d'un festival affichent des dépenses pour des prestataires inexistants. Les factures ont été validées pendant une période de remplacement. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Festival des Rives, administration. Le dossier porte notamment sur : élément central de l'affaire. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "22 h 16",
+      "event": "les dépenses de location dépassent le devis signé de 32 %",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "22 h 30",
+      "event": "Dernier échange contextuel documenté entre Omar Naciri et Jade Rami.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "22 h 47",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-024-01",
+      "description": "quatre factures mentionnent un même numéro de téléphone",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-024-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Karim Bennani",
+      "role": "comptable",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 22 octobre 2025, j'étais à Résidence Alizé, côté impasse des Lilas. À 22 h 16, j'ai personnellement constaté un élément lié à l'affaire : les dépenses de location dépassent le devis signé de 32 %. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis comptable à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 22 octobre 2025, j'étais à Résidence Alizé, côté impasse des Lilas. À 22 h 16, j'ai personnellement constaté un élément lié à l'affaire : les dépenses de location dépassent le devis signé de 32 %. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le responsable technique dit n'avoir jamais reçu les équipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Sofia Amrani",
+      "role": "assistante administrative",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : quatre factures mentionnent un même numéro de téléphone. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis assistante administrative à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : quatre factures mentionnent un même numéro de téléphone. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le responsable technique dit n'avoir jamais reçu les équipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Nabil Fassi",
+      "role": "chargé de clientèle bancaire",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Omar Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Résidence Alizé. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis chargé de clientèle bancaire à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Omar Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Résidence Alizé. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le responsable technique dit n'avoir jamais reçu les équipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Salma Berrada",
+      "role": "fournisseur",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 22 octobre 2025, j'ai enregistré une opération à 22 h 47. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis fournisseur à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 22 octobre 2025, j'ai enregistré une opération à 22 h 47. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le responsable technique dit n'avoir jamais reçu les équipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_005",
+      "name": "Adam Mouline",
+      "role": "membre du conseil",
+      "knowledge_scope": "Constat postérieur et limité; aucune attribution de responsabilité.",
+      "statement": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le responsable technique dit n'avoir jamais reçu les équipements facturés. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis membre du conseil à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le responsable technique dit n'avoir jamais reçu les équipements facturés. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le responsable technique dit n'avoir jamais reçu les équipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "facts": {
+    "case_id": "CASE_039",
+    "title": "La Panne orchestrée",
+    "category": "Incendies et sabotages",
+    "fictional": true,
+    "date": "17 avril 2025",
+    "site": "Entrepôt des Orangers",
+    "street": "place des Tisserands",
+    "victim_or_subject": "Amira Berrada",
+    "lead_person": "Yanis Mouline",
+    "incident": "arrêt d'une usine après des défaillances",
+    "timeline_fact": "trois capteurs ont cessé de transmettre entre 04 h 12 et 04 h 19",
+    "evidence_fact": "le système de secours a été désactivé manuellement",
+    "reserve_fact": "le compte utilisé appartient à une équipe de maintenance",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "16 h 25",
+    "time_following": "16 h 39",
+    "time_later": "16 h 56",
+    "reference_event_id": "EV-039",
+    "source_premise_from_previous_version": "Une usine s'arrête après une série de défaillances simultanées. Les journaux techniques montrent des connexions avec un compte partagé. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Usine Vectra, salle de contrôle. arrêt de production à 02 h 09.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "16 h 25",
+      "event": "trois capteurs ont cessé de transmettre entre 04 h 12 et 04 h 19",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "16 h 39",
+      "event": "Dernier échange contextuel documenté entre Amira Berrada et Yanis Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "16 h 56",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-039-01",
+      "description": "le système de secours a été désactivé manuellement",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-039-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Lina Zerouali",
+      "role": "gardien de nuit",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 17 avril 2025, j'étais à Entrepôt des Orangers, côté place des Tisserands. À 16 h 25, j'ai personnellement constaté un élément lié à l'affaire : trois capteurs ont cessé de transmettre entre 04 h 12 et 04 h 19. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis gardien de nuit à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 17 avril 2025, j'étais à Entrepôt des Orangers, côté place des Tisserands. À 16 h 25, j'ai personnellement constaté un élément lié à l'affaire : trois capteurs ont cessé de transmettre entre 04 h 12 et 04 h 19. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le compte utilisé appartient à une équipe de maintenance Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Samir Ouhaddou",
+      "role": "technicien de maintenance",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le système de secours a été désactivé manuellement. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis technicien de maintenance à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le système de secours a été désactivé manuellement. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le compte utilisé appartient à une équipe de maintenance Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

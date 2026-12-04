@@ -1,0 +1,145 @@
+{
+  "facts": {
+    "case_id": "CASE_042",
+    "title": "Le Signal rouge",
+    "category": "Incendies et sabotages",
+    "fictional": true,
+    "date": "26 mai 2025",
+    "site": "Domaine des Cyprès",
+    "street": "quai des Brumes",
+    "victim_or_subject": "Karim Idrissi",
+    "lead_person": "Sofia Lahlou",
+    "incident": "feu dans une station relais",
+    "timeline_fact": "la télémétrie a cessé à 01 h 09",
+    "evidence_fact": "une trappe technique a été retrouvée ouverte",
+    "reserve_fact": "le badge utilisé appartient à un ancien prestataire",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "14 h 08",
+    "time_following": "14 h 22",
+    "time_later": "14 h 39",
+    "reference_event_id": "EV-042",
+    "source_premise_from_previous_version": "Un feu se déclare dans une station relais après une alerte de sécurité annulée. L'alerte a été clôturée depuis un terminal distant. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Station relais du Mont-Gris. incendie à 03 h 14.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "14 h 08",
+      "event": "la télémétrie a cessé à 01 h 09",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "14 h 22",
+      "event": "Dernier échange contextuel documenté entre Karim Idrissi et Sofia Lahlou.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "14 h 39",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-042-01",
+      "description": "une trappe technique a été retrouvée ouverte",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-042-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Nabil Tahiri",
+      "role": "gardien de nuit",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 26 mai 2025, j'étais à Domaine des Cyprès, côté quai des Brumes. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : la télémétrie a cessé à 01 h 09. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis gardien de nuit à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 26 mai 2025, j'étais à Domaine des Cyprès, côté quai des Brumes. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : la télémétrie a cessé à 01 h 09. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le badge utilisé appartient à un ancien prestataire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Salma Gharbi",
+      "role": "technicien de maintenance",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Domaine des Cyprès. Le document que j'ai consulté indique : une trappe technique a été retrouvée ouverte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Karim Idrissi au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis technicien de maintenance à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Domaine des Cyprès. Le document que j'ai consulté indique : une trappe technique a été retrouvée ouverte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Karim Idrissi au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le badge utilisé appartient à un ancien prestataire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Adam Belkacem",
+      "role": "voisin du bâtiment",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Karim Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Domaine des Cyprès. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisin du bâtiment à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Karim Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Domaine des Cyprès. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le badge utilisé appartient à un ancien prestataire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Yasmine El Mansouri",
+      "role": "responsable de production",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 26 mai 2025, j'ai enregistré une opération à 14 h 39. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis responsable de production à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 26 mai 2025, j'ai enregistré une opération à 14 h 39. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le badge utilisé appartient à un ancien prestataire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

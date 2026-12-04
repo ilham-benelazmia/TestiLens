@@ -1,0 +1,167 @@
+{
+  "facts": {
+    "case_id": "CASE_012",
+    "title": "Le Nom sur la réservation",
+    "category": "Disparitions",
+    "fictional": true,
+    "date": "11 octobre 2025",
+    "site": "Résidence Alizé",
+    "street": "avenue du Parc",
+    "victim_or_subject": "Hicham Naciri",
+    "lead_person": "Nadia Rami",
+    "incident": "départ d'un hôtel sous une identité contestée",
+    "timeline_fact": "la réservation a été modifiée à 06 h 14",
+    "evidence_fact": "la réception a remis une enveloppe au porteur d'une carte expirée",
+    "reserve_fact": "l'enregistrement vidéo du hall ne couvre pas l'ascenseur",
+    "object": "un reçu thermique plié en quatre",
+    "time_anchor": "14 h 08",
+    "time_following": "14 h 22",
+    "time_later": "14 h 39",
+    "reference_event_id": "EV-012",
+    "source_premise_from_previous_version": "Un homme réservé sous un faux nom quitte un centre de bien-être avant la fin de son séjour et ne réapparaît pas. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Centre thermal des Sources. Le dossier porte notamment sur : identité réelle incertaine; réservation au nom de Paul Ardent. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "14 h 08",
+      "event": "la réservation a été modifiée à 06 h 14",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "14 h 22",
+      "event": "Dernier échange contextuel documenté entre Hicham Naciri et Nadia Rami.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "14 h 39",
+      "event": "Enregistrement d'une opération concernant un reçu thermique plié en quatre.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-012-01",
+      "description": "la réception a remis une enveloppe au porteur d'une carte expirée",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-012-02",
+      "description": "un reçu thermique plié en quatre",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Mehdi Bennani",
+      "role": "voisine",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 11 octobre 2025, j'étais à Résidence Alizé, côté avenue du Parc. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : la réservation a été modifiée à 06 h 14. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisine à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 11 octobre 2025, j'étais à Résidence Alizé, côté avenue du Parc. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : la réservation a été modifiée à 06 h 14. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement vidéo du hall ne couvre pas l'ascenseur Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Amira Amrani",
+      "role": "agent de gare",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : la réception a remis une enveloppe au porteur d'une carte expirée. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Hicham Naciri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent de gare à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : la réception a remis une enveloppe au porteur d'une carte expirée. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Hicham Naciri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement vidéo du hall ne couvre pas l'ascenseur Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Yanis Fassi",
+      "role": "collègue de la personne disparue",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Hicham Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Résidence Alizé. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis collègue de la personne disparue à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Hicham Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Résidence Alizé. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement vidéo du hall ne couvre pas l'ascenseur Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_004",
+      "name": "Lina Berrada",
+      "role": "chauffeur de taxi",
+      "knowledge_scope": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.",
+      "statement": "Lors de mon service du 11 octobre 2025, j'ai enregistré une opération à 14 h 39. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis chauffeur de taxi à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Lors de mon service du 11 octobre 2025, j'ai enregistré une opération à 14 h 39. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement vidéo du hall ne couvre pas l'ascenseur Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_005",
+      "name": "Samir Mouline",
+      "role": "proche de la famille",
+      "knowledge_scope": "Constat postérieur et limité; aucune attribution de responsabilité.",
+      "statement": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que l'enregistrement vidéo du hall ne couvre pas l'ascenseur. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis proche de la famille à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que l'enregistrement vidéo du hall ne couvre pas l'ascenseur. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "l'enregistrement vidéo du hall ne couvre pas l'ascenseur Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

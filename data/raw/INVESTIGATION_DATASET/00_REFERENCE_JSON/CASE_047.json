@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_047",
+    "title": "La Chambre 204",
+    "category": "Usurpations et secrets d'identité",
+    "fictional": true,
+    "date": "16 octobre 2025",
+    "site": "Centre Atlas",
+    "street": "place des Tisserands",
+    "victim_or_subject": "Yasmine Berrada",
+    "lead_person": "Rachid Mouline",
+    "incident": "patiente admise sous un nom contesté",
+    "timeline_fact": "l'admission a été saisie à 06 h 22",
+    "evidence_fact": "le bracelet comporte un numéro valide mais une date de naissance incohérente",
+    "reserve_fact": "la personne n'a pas présenté de pièce originale",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "21 h 18",
+    "time_following": "21 h 32",
+    "time_later": "21 h 49",
+    "reference_event_id": "EV-047",
+    "source_premise_from_previous_version": "Une patiente hospitalisée sous un nom d'emprunt demande à être transférée. Une autre personne réclame le même dossier médical. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Clinique Saint-Éloi, chambre 204. identité contestée lors du transfert.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "21 h 18",
+      "event": "l'admission a été saisie à 06 h 22",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "21 h 32",
+      "event": "Dernier échange contextuel documenté entre Yasmine Berrada et Rachid Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "21 h 49",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-047-01",
+      "description": "le bracelet comporte un numéro valide mais une date de naissance incohérente",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-047-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Leïla Zerouali",
+      "role": "agent d'état civil",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 16 octobre 2025, j'étais à Centre Atlas, côté place des Tisserands. À 21 h 18, j'ai personnellement constaté un élément lié à l'affaire : l'admission a été saisie à 06 h 22. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent d'état civil à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 16 octobre 2025, j'étais à Centre Atlas, côté place des Tisserands. À 21 h 18, j'ai personnellement constaté un élément lié à l'affaire : l'admission a été saisie à 06 h 22. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la personne n'a pas présenté de pièce originale Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Anas Ouhaddou",
+      "role": "collègue",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le bracelet comporte un numéro valide mais une date de naissance incohérente. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis collègue à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le bracelet comporte un numéro valide mais une date de naissance incohérente. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la personne n'a pas présenté de pièce originale Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Inès Alaoui",
+      "role": "voisine",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Yasmine Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis voisine à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Yasmine Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la personne n'a pas présenté de pièce originale Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

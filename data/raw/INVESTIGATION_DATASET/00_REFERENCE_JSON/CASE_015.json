@@ -1,0 +1,101 @@
+{
+  "facts": {
+    "case_id": "CASE_015",
+    "title": "La Clé du musée",
+    "category": "Vols et cambriolages",
+    "fictional": true,
+    "date": "20 avril 2025",
+    "site": "Entrepôt des Orangers",
+    "street": "place des Tisserands",
+    "victim_or_subject": "Maya Berrada",
+    "lead_person": "Omar Mouline",
+    "incident": "objet ancien manquant dans une réserve",
+    "timeline_fact": "la clé de la réserve a été empruntée à 11 h 03",
+    "evidence_fact": "le registre papier ne porte aucune signature de retour",
+    "reserve_fact": "la caméra du couloir montre un chariot vide à 11 h 37",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "11 h 03",
+    "time_following": "11 h 17",
+    "time_later": "11 h 34",
+    "reference_event_id": "EV-015",
+    "source_premise_from_previous_version": "Une statuette disparaît d'une réserve fermée. Trois personnes possèdent une clé, mais aucune ne reconnaît l'avoir utilisée. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Musée des Arts anciens, réserve nord. Le dossier porte notamment sur : statuette en bronze; constat à 07 h 40. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "11 h 03",
+      "event": "la clé de la réserve a été empruntée à 11 h 03",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "11 h 17",
+      "event": "Dernier échange contextuel documenté entre Maya Berrada et Omar Mouline.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "11 h 34",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-015-01",
+      "description": "le registre papier ne porte aucune signature de retour",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-015-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Jade Zerouali",
+      "role": "agent de sécurité",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 20 avril 2025, j'étais à Entrepôt des Orangers, côté place des Tisserands. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : la clé de la réserve a été empruntée à 11 h 03. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent de sécurité à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 20 avril 2025, j'étais à Entrepôt des Orangers, côté place des Tisserands. À 11 h 03, j'ai personnellement constaté un élément lié à l'affaire : la clé de la réserve a été empruntée à 11 h 03. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la caméra du couloir montre un chariot vide à 11 h 37 Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Karim Ouhaddou",
+      "role": "technicien d'alarme",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le registre papier ne porte aucune signature de retour. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis technicien d'alarme à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le registre papier ne porte aucune signature de retour. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "la caméra du couloir montre un chariot vide à 11 h 37 Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

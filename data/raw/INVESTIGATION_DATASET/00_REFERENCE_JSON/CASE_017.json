@@ -1,0 +1,123 @@
+{
+  "facts": {
+    "case_id": "CASE_017",
+    "title": "La Chambre témoin",
+    "category": "Vols et cambriolages",
+    "fictional": true,
+    "date": "26 mai 2025",
+    "site": "Théâtre du Rivage",
+    "street": "rue des Forges",
+    "victim_or_subject": "Lina El Mansouri",
+    "lead_person": "Samir Tazi",
+    "incident": "montres manquantes dans une maison",
+    "timeline_fact": "la fenêtre de la chambre était fermée mais non verrouillée",
+    "evidence_fact": "l'inventaire photographique de la veille montre cinq écrins",
+    "reserve_fact": "le système d'alarme n'a enregistré aucune intrusion",
+    "object": "un badge magnétique bleu",
+    "time_anchor": "21 h 18",
+    "time_following": "21 h 32",
+    "time_later": "21 h 49",
+    "reference_event_id": "EV-017",
+    "source_premise_from_previous_version": "Une collection de montres disparaît d'une maison équipée de caméras. Les enregistrements montrent les pièces, mais pas le couloir. L'événement a suscité des versions différentes, non parce qu'une déclaration serait nécessairement mensongère, mais parce que les personnes présentes n'ont pas observé les mêmes moments, n'emploient pas toujours les mêmes repères et ne connaissent pas toutes le contexte complet. Le lieu central est Maison Vignal, quartier des Pins. Le dossier porte notamment sur : six montres; disparition constatée à 06 h 55. Les premières constatations ont été consignées avant que l'ensemble des personnes concernées ait été entendu.",
+    "investigative_status": "Dossier fictif en phase initiale; les éléments techniques non confirmés sont explicitement signalés."
+  },
+  "timeline": [
+    {
+      "time": "21 h 18",
+      "event": "la fenêtre de la chambre était fermée mais non verrouillée",
+      "status": "élément rapporté ou horodaté selon la source décrite"
+    },
+    {
+      "time": "21 h 32",
+      "event": "Dernier échange contextuel documenté entre Lina El Mansouri et Samir Tazi.",
+      "status": "information de contexte"
+    },
+    {
+      "time": "21 h 49",
+      "event": "Enregistrement d'une opération concernant un badge magnétique bleu.",
+      "status": "trace documentaire; heure d'enregistrement à distinguer de l'heure réelle"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-017-01",
+      "description": "l'inventaire photographique de la veille montre cinq écrins",
+      "status": "élément à vérifier sur la pièce originale",
+      "provenance": "registre, support ou constat décrit dans le dossier"
+    },
+    {
+      "id": "EV-017-02",
+      "description": "un badge magnétique bleu",
+      "status": "objet mentionné dans la séquence; attribution non établie",
+      "provenance": "déclaration du témoin principal"
+    }
+  ],
+  "witnesses": [
+    {
+      "interview_id": "interview_001",
+      "name": "Maya Chraïbi",
+      "role": "agent de sécurité",
+      "knowledge_scope": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.",
+      "statement": "Le 26 mai 2025, j'étais à Théâtre du Rivage, côté rue des Forges. À 21 h 18, j'ai personnellement constaté un élément lié à l'affaire : la fenêtre de la chambre était fermée mais non verrouillée. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis agent de sécurité à Théâtre du Rivage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Le 26 mai 2025, j'étais à Théâtre du Rivage, côté rue des Forges. À 21 h 18, j'ai personnellement constaté un élément lié à l'affaire : la fenêtre de la chambre était fermée mais non verrouillée. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le système d'alarme n'a enregistré aucune intrusion Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_002",
+      "name": "Omar Kettani",
+      "role": "technicien d'alarme",
+      "knowledge_scope": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.",
+      "statement": "Mon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : l'inventaire photographique de la veille montre cinq écrins. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au moment précis des faits.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis technicien d'alarme à Théâtre du Rivage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Mon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : l'inventaire photographique de la veille montre cinq écrins. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au moment précis des faits."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le système d'alarme n'a enregistré aucune intrusion Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    },
+    {
+      "interview_id": "interview_003",
+      "name": "Jade Saïdi",
+      "role": "employée de salle",
+      "knowledge_scope": "Contexte relationnel et dernier échange; absence de vision directe de l'incident.",
+      "statement": "Je connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Théâtre du Rivage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "qas": [
+        [
+          "Quel est votre lien avec cette affaire ?",
+          "Je suis employée de salle à Théâtre du Rivage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits."
+        ],
+        [
+          "Qu'avez-vous constaté personnellement ?",
+          "Je connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Théâtre du Rivage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier."
+        ],
+        [
+          "Quelle information ne pouvez-vous pas confirmer ?",
+          "le système d'alarme n'a enregistré aucune intrusion Je ne dispose pas d'un élément indépendant permettant de lever cette réserve."
+        ]
+      ],
+      "source_basis": "Déclaration fictive construite à partir de la fiche de référence du dossier."
+    }
+  ]
+}

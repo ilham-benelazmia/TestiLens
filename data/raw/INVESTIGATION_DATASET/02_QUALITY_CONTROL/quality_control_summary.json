@@ -1,0 +1,11 @@
+{
+  "cases": 60,
+  "scenario_pdfs": 60,
+  "interview_pdfs": 215,
+  "total_pdfs": 275,
+  "reference_json": 60,
+  "alternative_formulations": 0,
+  "placeholders": 0,
+  "automated_checks": "passed for generated rules; human review still required",
+  "fictional_content": true
+}
