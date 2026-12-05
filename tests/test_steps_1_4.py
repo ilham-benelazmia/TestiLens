@@ -17,7 +17,7 @@ from src.ingestion import repository as repo
 from src.ingestion.config import DATASET_DIR, INPUT_SUBDIR
 from src.ingestion.db import init_db, make_engine, make_session_factory
 from src.ingestion.interview_parser import InterviewParseError, parse_interview
-from src.ingestion.models import Entretien
+from src.ingestion.models import Entretien, AuditIngestion
 from src.ingestion.pdf_reader import PdfReadError, read_pdf
 from src.ingestion.scenario_parser import parse_scenario
 from src.ingestion.segmenter import segment_interview, verify_offsets
@@ -98,8 +98,8 @@ def test_parse_interview_rejects_bad_structure():
 def test_parse_scenario_metadata():
     s = parse_scenario(SCENARIO)
     assert (s.id_dossier, s.titre, s.categorie) == ("CASE_900", "Affaire de test", "Disparitions")
-    assert (s.site, s.voie, s.incident) == ("Hôtel des Arcades", "rue des Forges", "une disparition")
-    assert (s.date_faits_texte, str(s.date_faits), s.personne_centrale) == ("03 mars 2025", "2025-03-03", "Jean Dupont")
+    assert (s.site, s.voie, s.incident) == ("Hôtel des Arcades", "rue des Forges", None)
+    assert (s.date_faits_texte, str(s.date_faits), s.personne_centrale) == ("03 mars 2025", "2025-03-03", None)
 
 
 # ------------------------------------------------------------------ etape 3
@@ -218,3 +218,48 @@ def test_full_corpus_loads_60_cases_215_interviews(Session):
         assert (c["dossiers"], c["documents_scenario"], c["entretiens"], c["passages"]) == (60, 60, 215, 1505)
         for e in s.scalars(select(Entretien)):
             assert len(e.passages) == 7
+
+
+# ------------------------------------------------------------------ etapes 5 a 8
+from src.ingestion.ingest_service import ingest_interview, ingest_scenario
+from src.ingestion.models import AuditIngestion
+
+
+def test_ingest_service_rejects_unreadable(tmp_path, Session):
+    empty = tmp_path / "empty.pdf"
+    empty.write_bytes(b"")
+    with Session() as s:
+        result = ingest_interview(s, empty)
+        assert not result.ok
+        assert result.erreur == "PdfReadError"
+
+
+def test_ingest_scenario_duplicate_is_rejected(Session):
+    scenario = DATASET_DIR / INPUT_SUBDIR / "CASE_001" / "scenario.pdf"
+    with Session() as s:
+        first = ingest_scenario(s, scenario)
+        assert first.ok
+    with Session() as s:
+        duplicate = ingest_scenario(s, scenario)
+        assert not duplicate.ok
+        assert duplicate.erreur == "DoublonError"
+
+
+def test_ingest_interview_rg02_without_existing_dossier(Session):
+    interview = DATASET_DIR / INPUT_SUBDIR / "CASE_001" / "interview_001.pdf"
+    with Session() as s:
+        result = ingest_interview(s, interview)
+        assert not result.ok
+        assert result.erreur == "DossierInconnu"
+
+
+def test_g2_audit_contains_only_ids_status_and_hash(Session):
+    scenario = DATASET_DIR / INPUT_SUBDIR / "CASE_001" / "scenario.pdf"
+    with Session() as s:
+        ingest_scenario(s, scenario)
+        rows = list(s.scalars(select(AuditIngestion)))
+        assert rows
+        assert all(r.id_dossier == "CASE_001" for r in rows)
+        assert all(r.sha256 for r in rows)
+        assert not hasattr(rows[0], "nom")
+        assert not hasattr(rows[0], "texte")

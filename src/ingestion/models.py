@@ -133,6 +133,20 @@ class PassageSource(Base):
     __table_args__ = (UniqueConstraint("id_entretien", "ordre"),)
 
 
+class AuditIngestion(Base):
+    """Journal d'ingestion minimisé : identifiants et statuts uniquement (RG audit)."""
+
+    __tablename__ = "audit_ingestion"
+
+    id_audit: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    evenement: Mapped[str] = mapped_column(String)  # scenario | entretien
+    statut: Mapped[str] = mapped_column(String)       # ingere | rejet_echec | rejet_doublon
+    id_dossier: Mapped[str | None] = mapped_column(String, nullable=True)
+    id_objet: Mapped[str | None] = mapped_column(String, nullable=True)
+    sha256: Mapped[str | None] = mapped_column(String, nullable=True)
+    trace_le: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_now)
+
+
 # --- RG05 : l'original d'un entretien ne peut jamais etre modifie ---
 @event.listens_for(Entretien, "before_update")
 def _forbid_original_update(mapper, connection, target):

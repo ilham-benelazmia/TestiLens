@@ -38,7 +38,7 @@ class ParsedScenario:
     titre: str
     categorie: str
     fictif: bool
-    incident: str
+    incident: str | None
     site: str
     voie: str
     date_faits_texte: str  # tel qu'ecrit : « 03 mars 2025 »
@@ -66,7 +66,6 @@ def parse_scenario(text: str) -> ParsedScenario:
     d = None
     if mois in _MONTHS:
         d = date(int(m_facts.group("annee")), _MONTHS[mois], int(m_facts.group("jour")))
-    m_central = _CENTRAL_RE.search(flat)
 
     return ParsedScenario(
         texte_original=text,
@@ -74,10 +73,10 @@ def parse_scenario(text: str) -> ParsedScenario:
         titre=m_title.group("titre"),
         categorie=m_sub.group("cat").strip(),
         fictif=True,
-        incident=m_facts.group("incident").strip(),
+        incident=None,
         site=m_facts.group("site").strip(),
         voie=m_facts.group("voie").strip(),
         date_faits_texte=f"{m_facts.group('jour')} {m_facts.group('mois')} {m_facts.group('annee')}",
         date_faits=d,
-        personne_centrale=m_central.group("nom").strip() if m_central else None,
+        personne_centrale=None,
     )
