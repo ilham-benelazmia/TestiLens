@@ -1,0 +1,78 @@
+"""Orchestration des étapes G3 1 à 4 pour un entretien."""
+from __future__ import annotations
+
+import argparse
+from dataclasses import dataclass
+
+from spacy.language import Language
+from sqlalchemy.orm import Session
+
+from src.ingestion.db import make_engine, make_session_factory
+from src.nlp.data_loader.interview_loader import InterviewData, load_interview
+from src.nlp.extraction.event_extractor import Event, extract_events
+from src.nlp.extraction.ner_extractor import Entity, extract_entities, load_french_model
+from src.nlp.preprocessing.text_preprocessor import (
+    ProcessedInterview,
+    preprocess_interview,
+)
+
+
+@dataclass(frozen=True)
+class PipelineResult:
+    entretien: InterviewData
+    pretraitement: ProcessedInterview
+    entites: tuple[Entity, ...]
+    evenements: tuple[Event, ...]
+
+
+def run_pipeline(
+    session: Session,
+    id_dossier: str,
+    id_entretien: str,
+    nlp: Language | None = None,
+) -> PipelineResult:
+    """Exécute le chargement G2, le prétraitement, le NER et les événements."""
+    interview = load_interview(session, id_dossier, id_entretien)
+    processed = preprocess_interview(interview)
+    language = nlp if nlp is not None else load_french_model()
+    entities = extract_entities(processed, language)
+    events = extract_events(processed, entities, language)
+    return PipelineResult(
+        entretien=interview,
+        pretraitement=processed,
+        entites=tuple(entities),
+        evenements=tuple(events),
+    )
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Exécute les étapes 1 à 4 du pipeline NLP G3 sur un entretien."
+    )
+    parser.add_argument("--id-dossier", required=True, help="Identifiant du dossier, ex. CASE_001")
+    parser.add_argument(
+        "--id-entretien",
+        required=True,
+        help="Identifiant composé, ex. CASE_001/interview_001",
+    )
+    args = parser.parse_args(argv)
+
+    engine = make_engine()
+    session_factory = make_session_factory(engine)
+    try:
+        with session_factory() as session:
+            result = run_pipeline(session, args.id_dossier, args.id_entretien)
+    finally:
+        engine.dispose()
+
+    print(
+        f"{result.entretien.id_entretien} : "
+        f"{len(result.entretien.passages)} passages, "
+        f"{len(result.entites)} entités, "
+        f"{len(result.evenements)} événements"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

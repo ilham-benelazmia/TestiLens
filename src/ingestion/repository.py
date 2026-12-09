@@ -10,6 +10,9 @@ Principes :
 """
 from __future__ import annotations
 
+from datetime import date, datetime
+from typing import TypedDict
+
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
@@ -37,6 +40,63 @@ class ConflitIdentifiant(RepositoryError):
 
 class AccesRefuse(RepositoryError):
     """RG06 : l'objet demande n'appartient pas au dossier indique."""
+
+
+class DossierExport(TypedDict):
+    id_dossier: str
+    titre: str
+    categorie: str | None
+    date_faits_texte: str | None
+    date_faits: date | None
+    site: str | None
+    voie: str | None
+    incident: str | None
+    personne_centrale: str | None
+    fictif: bool
+    cree_le: datetime
+
+
+class PersonneExport(TypedDict):
+    id_personne: str
+    id_dossier: str
+    nom: str
+    role: str | None
+    perimetre_connaissance: str | None
+
+
+class EntretienExport(TypedDict):
+    id_entretien: str
+    id_dossier: str
+    id_personne: str
+    code_entretien: str
+    numero_session: int
+    date_entretien: date | None
+    date_entretien_source: str | None
+    ingere_le: datetime
+    transcription_originale: str
+    chemin_fichier: str
+    sha256: str
+
+
+class PassageExport(TypedDict):
+    id_passage: str
+    id_entretien: str
+    id_dossier: str
+    ordre: int
+    section: str
+    type_passage: str
+    texte: str
+    debut: int
+    fin: int
+    id_passage_question: str | None
+    doublon_de: str | None
+
+
+class InterviewExport(TypedDict):
+    dossier: DossierExport
+    entretien: EntretienExport
+    personne: PersonneExport
+    passages: list[PassageExport]
 
 
 # ----------------------------------------------------------------------------- ecriture
@@ -205,6 +265,66 @@ def list_passages(
     if types:
         q = q.where(PassageSource.type_passage.in_(types))
     return list(session.scalars(q.order_by(PassageSource.id_entretien, PassageSource.ordre)))
+
+
+def export_interview(session: Session, id_dossier: str, id_entretien: str) -> InterviewExport:
+    """Exporte les donnees G2 d'un entretien sans exposer de requetes SQL aux appelants."""
+    dossier = get_dossier(session, id_dossier)
+    entretien = get_entretien(session, id_dossier, id_entretien)
+    personne = entretien.personne
+    passages = list_passages(session, id_dossier, id_entretien)
+
+    return {
+        "dossier": {
+            "id_dossier": dossier.id_dossier,
+            "titre": dossier.titre,
+            "categorie": dossier.categorie,
+            "date_faits_texte": dossier.date_faits_texte,
+            "date_faits": dossier.date_faits,
+            "site": dossier.site,
+            "voie": dossier.voie,
+            "incident": dossier.incident,
+            "personne_centrale": dossier.personne_centrale,
+            "fictif": dossier.fictif,
+            "cree_le": dossier.cree_le,
+        },
+        "entretien": {
+            "id_entretien": entretien.id_entretien,
+            "id_dossier": entretien.id_dossier,
+            "id_personne": entretien.id_personne,
+            "code_entretien": entretien.code_entretien,
+            "numero_session": entretien.numero_session,
+            "date_entretien": entretien.date_entretien,
+            "date_entretien_source": entretien.date_entretien_source,
+            "ingere_le": entretien.ingere_le,
+            "transcription_originale": entretien.transcription_originale,
+            "chemin_fichier": entretien.chemin_fichier,
+            "sha256": entretien.sha256,
+        },
+        "personne": {
+            "id_personne": personne.id_personne,
+            "id_dossier": personne.id_dossier,
+            "nom": personne.nom,
+            "role": personne.role,
+            "perimetre_connaissance": personne.perimetre_connaissance,
+        },
+        "passages": [
+            {
+                "id_passage": passage.id_passage,
+                "id_entretien": passage.id_entretien,
+                "id_dossier": passage.id_dossier,
+                "ordre": passage.ordre,
+                "section": passage.section,
+                "type_passage": passage.type_passage,
+                "texte": passage.texte,
+                "debut": passage.debut,
+                "fin": passage.fin,
+                "id_passage_question": passage.id_passage_question,
+                "doublon_de": passage.doublon_de,
+            }
+            for passage in passages
+        ],
+    }
 
 
 def counts(session: Session) -> dict[str, int]:
