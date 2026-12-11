@@ -16,6 +16,16 @@ from src.nlp.preprocessing.text_preprocessor import (
     preprocess_interview,
 )
 
+from src.nlp.extraction.relation_extractor import (
+    Relation,
+    extract_relations,
+)
+from src.nlp.normalization.normalizer import normalize_g3_data
+from src.nlp.validation.traceability_validator import (
+    validate_traceability,
+)
+from src.nlp.export.json_exporter import export_interview_json
+
 
 @dataclass(frozen=True)
 class PipelineResult:
