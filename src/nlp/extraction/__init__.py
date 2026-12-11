@@ -1,1 +1,1 @@
-"""Extraction d'entités nommées et d'événements."""
+"""Module d'extraction des entités, événements et relations."""
