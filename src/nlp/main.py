@@ -36,27 +36,45 @@ class PipelineResult:
     relations: tuple[Relation, ...]
 
 
+
 def run_pipeline(
     session: Session,
     id_dossier: str,
     id_entretien: str,
     nlp: Language | None = None,
 ) -> PipelineResult:
-    """Exécute le chargement G2, le prétraitement, le NER et les événements."""
+    """Exécute le chargement G2, le prétraitement, le NER,
+    l'extraction des événements et des relations, puis valide la traçabilité.
+    """
+
+    # 1. Chargement de l'entretien
     interview = load_interview(session, id_dossier, id_entretien)
+
+    # 2. Prétraitement du texte
     processed = preprocess_interview(interview)
+
+    # 3. Chargement du modèle français
     language = nlp if nlp is not None else load_french_model()
+
+    # 4. Extraction des entités nommées
     entities = extract_entities(processed, language)
+
+    # 5. Extraction des événements
     events = extract_events(processed, entities, language)
+
+    # 6. Extraction des relations
     relations = extract_relations(entities, events)
 
-errors = validate_traceability(
-    processed,
-    entities,
-    events,
-    relations,
-    raise_on_error=True,
-)
+    # 7. Validation de la traçabilité
+    validate_traceability(
+        processed,
+        entities,
+        events,
+        relations,
+        raise_on_error=True,
+    )
+
+    # 8. Retour des résultats du pipeline
     return PipelineResult(
         entretien=interview,
         pretraitement=processed,
@@ -64,6 +82,7 @@ errors = validate_traceability(
         evenements=tuple(events),
         relations=tuple(relations),
     )
+
 
 
 def main(argv: list[str] | None = None) -> int:
