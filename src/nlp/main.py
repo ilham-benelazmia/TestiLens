@@ -33,6 +33,7 @@ class PipelineResult:
     pretraitement: ProcessedInterview
     entites: tuple[Entity, ...]
     evenements: tuple[Event, ...]
+    relations: tuple[Relation, ...]
 
 
 def run_pipeline(
@@ -47,11 +48,21 @@ def run_pipeline(
     language = nlp if nlp is not None else load_french_model()
     entities = extract_entities(processed, language)
     events = extract_events(processed, entities, language)
+    relations = extract_relations(entities, events)
+
+errors = validate_traceability(
+    processed,
+    entities,
+    events,
+    relations,
+    raise_on_error=True,
+)
     return PipelineResult(
         entretien=interview,
         pretraitement=processed,
         entites=tuple(entities),
         evenements=tuple(events),
+        relations=tuple(relations),
     )
 
 
@@ -74,6 +85,16 @@ def main(argv: list[str] | None = None) -> int:
             result = run_pipeline(session, args.id_dossier, args.id_entretien)
     finally:
         engine.dispose()
+        
+    output_path = export_interview_json(
+    result.pretraitement,
+    list(result.entites),
+    list(result.evenements),
+    list(result.relations),
+)
+
+    print(f"JSON exporté : {output_path}")
+    print(f"Nombre de relations : {len(result.relations)}") 
 
     print(
         f"{result.entretien.id_entretien} : "
@@ -81,6 +102,7 @@ def main(argv: list[str] | None = None) -> int:
         f"{len(result.entites)} entités, "
         f"{len(result.evenements)} événements"
     )
+    
     return 0
 
 
