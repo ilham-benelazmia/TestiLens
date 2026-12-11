@@ -83,7 +83,7 @@ def test_export_interview_json(tmp_path):
     )
 
     assert output_path.exists()
-    assert output_path.name == "CASE_001/interview_001.json"
+    assert output_path.name == "interview_001.json"
     assert output_path.parent.name == "CASE_001"
 
     with output_path.open("r", encoding="utf-8") as file:
