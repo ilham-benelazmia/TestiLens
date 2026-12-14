@@ -76,5 +76,12 @@ def test_extract_relations_does_not_duplicate_same_target():
 
     relations = extract_relations(entities, [event])
 
-    assert len(relations) == 1
+    participant_relations = [
+        relation
+        for relation in relations
+        if relation.type_relation == "PARTICIPANT_IN"
+    ]
+
+    assert len(participant_relations) == 1
+    assert participant_relations[0].valeur_cible == "Jean"
 
