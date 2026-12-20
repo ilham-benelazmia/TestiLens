@@ -1,0 +1,813 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_052",
+  "id_entretien": "CASE_052/interview_001",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_052",
+      "titre": "L'Accès invité",
+      "categorie": "Espionnage et fuite d'informations",
+      "date_faits_texte": "06 avril 2025",
+      "date_faits": "2025-04-06",
+      "site": "Atelier Saint-Clair",
+      "voie": "avenue du Parc",
+      "incident": "visiteur ayant obtenu des informations internes",
+      "personne_centrale": "Hicham Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:47.556466"
+    },
+    "entretien": {
+      "id_entretien": "CASE_052/interview_001",
+      "id_dossier": "CASE_052",
+      "id_personne": "CASE_052/P1",
+      "code_entretien": "interview_001",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:47.603097",
+      "transcription_originale": "CASE_052 — Entretien interview_001\nMehdi Bennani | administratrice réseau | Déclaration fictive\nIdentification\nNom — Mehdi Bennani\nRôle — administratrice réseau\nAffaire — CASE_052 — L'Accès invité\nDéclaration\nLe 06 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 14 h 08, j'ai personnellement constaté un élément lié\nà l'affaire : le visiteur a été enregistré comme invité à 10 h 04. Je peux situer cet événement parce que j'ai consulté\nl'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a\nplacé là.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis administratrice réseau à Atelier Saint-Clair. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Le 06 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 14\nh 08, j'ai personnellement constaté un élément lié à l'affaire : le visiteur a été enregistré comme invité à 10 h 04. Je peux\nsituer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique\nplié en quatre. Je ne peux pas affirmer qui l'a placé là.\nQuelle information ne pouvez-vous pas confirmer ? — une porte secondaire a été ouverte avec un badge non\nattribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nObservation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_052/interview_001.pdf",
+      "sha256": "5bd4e0210decb188d332e883410555e96eab46465908a89d8c74fbfc166dae7a"
+    },
+    "personne": {
+      "id_personne": "CASE_052/P1",
+      "id_dossier": "CASE_052",
+      "nom": "Mehdi Bennani",
+      "role": "administratrice réseau",
+      "perimetre_connaissance": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_052 — Entretien interview_001\nMehdi Bennani | administratrice réseau | Déclaration fictive\nIdentification\nNom — Mehdi Bennani\nRôle — administratrice réseau\nAffaire — CASE_052 — L'Accès invité\nDéclaration\nLe 06 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 14 h 08, j'ai personnellement constaté un élément lié\nà l'affaire : le visiteur a été enregistré comme invité à 10 h 04. Je peux situer cet événement parce que j'ai consulté\nl'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a\nplacé là.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis administratrice réseau à Atelier Saint-Clair. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Le 06 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 14\nh 08, j'ai personnellement constaté un élément lié à l'affaire : le visiteur a été enregistré comme invité à 10 h 04. Je peux\nsituer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique\nplié en quatre. Je ne peux pas affirmer qui l'a placé là.\nQuelle information ne pouvez-vous pas confirmer ? — une porte secondaire a été ouverte avec un badge non\nattribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nObservation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_052/interview_001#01",
+        "id_entretien": "CASE_052/interview_001",
+        "id_dossier": "CASE_052",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Le 06 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : le visiteur a été enregistré comme invité à 10 h 04. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+        "debut": 209,
+        "fin": 586,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_052/interview_001#02",
+        "id_entretien": "CASE_052/interview_001",
+        "id_dossier": "CASE_052",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 609,
+        "fin": 649,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_052/interview_001#03",
+        "id_entretien": "CASE_052/interview_001",
+        "id_dossier": "CASE_052",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis administratrice réseau à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 652,
+        "fin": 808,
+        "id_passage_question": "CASE_052/interview_001#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_052/interview_001#04",
+        "id_entretien": "CASE_052/interview_001",
+        "id_dossier": "CASE_052",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 809,
+        "fin": 848,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_052/interview_001#05",
+        "id_entretien": "CASE_052/interview_001",
+        "id_dossier": "CASE_052",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Le 06 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc. À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : le visiteur a été enregistré comme invité à 10 h 04. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un reçu thermique plié en quatre. Je ne peux pas affirmer qui l'a placé là.",
+        "debut": 851,
+        "fin": 1228,
+        "id_passage_question": "CASE_052/interview_001#04",
+        "doublon_de": "CASE_052/interview_001#01"
+      },
+      {
+        "id_passage": "CASE_052/interview_001#06",
+        "id_entretien": "CASE_052/interview_001",
+        "id_dossier": "CASE_052",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1229,
+        "fin": 1278,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_052/interview_001#07",
+        "id_entretien": "CASE_052/interview_001",
+        "id_dossier": "CASE_052",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1281,
+        "fin": 1420,
+        "id_passage_question": "CASE_052/interview_001#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_052/interview_001#01:entity:3-16:date",
+      "texte": "06 avril 2025",
+      "type_entite": "DATE",
+      "valeur_originale": "06 avril 2025",
+      "valeur_normalisee": "2025-04-06",
+      "statut_normalisation": "normalized",
+      "debut": 3,
+      "fin": 16,
+      "debut_original": 212,
+      "fin_original": 225,
+      "id_passage": "CASE_052/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_052/interview_001#01:entity:28-47:person",
+      "texte": "Atelier Saint-Clair",
+      "type_entite": "PERSON",
+      "valeur_originale": "Atelier Saint-Clair",
+      "valeur_normalisee": "atelier saint-clair",
+      "statut_normalisation": "normalized",
+      "debut": 28,
+      "fin": 47,
+      "debut_original": 237,
+      "fin_original": 256,
+      "id_passage": "CASE_052/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_052/interview_001#01:entity:64-68:location",
+      "texte": "Parc",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Parc",
+      "valeur_normalisee": "parc",
+      "statut_normalisation": "normalized",
+      "debut": 64,
+      "fin": 68,
+      "debut_original": 273,
+      "fin_original": 277,
+      "id_passage": "CASE_052/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_052/interview_001#01:entity:72-79:time",
+      "texte": "14 h 08",
+      "type_entite": "TIME",
+      "valeur_originale": "14 h 08",
+      "valeur_normalisee": "14:08",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 79,
+      "debut_original": 281,
+      "fin_original": 288,
+      "id_passage": "CASE_052/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_052/interview_001#01:entity:184-191:time",
+      "texte": "10 h 04",
+      "type_entite": "TIME",
+      "valeur_originale": "10 h 04",
+      "valeur_normalisee": "10:04",
+      "statut_normalisation": "normalized",
+      "debut": 184,
+      "fin": 191,
+      "debut_original": 393,
+      "fin_original": 400,
+      "id_passage": "CASE_052/interview_001#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:20-25",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "être",
+      "predicat": "étais",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [
+        "Parc"
+      ],
+      "dates_citees": [
+        {
+          "valeur_originale": "06 avril 2025",
+          "valeur_normalisee": "2025-04-06",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "heures_citees": [],
+      "phrase": "Le 06 avril 2025, j'étais à Atelier Saint-Clair, côté avenue du Parc.",
+      "debut": 20,
+      "fin": 25,
+      "debut_original": 229,
+      "fin_original": 234
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:102-110",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "un élément",
+          "valeur_normalisee": "un élément"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : le visiteur a été enregistré comme invité à 10 h 04.",
+      "debut": 102,
+      "fin": 110,
+      "debut_original": 311,
+      "fin_original": 319
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:122-125",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "lier",
+      "predicat": "lié",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : le visiteur a été enregistré comme invité à 10 h 04.",
+      "debut": 122,
+      "fin": 125,
+      "debut_original": 331,
+      "fin_original": 334
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:158-168",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "enregistrer",
+      "predicat": "enregistré",
+      "participants": [
+        {
+          "valeur_originale": "le visiteur",
+          "valeur_normalisee": "le visiteur"
+        },
+        {
+          "valeur_originale": "invité",
+          "valeur_normalisee": "invité"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "10 h 04",
+          "valeur_normalisee": "10:04",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "À 14 h 08, j'ai personnellement constaté un élément lié à l'affaire : le visiteur a été enregistré comme invité à 10 h 04.",
+      "debut": 158,
+      "fin": 168,
+      "debut_original": 367,
+      "fin_original": 377
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:201-207",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "situer",
+      "predicat": "situer",
+      "participants": [
+        {
+          "valeur_originale": "cet événement",
+          "valeur_normalisee": "cet événement"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après.",
+      "debut": 201,
+      "fin": 207,
+      "debut_original": 410,
+      "fin_original": 416
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:237-245",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "l'horloge",
+          "valeur_normalisee": "l'horloge"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après.",
+      "debut": 237,
+      "fin": 245,
+      "debut_original": 446,
+      "fin_original": 454
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:293-301",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "remarquer",
+      "predicat": "remarqué",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "un reçu thermique",
+          "valeur_normalisee": "un reçu thermique"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai ensuite remarqué un reçu thermique plié en quatre.",
+      "debut": 293,
+      "fin": 301,
+      "debut_original": 502,
+      "fin_original": 510
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:320-324",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "plier",
+      "predicat": "plié",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai ensuite remarqué un reçu thermique plié en quatre.",
+      "debut": 320,
+      "fin": 324,
+      "debut_original": 529,
+      "fin_original": 533
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:351-359",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "affirmer",
+      "predicat": "affirmer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne peux pas affirmer qui l'a placé là.",
+      "debut": 351,
+      "fin": 359,
+      "debut_original": 560,
+      "fin_original": 568
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#01:event:368-373",
+      "id_passage": "CASE_052/interview_001#01",
+      "doublon_de": null,
+      "action": "placer",
+      "predicat": "placé",
+      "participants": [
+        {
+          "valeur_originale": "qui",
+          "valeur_normalisee": "qui"
+        },
+        {
+          "valeur_originale": "l'",
+          "valeur_normalisee": "l'"
+        },
+        {
+          "valeur_originale": "là",
+          "valeur_normalisee": "là"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne peux pas affirmer qui l'a placé là.",
+      "debut": 368,
+      "fin": 373,
+      "debut_original": 577,
+      "fin_original": 582
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#03:event:8-23",
+      "id_passage": "CASE_052/interview_001#03",
+      "doublon_de": null,
+      "action": "administrateur",
+      "predicat": "administratrice",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je suis administratrice réseau à Atelier Saint-Clair.",
+      "debut": 8,
+      "fin": 23,
+      "debut_original": 660,
+      "fin_original": 675
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#03:event:67-72",
+      "id_passage": "CASE_052/interview_001#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 67,
+      "fin": 72,
+      "debut_original": 719,
+      "fin_original": 724
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#07:event:27-34",
+      "id_passage": "CASE_052/interview_001#07",
+      "doublon_de": null,
+      "action": "ouvrir",
+      "predicat": "ouverte",
+      "participants": [
+        {
+          "valeur_originale": "une porte secondaire",
+          "valeur_normalisee": "une porte secondaire"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 27,
+      "fin": 34,
+      "debut_original": 1308,
+      "fin_original": 1315
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#07:event:68-75",
+      "id_passage": "CASE_052/interview_001#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 68,
+      "fin": 75,
+      "debut_original": 1349,
+      "fin_original": 1356
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#07:event:105-115",
+      "id_passage": "CASE_052/interview_001#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 105,
+      "fin": 115,
+      "debut_original": 1386,
+      "fin_original": 1396
+    },
+    {
+      "id_evenement": "CASE_052/interview_001#07:event:119-124",
+      "id_passage": "CASE_052/interview_001#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "une porte secondaire a été ouverte avec un badge non attribué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 119,
+      "fin": 124,
+      "debut_original": 1400,
+      "fin_original": 1405
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_052/interview_001#01:event:20-25:relation:1",
+      "id_evenement": "CASE_052/interview_001#01:event:20-25",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:20-25:relation:2",
+      "id_evenement": "CASE_052/interview_001#01:event:20-25",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_052/interview_001#01:entity:64-68:location",
+      "valeur_cible": "Parc",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": 273,
+      "fin_original": 277
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:20-25:relation:3",
+      "id_evenement": "CASE_052/interview_001#01:event:20-25",
+      "type_relation": "OCCURS_ON",
+      "id_entite": "CASE_052/interview_001#01:entity:3-16:date",
+      "valeur_cible": "06 avril 2025",
+      "type_cible": "DATE",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": 212,
+      "fin_original": 225
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:102-110:relation:4",
+      "id_evenement": "CASE_052/interview_001#01:event:102-110",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:102-110:relation:5",
+      "id_evenement": "CASE_052/interview_001#01:event:102-110",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un élément",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:158-168:relation:6",
+      "id_evenement": "CASE_052/interview_001#01:event:158-168",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le visiteur",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:158-168:relation:7",
+      "id_evenement": "CASE_052/interview_001#01:event:158-168",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "invité",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:158-168:relation:8",
+      "id_evenement": "CASE_052/interview_001#01:event:158-168",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_052/interview_001#01:entity:184-191:time",
+      "valeur_cible": "10 h 04",
+      "type_cible": "TIME",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": 393,
+      "fin_original": 400
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:201-207:relation:9",
+      "id_evenement": "CASE_052/interview_001#01:event:201-207",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cet événement",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:237-245:relation:10",
+      "id_evenement": "CASE_052/interview_001#01:event:237-245",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:237-245:relation:11",
+      "id_evenement": "CASE_052/interview_001#01:event:237-245",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'horloge",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:293-301:relation:12",
+      "id_evenement": "CASE_052/interview_001#01:event:293-301",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:293-301:relation:13",
+      "id_evenement": "CASE_052/interview_001#01:event:293-301",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un reçu thermique",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:368-373:relation:14",
+      "id_evenement": "CASE_052/interview_001#01:event:368-373",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "qui",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:368-373:relation:15",
+      "id_evenement": "CASE_052/interview_001#01:event:368-373",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#01:event:368-373:relation:16",
+      "id_evenement": "CASE_052/interview_001#01:event:368-373",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "là",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#03:event:8-23:relation:17",
+      "id_evenement": "CASE_052/interview_001#03:event:8-23",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#03:event:67-72:relation:18",
+      "id_evenement": "CASE_052/interview_001#03:event:67-72",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#03:event:67-72:relation:19",
+      "id_evenement": "CASE_052/interview_001#03:event:67-72",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#07:event:27-34:relation:20",
+      "id_evenement": "CASE_052/interview_001#07:event:27-34",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une porte secondaire",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#07:event:68-75:relation:21",
+      "id_evenement": "CASE_052/interview_001#07:event:68-75",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_052/interview_001#07:event:119-124:relation:22",
+      "id_evenement": "CASE_052/interview_001#07:event:119-124",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_052/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

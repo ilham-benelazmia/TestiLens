@@ -1,0 +1,659 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_044",
+  "id_entretien": "CASE_044/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_044",
+      "titre": "Le Faux héritier",
+      "categorie": "Usurpations et secrets d'identité",
+      "date_faits_texte": "07 juin 2025",
+      "date_faits": "2025-06-07",
+      "site": "Galerie du Passage",
+      "voie": "avenue du Parc",
+      "incident": "revendication d'un héritage sous une identité douteuse",
+      "personne_centrale": "Omar Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:45.346705"
+    },
+    "entretien": {
+      "id_entretien": "CASE_044/interview_002",
+      "id_dossier": "CASE_044",
+      "id_personne": "CASE_044/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:45.480417",
+      "transcription_originale": "CASE_044 — Entretien interview_002\nSofia Amrani | collègue | Déclaration fictive\nIdentification\nNom — Sofia Amrani\nRôle — collègue\nAffaire — CASE_044 — Le Faux héritier\nDéclaration\nMon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : la copie\nd'acte fournie ne porte pas le sceau habituel. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue à Galerie du Passage. Mon rôle m'a donné accès à la zone\nou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Galerie du Passage.\nLe document que j'ai consulté indique : la copie d'acte fournie ne porte pas le sceau habituel. Cette information provient\ndu registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar\nNaciri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le registre d'état civil ne confirme pas encore le lien\nrevendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_044/interview_002.pdf",
+      "sha256": "a9c9ee6cce5055267ce5e41ec97948ad187dcda31d760d1a92d0f69ec11f475a"
+    },
+    "personne": {
+      "id_personne": "CASE_044/P2",
+      "id_dossier": "CASE_044",
+      "nom": "Sofia Amrani",
+      "role": "collègue",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_044 — Entretien interview_002\nSofia Amrani | collègue | Déclaration fictive\nIdentification\nNom — Sofia Amrani\nRôle — collègue\nAffaire — CASE_044 — Le Faux héritier\nDéclaration\nMon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : la copie\nd'acte fournie ne porte pas le sceau habituel. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue à Galerie du Passage. Mon rôle m'a donné accès à la zone\nou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Galerie du Passage.\nLe document que j'ai consulté indique : la copie d'acte fournie ne porte pas le sceau habituel. Cette information provient\ndu registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar\nNaciri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le registre d'état civil ne confirme pas encore le lien\nrevendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_044/interview_002#01",
+        "id_entretien": "CASE_044/interview_002",
+        "id_dossier": "CASE_044",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : la copie d'acte fournie ne porte pas le sceau habituel. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits.",
+        "debut": 181,
+        "fin": 527,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_002#02",
+        "id_entretien": "CASE_044/interview_002",
+        "id_dossier": "CASE_044",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 550,
+        "fin": 590,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_002#03",
+        "id_entretien": "CASE_044/interview_002",
+        "id_dossier": "CASE_044",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis collègue à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 593,
+        "fin": 734,
+        "id_passage_question": "CASE_044/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_002#04",
+        "id_entretien": "CASE_044/interview_002",
+        "id_dossier": "CASE_044",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 735,
+        "fin": 774,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_002#05",
+        "id_entretien": "CASE_044/interview_002",
+        "id_dossier": "CASE_044",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : la copie d'acte fournie ne porte pas le sceau habituel. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits.",
+        "debut": 777,
+        "fin": 1123,
+        "id_passage_question": "CASE_044/interview_002#04",
+        "doublon_de": "CASE_044/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_044/interview_002#06",
+        "id_entretien": "CASE_044/interview_002",
+        "id_dossier": "CASE_044",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1124,
+        "fin": 1173,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_002#07",
+        "id_entretien": "CASE_044/interview_002",
+        "id_dossier": "CASE_044",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1176,
+        "fin": 1320,
+        "id_passage_question": "CASE_044/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_044/interview_002#01:entity:50-68:location",
+      "texte": "Galerie du Passage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Galerie du Passage",
+      "valeur_normalisee": "galerie du passage",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 68,
+      "debut_original": 231,
+      "fin_original": 249,
+      "id_passage": "CASE_044/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_044/interview_002#01:entity:307-318:person",
+      "texte": "Omar Naciri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Omar Naciri",
+      "valeur_normalisee": "omar naciri",
+      "statut_normalisation": "normalized",
+      "debut": 307,
+      "fin": 318,
+      "debut_original": 488,
+      "fin_original": 499,
+      "id_passage": "CASE_044/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_044/interview_002#01:event:37-47",
+      "id_passage": "CASE_044/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Galerie du Passage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Galerie du Passage.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 218,
+      "fin_original": 228
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#01:event:91-99",
+      "id_passage": "CASE_044/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la copie d'acte fournie ne porte pas le sceau habituel.",
+      "debut": 91,
+      "fin": 99,
+      "debut_original": 272,
+      "fin_original": 280
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#01:event:100-107",
+      "id_passage": "CASE_044/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la copie d'acte fournie ne porte pas le sceau habituel.",
+      "debut": 100,
+      "fin": 107,
+      "debut_original": 281,
+      "fin_original": 288
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#01:event:137-142",
+      "id_passage": "CASE_044/interview_002#01",
+      "doublon_de": null,
+      "action": "porte",
+      "predicat": "porte",
+      "participants": [
+        {
+          "valeur_originale": "la copie",
+          "valeur_normalisee": "la copie"
+        },
+        {
+          "valeur_originale": "le sceau habituel",
+          "valeur_normalisee": "le sceau habituel"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la copie d'acte fournie ne porte pas le sceau habituel.",
+      "debut": 137,
+      "fin": 142,
+      "debut_original": 318,
+      "fin_original": 323
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#01:event:184-192",
+      "id_passage": "CASE_044/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 184,
+      "fin": 192,
+      "debut_original": 365,
+      "fin_original": 373
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#01:event:239-250",
+      "id_passage": "CASE_044/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 239,
+      "fin": 250,
+      "debut_original": 420,
+      "fin_original": 431
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#01:event:304-306",
+      "id_passage": "CASE_044/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Omar Naciri",
+          "valeur_normalisee": "omar naciri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Omar Naciri au moment précis des faits.",
+      "debut": 304,
+      "fin": 306,
+      "debut_original": 485,
+      "fin_original": 487
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#03:event:52-57",
+      "id_passage": "CASE_044/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 52,
+      "fin": 57,
+      "debut_original": 645,
+      "fin_original": 650
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#07:event:28-36",
+      "id_passage": "CASE_044/interview_002#07",
+      "doublon_de": null,
+      "action": "confirmer",
+      "predicat": "confirme",
+      "participants": [
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "le lien revendiqué",
+          "valeur_normalisee": "le lien revendiqué"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 28,
+      "fin": 36,
+      "debut_original": 1204,
+      "fin_original": 1212
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#07:event:73-80",
+      "id_passage": "CASE_044/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 73,
+      "fin": 80,
+      "debut_original": 1249,
+      "fin_original": 1256
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#07:event:110-120",
+      "id_passage": "CASE_044/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 110,
+      "fin": 120,
+      "debut_original": 1286,
+      "fin_original": 1296
+    },
+    {
+      "id_evenement": "CASE_044/interview_002#07:event:124-129",
+      "id_passage": "CASE_044/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 124,
+      "fin": 129,
+      "debut_original": 1300,
+      "fin_original": 1305
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_044/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_044/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_044/interview_002#01:entity:50-68:location",
+      "valeur_cible": "Galerie du Passage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": 231,
+      "fin_original": 249
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:91-99:relation:2",
+      "id_evenement": "CASE_044/interview_002#01:event:91-99",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:91-99:relation:3",
+      "id_evenement": "CASE_044/interview_002#01:event:91-99",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:100-107:relation:4",
+      "id_evenement": "CASE_044/interview_002#01:event:100-107",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:137-142:relation:5",
+      "id_evenement": "CASE_044/interview_002#01:event:137-142",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la copie",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:137-142:relation:6",
+      "id_evenement": "CASE_044/interview_002#01:event:137-142",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le sceau habituel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:184-192:relation:7",
+      "id_evenement": "CASE_044/interview_002#01:event:184-192",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:184-192:relation:8",
+      "id_evenement": "CASE_044/interview_002#01:event:184-192",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:184-192:relation:9",
+      "id_evenement": "CASE_044/interview_002#01:event:184-192",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:184-192:relation:10",
+      "id_evenement": "CASE_044/interview_002#01:event:184-192",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:239-250:relation:11",
+      "id_evenement": "CASE_044/interview_002#01:event:239-250",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:304-306:relation:12",
+      "id_evenement": "CASE_044/interview_002#01:event:304-306",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#01:event:304-306:relation:13",
+      "id_evenement": "CASE_044/interview_002#01:event:304-306",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_044/interview_002#01:entity:307-318:person",
+      "valeur_cible": "Omar Naciri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#01",
+      "debut_original": 488,
+      "fin_original": 499
+    },
+    {
+      "id_relation": "CASE_044/interview_002#03:event:52-57:relation:14",
+      "id_evenement": "CASE_044/interview_002#03:event:52-57",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#03:event:52-57:relation:15",
+      "id_evenement": "CASE_044/interview_002#03:event:52-57",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#07:event:28-36:relation:16",
+      "id_evenement": "CASE_044/interview_002#07:event:28-36",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#07:event:28-36:relation:17",
+      "id_evenement": "CASE_044/interview_002#07:event:28-36",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lien revendiqué",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#07:event:73-80:relation:18",
+      "id_evenement": "CASE_044/interview_002#07:event:73-80",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_002#07:event:124-129:relation:19",
+      "id_evenement": "CASE_044/interview_002#07:event:124-129",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

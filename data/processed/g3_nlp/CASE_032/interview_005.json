@@ -1,0 +1,571 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_032",
+  "id_entretien": "CASE_032/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_032",
+      "titre": "Le Visage dans la vitre",
+      "categorie": "Agressions et incidents",
+      "date_faits_texte": "21 juin 2025",
+      "date_faits": "2025-06-21",
+      "site": "Galerie du Passage",
+      "voie": "impasse des Lilas",
+      "incident": "reconnaissance contestée à travers une vitre",
+      "personne_centrale": "Hicham Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:42.259532"
+    },
+    "entretien": {
+      "id_entretien": "CASE_032/interview_005",
+      "id_dossier": "CASE_032",
+      "id_personne": "CASE_032/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:42.486189",
+      "transcription_originale": "CASE_032 — Entretien interview_005\nSamir Mouline | responsable du site | Déclaration fictive\nIdentification\nNom — Samir Mouline\nRôle — responsable du site\nAffaire — CASE_032 — Le Visage dans la vitre\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que la description\ninitiale ne mentionne pas de cicatrice. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable\nni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis responsable du site à Galerie du Passage. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que la description initiale ne mentionne pas de cicatrice. Cette vérification ne permet\npas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — la description initiale ne mentionne pas de cicatrice Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_032/interview_005.pdf",
+      "sha256": "b536d894ec7c5bdb9fea50dac75a1c5bbc7d8dc61afb32f080dbe57a9dbff512"
+    },
+    "personne": {
+      "id_personne": "CASE_032/P5",
+      "id_dossier": "CASE_032",
+      "nom": "Samir Mouline",
+      "role": "responsable du site",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_032 — Entretien interview_005\nSamir Mouline | responsable du site | Déclaration fictive\nIdentification\nNom — Samir Mouline\nRôle — responsable du site\nAffaire — CASE_032 — Le Visage dans la vitre\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que la description\ninitiale ne mentionne pas de cicatrice. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable\nni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis responsable du site à Galerie du Passage. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que la description initiale ne mentionne pas de cicatrice. Cette vérification ne permet\npas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — la description initiale ne mentionne pas de cicatrice Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_032/interview_005#01",
+        "id_entretien": "CASE_032/interview_005",
+        "id_dossier": "CASE_032",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que la description initiale ne mentionne pas de cicatrice. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 212,
+        "fin": 499,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_032/interview_005#02",
+        "id_entretien": "CASE_032/interview_005",
+        "id_dossier": "CASE_032",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 522,
+        "fin": 562,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_032/interview_005#03",
+        "id_entretien": "CASE_032/interview_005",
+        "id_dossier": "CASE_032",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis responsable du site à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 565,
+        "fin": 717,
+        "id_passage_question": "CASE_032/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_032/interview_005#04",
+        "id_entretien": "CASE_032/interview_005",
+        "id_dossier": "CASE_032",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 718,
+        "fin": 757,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_032/interview_005#05",
+        "id_entretien": "CASE_032/interview_005",
+        "id_dossier": "CASE_032",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que la description initiale ne mentionne pas de cicatrice. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 760,
+        "fin": 1047,
+        "id_passage_question": "CASE_032/interview_005#04",
+        "doublon_de": "CASE_032/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_032/interview_005#06",
+        "id_entretien": "CASE_032/interview_005",
+        "id_dossier": "CASE_032",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1048,
+        "fin": 1097,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_032/interview_005#07",
+        "id_entretien": "CASE_032/interview_005",
+        "id_dossier": "CASE_032",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "la description initiale ne mentionne pas de cicatrice Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1100,
+        "fin": 1231,
+        "id_passage_question": "CASE_032/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_032/interview_005#01:entity:72-90:location",
+      "texte": "Galerie du Passage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Galerie du Passage",
+      "valeur_normalisee": "galerie du passage",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 90,
+      "debut_original": 284,
+      "fin_original": 302,
+      "id_passage": "CASE_032/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_032/interview_005#01:event:9-18",
+      "id_passage": "CASE_032/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 221,
+      "fin_original": 230
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#01:event:45-53",
+      "id_passage": "CASE_032/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [
+        "Galerie du Passage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 257,
+      "fin_original": 265
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#01:event:97-105",
+      "id_passage": "CASE_032/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que la description initiale ne mentionne pas de cicatrice.",
+      "debut": 97,
+      "fin": 105,
+      "debut_original": 309,
+      "fin_original": 317
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#01:event:137-146",
+      "id_passage": "CASE_032/interview_005#01",
+      "doublon_de": null,
+      "action": "mentionner",
+      "predicat": "mentionne",
+      "participants": [
+        {
+          "valeur_originale": "la description initiale",
+          "valeur_normalisee": "la description initiale"
+        },
+        {
+          "valeur_originale": "de cicatrice",
+          "valeur_normalisee": "de cicatrice"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que la description initiale ne mentionne pas de cicatrice.",
+      "debut": 137,
+      "fin": 146,
+      "debut_original": 349,
+      "fin_original": 358
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#01:event:187-193",
+      "id_passage": "CASE_032/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 187,
+      "fin": 193,
+      "debut_original": 399,
+      "fin_original": 405
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#01:event:215-225",
+      "id_passage": "CASE_032/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 215,
+      "fin": 225,
+      "debut_original": 427,
+      "fin_original": 437
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#01:event:256-268",
+      "id_passage": "CASE_032/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 256,
+      "fin": 268,
+      "debut_original": 468,
+      "fin_original": 480
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#03:event:63-68",
+      "id_passage": "CASE_032/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 63,
+      "fin": 68,
+      "debut_original": 628,
+      "fin_original": 633
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#07:event:27-36",
+      "id_passage": "CASE_032/interview_005#07",
+      "doublon_de": null,
+      "action": "mentionner",
+      "predicat": "mentionne",
+      "participants": [
+        {
+          "valeur_originale": "la description initiale",
+          "valeur_normalisee": "la description initiale"
+        },
+        {
+          "valeur_originale": "de cicatrice",
+          "valeur_normalisee": "de cicatrice"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la description initiale ne mentionne pas de cicatrice Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 27,
+      "fin": 36,
+      "debut_original": 1127,
+      "fin_original": 1136
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#07:event:60-67",
+      "id_passage": "CASE_032/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la description initiale ne mentionne pas de cicatrice Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 60,
+      "fin": 67,
+      "debut_original": 1160,
+      "fin_original": 1167
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#07:event:97-107",
+      "id_passage": "CASE_032/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la description initiale ne mentionne pas de cicatrice Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 97,
+      "fin": 107,
+      "debut_original": 1197,
+      "fin_original": 1207
+    },
+    {
+      "id_evenement": "CASE_032/interview_005#07:event:111-116",
+      "id_passage": "CASE_032/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la description initiale ne mentionne pas de cicatrice Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 111,
+      "fin": 116,
+      "debut_original": 1211,
+      "fin_original": 1216
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_032/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_032/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_032/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#01:event:45-53:relation:3",
+      "id_evenement": "CASE_032/interview_005#01:event:45-53",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_032/interview_005#01:entity:72-90:location",
+      "valeur_cible": "Galerie du Passage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_032/interview_005#01",
+      "debut_original": 284,
+      "fin_original": 302
+    },
+    {
+      "id_relation": "CASE_032/interview_005#01:event:97-105:relation:4",
+      "id_evenement": "CASE_032/interview_005#01:event:97-105",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#01:event:137-146:relation:5",
+      "id_evenement": "CASE_032/interview_005#01:event:137-146",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la description initiale",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#01:event:137-146:relation:6",
+      "id_evenement": "CASE_032/interview_005#01:event:137-146",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "de cicatrice",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#01:event:187-193:relation:7",
+      "id_evenement": "CASE_032/interview_005#01:event:187-193",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#01:event:215-225:relation:8",
+      "id_evenement": "CASE_032/interview_005#01:event:215-225",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#03:event:63-68:relation:9",
+      "id_evenement": "CASE_032/interview_005#03:event:63-68",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#03:event:63-68:relation:10",
+      "id_evenement": "CASE_032/interview_005#03:event:63-68",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#07:event:27-36:relation:11",
+      "id_evenement": "CASE_032/interview_005#07:event:27-36",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la description initiale",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#07:event:27-36:relation:12",
+      "id_evenement": "CASE_032/interview_005#07:event:27-36",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "de cicatrice",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#07:event:60-67:relation:13",
+      "id_evenement": "CASE_032/interview_005#07:event:60-67",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_032/interview_005#07:event:111-116:relation:14",
+      "id_evenement": "CASE_032/interview_005#07:event:111-116",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_032/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

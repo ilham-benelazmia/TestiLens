@@ -1,0 +1,528 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_016",
+  "id_entretien": "CASE_016/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_016",
+      "titre": "Le Sac de la rame 6",
+      "categorie": "Vols et cambriolages",
+      "date_faits_texte": "23 avril 2025",
+      "date_faits": "2025-04-23",
+      "site": "Atelier Saint-Clair",
+      "voie": "impasse des Lilas",
+      "incident": "sac de plans disparu dans un transport",
+      "personne_centrale": "Rachid Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:37.368642"
+    },
+    "entretien": {
+      "id_entretien": "CASE_016/interview_005",
+      "id_dossier": "CASE_016",
+      "id_personne": "CASE_016/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:37.617049",
+      "transcription_originale": "CASE_016 — Entretien interview_005\nMehdi Mouline | responsable des inventaires | Déclaration fictive\nIdentification\nNom — Mehdi Mouline\nRôle — responsable des inventaires\nAffaire — CASE_016 — Le Sac de la rame 6\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que un ticket de\ncorrespondance a été retrouvé à bord. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable\nni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis responsable des inventaires à Atelier Saint-Clair. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nAtelier Saint-Clair. J'ai constaté que un ticket de correspondance a été retrouvé à bord. Cette vérification ne permet pas,\nà elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — un ticket de correspondance a été retrouvé à bord Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_016/interview_005.pdf",
+      "sha256": "e700597a16a9b003fe54609a6e7e4ecb97843d15ad25fd64066728aef8081229"
+    },
+    "personne": {
+      "id_personne": "CASE_016/P5",
+      "id_dossier": "CASE_016",
+      "nom": "Mehdi Mouline",
+      "role": "responsable des inventaires",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_016 — Entretien interview_005\nMehdi Mouline | responsable des inventaires | Déclaration fictive\nIdentification\nNom — Mehdi Mouline\nRôle — responsable des inventaires\nAffaire — CASE_016 — Le Sac de la rame 6\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que un ticket de\ncorrespondance a été retrouvé à bord. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable\nni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis responsable des inventaires à Atelier Saint-Clair. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nAtelier Saint-Clair. J'ai constaté que un ticket de correspondance a été retrouvé à bord. Cette vérification ne permet pas,\nà elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — un ticket de correspondance a été retrouvé à bord Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_016/interview_005#01",
+        "id_entretien": "CASE_016/interview_005",
+        "id_dossier": "CASE_016",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que un ticket de correspondance a été retrouvé à bord. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 224,
+        "fin": 508,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_005#02",
+        "id_entretien": "CASE_016/interview_005",
+        "id_dossier": "CASE_016",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 531,
+        "fin": 571,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_005#03",
+        "id_entretien": "CASE_016/interview_005",
+        "id_dossier": "CASE_016",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis responsable des inventaires à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 574,
+        "fin": 735,
+        "id_passage_question": "CASE_016/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_005#04",
+        "id_entretien": "CASE_016/interview_005",
+        "id_dossier": "CASE_016",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 736,
+        "fin": 775,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_005#05",
+        "id_entretien": "CASE_016/interview_005",
+        "id_dossier": "CASE_016",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair. J'ai constaté que un ticket de correspondance a été retrouvé à bord. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 778,
+        "fin": 1062,
+        "id_passage_question": "CASE_016/interview_005#04",
+        "doublon_de": "CASE_016/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_016/interview_005#06",
+        "id_entretien": "CASE_016/interview_005",
+        "id_dossier": "CASE_016",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1063,
+        "fin": 1112,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_005#07",
+        "id_entretien": "CASE_016/interview_005",
+        "id_dossier": "CASE_016",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1115,
+        "fin": 1242,
+        "id_passage_question": "CASE_016/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_016/interview_005#01:entity:72-91:person",
+      "texte": "Atelier Saint-Clair",
+      "type_entite": "PERSON",
+      "valeur_originale": "Atelier Saint-Clair",
+      "valeur_normalisee": "atelier saint-clair",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 91,
+      "debut_original": 296,
+      "fin_original": 315,
+      "id_passage": "CASE_016/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_016/interview_005#01:event:9-18",
+      "id_passage": "CASE_016/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 233,
+      "fin_original": 242
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#01:event:45-53",
+      "id_passage": "CASE_016/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Atelier Saint-Clair.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 269,
+      "fin_original": 277
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#01:event:98-106",
+      "id_passage": "CASE_016/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que un ticket de correspondance a été retrouvé à bord.",
+      "debut": 98,
+      "fin": 106,
+      "debut_original": 322,
+      "fin_original": 330
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#01:event:145-153",
+      "id_passage": "CASE_016/interview_005#01",
+      "doublon_de": null,
+      "action": "retrouver",
+      "predicat": "retrouvé",
+      "participants": [
+        {
+          "valeur_originale": "un ticket",
+          "valeur_normalisee": "un ticket"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que un ticket de correspondance a été retrouvé à bord.",
+      "debut": 145,
+      "fin": 153,
+      "debut_original": 369,
+      "fin_original": 377
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#01:event:184-190",
+      "id_passage": "CASE_016/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 184,
+      "fin": 190,
+      "debut_original": 408,
+      "fin_original": 414
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#01:event:212-222",
+      "id_passage": "CASE_016/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 212,
+      "fin": 222,
+      "debut_original": 436,
+      "fin_original": 446
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#01:event:253-265",
+      "id_passage": "CASE_016/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 253,
+      "fin": 265,
+      "debut_original": 477,
+      "fin_original": 489
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#03:event:72-77",
+      "id_passage": "CASE_016/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 72,
+      "fin": 77,
+      "debut_original": 646,
+      "fin_original": 651
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#07:event:34-42",
+      "id_passage": "CASE_016/interview_005#07",
+      "doublon_de": null,
+      "action": "retrouver",
+      "predicat": "retrouvé",
+      "participants": [
+        {
+          "valeur_originale": "un ticket",
+          "valeur_normalisee": "un ticket"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 34,
+      "fin": 42,
+      "debut_original": 1149,
+      "fin_original": 1157
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#07:event:56-63",
+      "id_passage": "CASE_016/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 56,
+      "fin": 63,
+      "debut_original": 1171,
+      "fin_original": 1178
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#07:event:93-103",
+      "id_passage": "CASE_016/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 93,
+      "fin": 103,
+      "debut_original": 1208,
+      "fin_original": 1218
+    },
+    {
+      "id_evenement": "CASE_016/interview_005#07:event:107-112",
+      "id_passage": "CASE_016/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 107,
+      "fin": 112,
+      "debut_original": 1222,
+      "fin_original": 1227
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_016/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_016/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_016/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#01:event:98-106:relation:3",
+      "id_evenement": "CASE_016/interview_005#01:event:98-106",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#01:event:145-153:relation:4",
+      "id_evenement": "CASE_016/interview_005#01:event:145-153",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un ticket",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#01:event:184-190:relation:5",
+      "id_evenement": "CASE_016/interview_005#01:event:184-190",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#01:event:212-222:relation:6",
+      "id_evenement": "CASE_016/interview_005#01:event:212-222",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#03:event:72-77:relation:7",
+      "id_evenement": "CASE_016/interview_005#03:event:72-77",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#03:event:72-77:relation:8",
+      "id_evenement": "CASE_016/interview_005#03:event:72-77",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#07:event:34-42:relation:9",
+      "id_evenement": "CASE_016/interview_005#07:event:34-42",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un ticket",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#07:event:56-63:relation:10",
+      "id_evenement": "CASE_016/interview_005#07:event:56-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_005#07:event:107-112:relation:11",
+      "id_evenement": "CASE_016/interview_005#07:event:107-112",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

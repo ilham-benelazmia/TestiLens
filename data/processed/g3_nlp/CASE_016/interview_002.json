@@ -1,0 +1,647 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_016",
+  "id_entretien": "CASE_016/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_016",
+      "titre": "Le Sac de la rame 6",
+      "categorie": "Vols et cambriolages",
+      "date_faits_texte": "23 avril 2025",
+      "date_faits": "2025-04-23",
+      "site": "Atelier Saint-Clair",
+      "voie": "impasse des Lilas",
+      "incident": "sac de plans disparu dans un transport",
+      "personne_centrale": "Rachid Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:37.368642"
+    },
+    "entretien": {
+      "id_entretien": "CASE_016/interview_002",
+      "id_dossier": "CASE_016",
+      "id_personne": "CASE_016/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:37.489075",
+      "transcription_originale": "CASE_016 — Entretien interview_002\nInès Amrani | technicien d'alarme | Déclaration fictive\nIdentification\nNom — Inès Amrani\nRôle — technicien d'alarme\nAffaire — CASE_016 — Le Sac de la rame 6\nDéclaration\nMon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : le trajet a\ncomporté un arrêt imprévu de quatre minutes. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien d'alarme à Atelier Saint-Clair. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Atelier Saint-Clair.\nLe document que j'ai consulté indique : le trajet a comporté un arrêt imprévu de quatre minutes. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nRachid Naciri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — un ticket de correspondance a été retrouvé à bord Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_016/interview_002.pdf",
+      "sha256": "1dee443997dc586111f465c7471a0da89a62eb2d471502f1579592b56cc57319"
+    },
+    "personne": {
+      "id_personne": "CASE_016/P2",
+      "id_dossier": "CASE_016",
+      "nom": "Inès Amrani",
+      "role": "technicien d'alarme",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_016 — Entretien interview_002\nInès Amrani | technicien d'alarme | Déclaration fictive\nIdentification\nNom — Inès Amrani\nRôle — technicien d'alarme\nAffaire — CASE_016 — Le Sac de la rame 6\nDéclaration\nMon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : le trajet a\ncomporté un arrêt imprévu de quatre minutes. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien d'alarme à Atelier Saint-Clair. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Atelier Saint-Clair.\nLe document que j'ai consulté indique : le trajet a comporté un arrêt imprévu de quatre minutes. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nRachid Naciri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — un ticket de correspondance a été retrouvé à bord Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_016/interview_002#01",
+        "id_entretien": "CASE_016/interview_002",
+        "id_dossier": "CASE_016",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : le trajet a comporté un arrêt imprévu de quatre minutes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits.",
+        "debut": 204,
+        "fin": 554,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_002#02",
+        "id_entretien": "CASE_016/interview_002",
+        "id_dossier": "CASE_016",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 577,
+        "fin": 617,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_002#03",
+        "id_entretien": "CASE_016/interview_002",
+        "id_dossier": "CASE_016",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis technicien d'alarme à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 620,
+        "fin": 773,
+        "id_passage_question": "CASE_016/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_002#04",
+        "id_entretien": "CASE_016/interview_002",
+        "id_dossier": "CASE_016",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 774,
+        "fin": 813,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_002#05",
+        "id_entretien": "CASE_016/interview_002",
+        "id_dossier": "CASE_016",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : le trajet a comporté un arrêt imprévu de quatre minutes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits.",
+        "debut": 816,
+        "fin": 1166,
+        "id_passage_question": "CASE_016/interview_002#04",
+        "doublon_de": "CASE_016/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_016/interview_002#06",
+        "id_entretien": "CASE_016/interview_002",
+        "id_dossier": "CASE_016",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1167,
+        "fin": 1216,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_016/interview_002#07",
+        "id_entretien": "CASE_016/interview_002",
+        "id_dossier": "CASE_016",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1219,
+        "fin": 1346,
+        "id_passage_question": "CASE_016/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_016/interview_002#01:entity:50-69:person",
+      "texte": "Atelier Saint-Clair",
+      "type_entite": "PERSON",
+      "valeur_originale": "Atelier Saint-Clair",
+      "valeur_normalisee": "atelier saint-clair",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 69,
+      "debut_original": 254,
+      "fin_original": 273,
+      "id_passage": "CASE_016/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_016/interview_002#01:entity:309-322:person",
+      "texte": "Rachid Naciri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Rachid Naciri",
+      "valeur_normalisee": "rachid naciri",
+      "statut_normalisation": "normalized",
+      "debut": 309,
+      "fin": 322,
+      "debut_original": 513,
+      "fin_original": 526,
+      "id_passage": "CASE_016/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_016/interview_002#01:event:37-47",
+      "id_passage": "CASE_016/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Atelier Saint-Clair.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 241,
+      "fin_original": 251
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#01:event:92-100",
+      "id_passage": "CASE_016/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le trajet a comporté un arrêt imprévu de quatre minutes.",
+      "debut": 92,
+      "fin": 100,
+      "debut_original": 296,
+      "fin_original": 304
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#01:event:101-108",
+      "id_passage": "CASE_016/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le trajet a comporté un arrêt imprévu de quatre minutes.",
+      "debut": 101,
+      "fin": 108,
+      "debut_original": 305,
+      "fin_original": 312
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#01:event:123-131",
+      "id_passage": "CASE_016/interview_002#01",
+      "doublon_de": null,
+      "action": "comporter",
+      "predicat": "comporté",
+      "participants": [
+        {
+          "valeur_originale": "le trajet",
+          "valeur_normalisee": "le trajet"
+        },
+        {
+          "valeur_originale": "un arrêt",
+          "valeur_normalisee": "un arrêt"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le trajet a comporté un arrêt imprévu de quatre minutes.",
+      "debut": 123,
+      "fin": 131,
+      "debut_original": 327,
+      "fin_original": 335
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#01:event:141-148",
+      "id_passage": "CASE_016/interview_002#01",
+      "doublon_de": null,
+      "action": "imprévu",
+      "predicat": "imprévu",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le trajet a comporté un arrêt imprévu de quatre minutes.",
+      "debut": 141,
+      "fin": 148,
+      "debut_original": 345,
+      "fin_original": 352
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#01:event:186-194",
+      "id_passage": "CASE_016/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 186,
+      "fin": 194,
+      "debut_original": 390,
+      "fin_original": 398
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#01:event:241-252",
+      "id_passage": "CASE_016/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 241,
+      "fin": 252,
+      "debut_original": 445,
+      "fin_original": 456
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#01:event:306-308",
+      "id_passage": "CASE_016/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Rachid Naciri",
+          "valeur_normalisee": "rachid naciri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Rachid Naciri au moment précis des faits.",
+      "debut": 306,
+      "fin": 308,
+      "debut_original": 510,
+      "fin_original": 512
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#03:event:64-69",
+      "id_passage": "CASE_016/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 64,
+      "fin": 69,
+      "debut_original": 684,
+      "fin_original": 689
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#07:event:34-42",
+      "id_passage": "CASE_016/interview_002#07",
+      "doublon_de": null,
+      "action": "retrouver",
+      "predicat": "retrouvé",
+      "participants": [
+        {
+          "valeur_originale": "un ticket",
+          "valeur_normalisee": "un ticket"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 34,
+      "fin": 42,
+      "debut_original": 1253,
+      "fin_original": 1261
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#07:event:56-63",
+      "id_passage": "CASE_016/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 56,
+      "fin": 63,
+      "debut_original": 1275,
+      "fin_original": 1282
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#07:event:93-103",
+      "id_passage": "CASE_016/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 93,
+      "fin": 103,
+      "debut_original": 1312,
+      "fin_original": 1322
+    },
+    {
+      "id_evenement": "CASE_016/interview_002#07:event:107-112",
+      "id_passage": "CASE_016/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "un ticket de correspondance a été retrouvé à bord Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 107,
+      "fin": 112,
+      "debut_original": 1326,
+      "fin_original": 1331
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_016/interview_002#01:event:92-100:relation:1",
+      "id_evenement": "CASE_016/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:92-100:relation:2",
+      "id_evenement": "CASE_016/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:101-108:relation:3",
+      "id_evenement": "CASE_016/interview_002#01:event:101-108",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:123-131:relation:4",
+      "id_evenement": "CASE_016/interview_002#01:event:123-131",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le trajet",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:123-131:relation:5",
+      "id_evenement": "CASE_016/interview_002#01:event:123-131",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un arrêt",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:186-194:relation:6",
+      "id_evenement": "CASE_016/interview_002#01:event:186-194",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:186-194:relation:7",
+      "id_evenement": "CASE_016/interview_002#01:event:186-194",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:186-194:relation:8",
+      "id_evenement": "CASE_016/interview_002#01:event:186-194",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:186-194:relation:9",
+      "id_evenement": "CASE_016/interview_002#01:event:186-194",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:241-252:relation:10",
+      "id_evenement": "CASE_016/interview_002#01:event:241-252",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:306-308:relation:11",
+      "id_evenement": "CASE_016/interview_002#01:event:306-308",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#01:event:306-308:relation:12",
+      "id_evenement": "CASE_016/interview_002#01:event:306-308",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_016/interview_002#01:entity:309-322:person",
+      "valeur_cible": "Rachid Naciri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#01",
+      "debut_original": 513,
+      "fin_original": 526
+    },
+    {
+      "id_relation": "CASE_016/interview_002#03:event:64-69:relation:13",
+      "id_evenement": "CASE_016/interview_002#03:event:64-69",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#03:event:64-69:relation:14",
+      "id_evenement": "CASE_016/interview_002#03:event:64-69",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#07:event:34-42:relation:15",
+      "id_evenement": "CASE_016/interview_002#07:event:34-42",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un ticket",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#07:event:56-63:relation:16",
+      "id_evenement": "CASE_016/interview_002#07:event:56-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_016/interview_002#07:event:107-112:relation:17",
+      "id_evenement": "CASE_016/interview_002#07:event:107-112",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_016/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

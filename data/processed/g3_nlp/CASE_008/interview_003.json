@@ -1,0 +1,598 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_008",
+  "id_entretien": "CASE_008/interview_003",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_008",
+      "titre": "Le Jardin des rendez-vous",
+      "categorie": "Disparitions",
+      "date_faits_texte": "24 juin 2025",
+      "date_faits": "2025-06-24",
+      "site": "Galerie du Passage",
+      "voie": "impasse des Lilas",
+      "incident": "absence après une promenade",
+      "personne_centrale": "Yanis Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:35.235736"
+    },
+    "entretien": {
+      "id_entretien": "CASE_008/interview_003",
+      "id_dossier": "CASE_008",
+      "id_personne": "CASE_008/P3",
+      "code_entretien": "interview_003",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:35.405481",
+      "transcription_originale": "CASE_008 — Entretien interview_003\nOmar Fassi | collègue de la personne disparue | Déclaration fictive\nIdentification\nNom — Omar Fassi\nRôle — collègue de la personne disparue\nAffaire — CASE_008 — Le Jardin des rendez-vous\nDéclaration\nJe connaissais Yanis Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu\nà 09 h 40, à proximité de Galerie du Passage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté\nà la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue de la personne disparue à Galerie du Passage. Mon rôle\nm'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Yanis Naciri dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Galerie du Passage. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le téléphone a cessé d'émettre à 16 h 51 Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_008/interview_003.pdf",
+      "sha256": "4a2b022f752e3d70d1f98f3aa50764c3940a6d0a49c857e636fe22b065d2510d"
+    },
+    "personne": {
+      "id_personne": "CASE_008/P3",
+      "id_dossier": "CASE_008",
+      "nom": "Omar Fassi",
+      "role": "collègue de la personne disparue",
+      "perimetre_connaissance": "Contexte relationnel et dernier échange; absence de vision directe de l'incident."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_008 — Entretien interview_003\nOmar Fassi | collègue de la personne disparue | Déclaration fictive\nIdentification\nNom — Omar Fassi\nRôle — collègue de la personne disparue\nAffaire — CASE_008 — Le Jardin des rendez-vous\nDéclaration\nJe connaissais Yanis Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu\nà 09 h 40, à proximité de Galerie du Passage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté\nà la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue de la personne disparue à Galerie du Passage. Mon rôle\nm'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Yanis Naciri dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Galerie du Passage. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le téléphone a cessé d'émettre à 16 h 51 Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_008/interview_003#01",
+        "id_entretien": "CASE_008/interview_003",
+        "id_dossier": "CASE_008",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Je connaissais Yanis Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Galerie du Passage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 234,
+        "fin": 511,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_003#02",
+        "id_entretien": "CASE_008/interview_003",
+        "id_dossier": "CASE_008",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 534,
+        "fin": 574,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_003#03",
+        "id_entretien": "CASE_008/interview_003",
+        "id_dossier": "CASE_008",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis collègue de la personne disparue à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 577,
+        "fin": 742,
+        "id_passage_question": "CASE_008/interview_003#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_003#04",
+        "id_entretien": "CASE_008/interview_003",
+        "id_dossier": "CASE_008",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 743,
+        "fin": 782,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_003#05",
+        "id_entretien": "CASE_008/interview_003",
+        "id_dossier": "CASE_008",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je connaissais Yanis Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Galerie du Passage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 785,
+        "fin": 1062,
+        "id_passage_question": "CASE_008/interview_003#04",
+        "doublon_de": "CASE_008/interview_003#01"
+      },
+      {
+        "id_passage": "CASE_008/interview_003#06",
+        "id_entretien": "CASE_008/interview_003",
+        "id_dossier": "CASE_008",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1063,
+        "fin": 1112,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_003#07",
+        "id_entretien": "CASE_008/interview_003",
+        "id_dossier": "CASE_008",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le téléphone a cessé d'émettre à 16 h 51 Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1115,
+        "fin": 1233,
+        "id_passage_question": "CASE_008/interview_003#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_008/interview_003#01:entity:15-27:person",
+      "texte": "Yanis Naciri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Yanis Naciri",
+      "valeur_normalisee": "yanis naciri",
+      "statut_normalisation": "normalized",
+      "debut": 15,
+      "fin": 27,
+      "debut_original": 249,
+      "fin_original": 261,
+      "id_passage": "CASE_008/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_008/interview_003#01:entity:124-131:time",
+      "texte": "09 h 40",
+      "type_entite": "TIME",
+      "valeur_originale": "09 h 40",
+      "valeur_normalisee": "09:40",
+      "statut_normalisation": "normalized",
+      "debut": 124,
+      "fin": 131,
+      "debut_original": 358,
+      "fin_original": 365,
+      "id_passage": "CASE_008/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_008/interview_003#01:entity:148-166:location",
+      "texte": "Galerie du Passage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Galerie du Passage",
+      "valeur_normalisee": "galerie du passage",
+      "statut_normalisation": "normalized",
+      "debut": 148,
+      "fin": 166,
+      "debut_original": 382,
+      "fin_original": 400,
+      "id_passage": "CASE_008/interview_003#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_008/interview_003#01:event:3-14",
+      "id_passage": "CASE_008/interview_003#01",
+      "doublon_de": null,
+      "action": "connaître",
+      "predicat": "connaissais",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Yanis Naciri",
+          "valeur_normalisee": "yanis naciri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je connaissais Yanis Naciri dans le cadre de mes fonctions.",
+      "debut": 3,
+      "fin": 14,
+      "debut_original": 237,
+      "fin_original": 248
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#01:event:112-121",
+      "id_passage": "CASE_008/interview_003#01",
+      "doublon_de": null,
+      "action": "avoir lieu",
+      "predicat": "a eu lieu",
+      "participants": [
+        {
+          "valeur_originale": "notre dernier échange vérifiable",
+          "valeur_normalisee": "notre dernier échange vérifiable"
+        },
+        {
+          "valeur_originale": "lieu",
+          "valeur_normalisee": "lieu"
+        }
+      ],
+      "lieux_cites": [
+        "Galerie du Passage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "09 h 40",
+          "valeur_normalisee": "09:40",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "Avant l'événement, notre dernier échange vérifiable a eu lieu à 09 h 40, à proximité de Galerie du Passage.",
+      "debut": 112,
+      "fin": 121,
+      "debut_original": 346,
+      "fin_original": 355
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#01:event:179-184",
+      "id_passage": "CASE_008/interview_003#01",
+      "doublon_de": null,
+      "action": "parler",
+      "predicat": "parlé",
+      "participants": [
+        {
+          "valeur_originale": "Nous",
+          "valeur_normalisee": "nous"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 179,
+      "fin": 184,
+      "debut_original": 413,
+      "fin_original": 418
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#01:event:202-207",
+      "id_passage": "CASE_008/interview_003#01",
+      "doublon_de": null,
+      "action": "prévoir",
+      "predicat": "prévu",
+      "participants": [
+        {
+          "valeur_originale": "le lendemain",
+          "valeur_normalisee": "le lendemain"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 202,
+      "fin": 207,
+      "debut_original": 436,
+      "fin_original": 441
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#01:event:234-241",
+      "id_passage": "CASE_008/interview_003#01",
+      "doublon_de": null,
+      "action": "assister",
+      "predicat": "assisté",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "debut": 234,
+      "fin": 241,
+      "debut_original": 468,
+      "fin_original": 475
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#03:event:32-40",
+      "id_passage": "CASE_008/interview_003#03",
+      "doublon_de": null,
+      "action": "disparaître",
+      "predicat": "disparue",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je suis collègue de la personne disparue à Galerie du Passage.",
+      "debut": 32,
+      "fin": 40,
+      "debut_original": 609,
+      "fin_original": 617
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#03:event:76-81",
+      "id_passage": "CASE_008/interview_003#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 76,
+      "fin": 81,
+      "debut_original": 653,
+      "fin_original": 658
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#07:event:15-20",
+      "id_passage": "CASE_008/interview_003#07",
+      "doublon_de": null,
+      "action": "cesser",
+      "predicat": "cessé",
+      "participants": [
+        {
+          "valeur_originale": "le téléphone",
+          "valeur_normalisee": "le téléphone"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le téléphone a cessé d'émettre à 16 h 51",
+      "debut": 15,
+      "fin": 20,
+      "debut_original": 1130,
+      "fin_original": 1135
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#07:event:23-30",
+      "id_passage": "CASE_008/interview_003#07",
+      "doublon_de": null,
+      "action": "émettre",
+      "predicat": "émettre",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le téléphone a cessé d'émettre à 16 h 51",
+      "debut": 23,
+      "fin": 30,
+      "debut_original": 1138,
+      "fin_original": 1145
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#07:event:47-54",
+      "id_passage": "CASE_008/interview_003#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 47,
+      "fin": 54,
+      "debut_original": 1162,
+      "fin_original": 1169
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#07:event:84-94",
+      "id_passage": "CASE_008/interview_003#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 84,
+      "fin": 94,
+      "debut_original": 1199,
+      "fin_original": 1209
+    },
+    {
+      "id_evenement": "CASE_008/interview_003#07:event:98-103",
+      "id_passage": "CASE_008/interview_003#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 98,
+      "fin": 103,
+      "debut_original": 1213,
+      "fin_original": 1218
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_008/interview_003#01:event:3-14:relation:1",
+      "id_evenement": "CASE_008/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#01:event:3-14:relation:2",
+      "id_evenement": "CASE_008/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_008/interview_003#01:entity:15-27:person",
+      "valeur_cible": "Yanis Naciri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#01",
+      "debut_original": 249,
+      "fin_original": 261
+    },
+    {
+      "id_relation": "CASE_008/interview_003#01:event:112-121:relation:3",
+      "id_evenement": "CASE_008/interview_003#01:event:112-121",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "notre dernier échange vérifiable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#01:event:112-121:relation:4",
+      "id_evenement": "CASE_008/interview_003#01:event:112-121",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "lieu",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#01:event:112-121:relation:5",
+      "id_evenement": "CASE_008/interview_003#01:event:112-121",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_008/interview_003#01:entity:148-166:location",
+      "valeur_cible": "Galerie du Passage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_008/interview_003#01",
+      "debut_original": 382,
+      "fin_original": 400
+    },
+    {
+      "id_relation": "CASE_008/interview_003#01:event:112-121:relation:6",
+      "id_evenement": "CASE_008/interview_003#01:event:112-121",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_008/interview_003#01:entity:124-131:time",
+      "valeur_cible": "09 h 40",
+      "type_cible": "TIME",
+      "id_passage": "CASE_008/interview_003#01",
+      "debut_original": 358,
+      "fin_original": 365
+    },
+    {
+      "id_relation": "CASE_008/interview_003#01:event:179-184:relation:7",
+      "id_evenement": "CASE_008/interview_003#01:event:179-184",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Nous",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#01:event:202-207:relation:8",
+      "id_evenement": "CASE_008/interview_003#01:event:202-207",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lendemain",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#01:event:234-241:relation:9",
+      "id_evenement": "CASE_008/interview_003#01:event:234-241",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#03:event:76-81:relation:10",
+      "id_evenement": "CASE_008/interview_003#03:event:76-81",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#03:event:76-81:relation:11",
+      "id_evenement": "CASE_008/interview_003#03:event:76-81",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#07:event:15-20:relation:12",
+      "id_evenement": "CASE_008/interview_003#07:event:15-20",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le téléphone",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#07:event:47-54:relation:13",
+      "id_evenement": "CASE_008/interview_003#07:event:47-54",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_003#07:event:98-103:relation:14",
+      "id_evenement": "CASE_008/interview_003#07:event:98-103",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

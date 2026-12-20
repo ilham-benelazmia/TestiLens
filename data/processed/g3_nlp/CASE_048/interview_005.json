@@ -1,0 +1,528 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_048",
+  "id_entretien": "CASE_048/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_048",
+      "titre": "Le Portrait de famille",
+      "categorie": "Usurpations et secrets d'identité",
+      "date_faits_texte": "19 octobre 2025",
+      "date_faits": "2025-10-19",
+      "site": "Résidence Alizé",
+      "voie": "impasse des Lilas",
+      "incident": "portrait familial révélant une identité inconnue",
+      "personne_centrale": "Yanis Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:46.524534"
+    },
+    "entretien": {
+      "id_entretien": "CASE_048/interview_005",
+      "id_dossier": "CASE_048",
+      "id_personne": "CASE_048/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:46.745634",
+      "transcription_originale": "CASE_048 — Entretien interview_005\nKarim Mouline | ancien associé | Déclaration fictive\nIdentification\nNom — Karim Mouline\nRôle — ancien associé\nAffaire — CASE_048 — Le Portrait de famille\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que la date de prise de\nvue n'a pas été authentifiée. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de\nreconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis ancien associé à Résidence Alizé. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nRésidence Alizé. J'ai constaté que la date de prise de vue n'a pas été authentifiée. Cette vérification ne permet pas, à\nelle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — la date de prise de vue n'a pas été authentifiée Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_048/interview_005.pdf",
+      "sha256": "8bee53fe04020e5ae9ecd3ded0f6d5cc3301d9b45398d223bb2ecee5784e3c99"
+    },
+    "personne": {
+      "id_personne": "CASE_048/P5",
+      "id_dossier": "CASE_048",
+      "nom": "Karim Mouline",
+      "role": "ancien associé",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_048 — Entretien interview_005\nKarim Mouline | ancien associé | Déclaration fictive\nIdentification\nNom — Karim Mouline\nRôle — ancien associé\nAffaire — CASE_048 — Le Portrait de famille\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que la date de prise de\nvue n'a pas été authentifiée. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de\nreconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis ancien associé à Résidence Alizé. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nRésidence Alizé. J'ai constaté que la date de prise de vue n'a pas été authentifiée. Cette vérification ne permet pas, à\nelle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — la date de prise de vue n'a pas été authentifiée Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_048/interview_005#01",
+        "id_entretien": "CASE_048/interview_005",
+        "id_dossier": "CASE_048",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que la date de prise de vue n'a pas été authentifiée. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 201,
+        "fin": 480,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_048/interview_005#02",
+        "id_entretien": "CASE_048/interview_005",
+        "id_dossier": "CASE_048",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 503,
+        "fin": 543,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_048/interview_005#03",
+        "id_entretien": "CASE_048/interview_005",
+        "id_dossier": "CASE_048",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis ancien associé à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 546,
+        "fin": 690,
+        "id_passage_question": "CASE_048/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_048/interview_005#04",
+        "id_entretien": "CASE_048/interview_005",
+        "id_dossier": "CASE_048",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 691,
+        "fin": 730,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_048/interview_005#05",
+        "id_entretien": "CASE_048/interview_005",
+        "id_dossier": "CASE_048",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que la date de prise de vue n'a pas été authentifiée. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 733,
+        "fin": 1012,
+        "id_passage_question": "CASE_048/interview_005#04",
+        "doublon_de": "CASE_048/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_048/interview_005#06",
+        "id_entretien": "CASE_048/interview_005",
+        "id_dossier": "CASE_048",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1013,
+        "fin": 1062,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_048/interview_005#07",
+        "id_entretien": "CASE_048/interview_005",
+        "id_dossier": "CASE_048",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1065,
+        "fin": 1191,
+        "id_passage_question": "CASE_048/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_048/interview_005#01:entity:72-87:person",
+      "texte": "Résidence Alizé",
+      "type_entite": "PERSON",
+      "valeur_originale": "Résidence Alizé",
+      "valeur_normalisee": "résidence alizé",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 87,
+      "debut_original": 273,
+      "fin_original": 288,
+      "id_passage": "CASE_048/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_048/interview_005#01:event:9-18",
+      "id_passage": "CASE_048/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 210,
+      "fin_original": 219
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#01:event:45-53",
+      "id_passage": "CASE_048/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 246,
+      "fin_original": 254
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#01:event:94-102",
+      "id_passage": "CASE_048/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que la date de prise de vue n'a pas été authentifiée.",
+      "debut": 94,
+      "fin": 102,
+      "debut_original": 295,
+      "fin_original": 303
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#01:event:143-155",
+      "id_passage": "CASE_048/interview_005#01",
+      "doublon_de": null,
+      "action": "authentifier",
+      "predicat": "authentifiée",
+      "participants": [
+        {
+          "valeur_originale": "la date",
+          "valeur_normalisee": "la date"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que la date de prise de vue n'a pas été authentifiée.",
+      "debut": 143,
+      "fin": 155,
+      "debut_original": 344,
+      "fin_original": 356
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#01:event:179-185",
+      "id_passage": "CASE_048/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 179,
+      "fin": 185,
+      "debut_original": 380,
+      "fin_original": 386
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#01:event:207-217",
+      "id_passage": "CASE_048/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 207,
+      "fin": 217,
+      "debut_original": 408,
+      "fin_original": 418
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#01:event:248-260",
+      "id_passage": "CASE_048/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 248,
+      "fin": 260,
+      "debut_original": 449,
+      "fin_original": 461
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#03:event:55-60",
+      "id_passage": "CASE_048/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 55,
+      "fin": 60,
+      "debut_original": 601,
+      "fin_original": 606
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#07:event:36-48",
+      "id_passage": "CASE_048/interview_005#07",
+      "doublon_de": null,
+      "action": "authentifier",
+      "predicat": "authentifiée",
+      "participants": [
+        {
+          "valeur_originale": "la date",
+          "valeur_normalisee": "la date"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 36,
+      "fin": 48,
+      "debut_original": 1101,
+      "fin_original": 1113
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#07:event:55-62",
+      "id_passage": "CASE_048/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 55,
+      "fin": 62,
+      "debut_original": 1120,
+      "fin_original": 1127
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#07:event:92-102",
+      "id_passage": "CASE_048/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 92,
+      "fin": 102,
+      "debut_original": 1157,
+      "fin_original": 1167
+    },
+    {
+      "id_evenement": "CASE_048/interview_005#07:event:106-111",
+      "id_passage": "CASE_048/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la date de prise de vue n'a pas été authentifiée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 106,
+      "fin": 111,
+      "debut_original": 1171,
+      "fin_original": 1176
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_048/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_048/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_048/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#01:event:94-102:relation:3",
+      "id_evenement": "CASE_048/interview_005#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#01:event:143-155:relation:4",
+      "id_evenement": "CASE_048/interview_005#01:event:143-155",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la date",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#01:event:179-185:relation:5",
+      "id_evenement": "CASE_048/interview_005#01:event:179-185",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#01:event:207-217:relation:6",
+      "id_evenement": "CASE_048/interview_005#01:event:207-217",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#03:event:55-60:relation:7",
+      "id_evenement": "CASE_048/interview_005#03:event:55-60",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#03:event:55-60:relation:8",
+      "id_evenement": "CASE_048/interview_005#03:event:55-60",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#07:event:36-48:relation:9",
+      "id_evenement": "CASE_048/interview_005#07:event:36-48",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la date",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#07:event:55-62:relation:10",
+      "id_evenement": "CASE_048/interview_005#07:event:55-62",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_048/interview_005#07:event:106-111:relation:11",
+      "id_evenement": "CASE_048/interview_005#07:event:106-111",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_048/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

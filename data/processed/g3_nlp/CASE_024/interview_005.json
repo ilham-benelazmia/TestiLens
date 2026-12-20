@@ -1,0 +1,592 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_024",
+  "id_entretien": "CASE_024/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_024",
+      "titre": "Le Budget fantôme",
+      "categorie": "Fraudes financières",
+      "date_faits_texte": "22 octobre 2025",
+      "date_faits": "2025-10-22",
+      "site": "Résidence Alizé",
+      "voie": "impasse des Lilas",
+      "incident": "écarts dans le budget d'un festival",
+      "personne_centrale": "Omar Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:39.594016"
+    },
+    "entretien": {
+      "id_entretien": "CASE_024/interview_005",
+      "id_dossier": "CASE_024",
+      "id_personne": "CASE_024/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:39.894922",
+      "transcription_originale": "CASE_024 — Entretien interview_005\nAdam Mouline | membre du conseil | Déclaration fictive\nIdentification\nNom — Adam Mouline\nRôle — membre du conseil\nAffaire — CASE_024 — Le Budget fantôme\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le responsable\ntechnique dit n'avoir jamais reçu les équipements facturés. Cette vérification ne permet pas, à elle seule, d'identifier la\npersonne responsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis membre du conseil à Résidence Alizé. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nRésidence Alizé. J'ai constaté que le responsable technique dit n'avoir jamais reçu les équipements facturés. Cette\nvérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — le responsable technique dit n'avoir jamais reçu les\néquipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_024/interview_005.pdf",
+      "sha256": "35458e36b160134926fc54a202b0545036b8467794e4d6986445f027b504a4f2"
+    },
+    "personne": {
+      "id_personne": "CASE_024/P5",
+      "id_dossier": "CASE_024",
+      "nom": "Adam Mouline",
+      "role": "membre du conseil",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_024 — Entretien interview_005\nAdam Mouline | membre du conseil | Déclaration fictive\nIdentification\nNom — Adam Mouline\nRôle — membre du conseil\nAffaire — CASE_024 — Le Budget fantôme\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le responsable\ntechnique dit n'avoir jamais reçu les équipements facturés. Cette vérification ne permet pas, à elle seule, d'identifier la\npersonne responsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis membre du conseil à Résidence Alizé. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nRésidence Alizé. J'ai constaté que le responsable technique dit n'avoir jamais reçu les équipements facturés. Cette\nvérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — le responsable technique dit n'avoir jamais reçu les\néquipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_024/interview_005#01",
+        "id_entretien": "CASE_024/interview_005",
+        "id_dossier": "CASE_024",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le responsable technique dit n'avoir jamais reçu les équipements facturés. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 200,
+        "fin": 504,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_005#02",
+        "id_entretien": "CASE_024/interview_005",
+        "id_dossier": "CASE_024",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 527,
+        "fin": 567,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_005#03",
+        "id_entretien": "CASE_024/interview_005",
+        "id_dossier": "CASE_024",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis membre du conseil à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 570,
+        "fin": 717,
+        "id_passage_question": "CASE_024/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_005#04",
+        "id_entretien": "CASE_024/interview_005",
+        "id_dossier": "CASE_024",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 718,
+        "fin": 757,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_005#05",
+        "id_entretien": "CASE_024/interview_005",
+        "id_dossier": "CASE_024",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le responsable technique dit n'avoir jamais reçu les équipements facturés. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 760,
+        "fin": 1064,
+        "id_passage_question": "CASE_024/interview_005#04",
+        "doublon_de": "CASE_024/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_024/interview_005#06",
+        "id_entretien": "CASE_024/interview_005",
+        "id_dossier": "CASE_024",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1065,
+        "fin": 1114,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_005#07",
+        "id_entretien": "CASE_024/interview_005",
+        "id_dossier": "CASE_024",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le responsable technique dit n'avoir jamais reçu les équipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1117,
+        "fin": 1268,
+        "id_passage_question": "CASE_024/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_024/interview_005#01:entity:72-87:person",
+      "texte": "Résidence Alizé",
+      "type_entite": "PERSON",
+      "valeur_originale": "Résidence Alizé",
+      "valeur_normalisee": "résidence alizé",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 87,
+      "debut_original": 272,
+      "fin_original": 287,
+      "id_passage": "CASE_024/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_024/interview_005#01:event:9-18",
+      "id_passage": "CASE_024/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 209,
+      "fin_original": 218
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#01:event:45-53",
+      "id_passage": "CASE_024/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 245,
+      "fin_original": 253
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#01:event:94-102",
+      "id_passage": "CASE_024/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que le responsable technique dit n'avoir jamais reçu les équipements facturés.",
+      "debut": 94,
+      "fin": 102,
+      "debut_original": 294,
+      "fin_original": 302
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#01:event:132-135",
+      "id_passage": "CASE_024/interview_005#01",
+      "doublon_de": null,
+      "action": "dire",
+      "predicat": "dit",
+      "participants": [
+        {
+          "valeur_originale": "le responsable technique",
+          "valeur_normalisee": "le responsable technique"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que le responsable technique dit n'avoir jamais reçu les équipements facturés.",
+      "debut": 132,
+      "fin": 135,
+      "debut_original": 332,
+      "fin_original": 335
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#01:event:151-155",
+      "id_passage": "CASE_024/interview_005#01",
+      "doublon_de": null,
+      "action": "recevoir",
+      "predicat": "reçu",
+      "participants": [
+        {
+          "valeur_originale": "les équipements",
+          "valeur_normalisee": "les équipements"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que le responsable technique dit n'avoir jamais reçu les équipements facturés.",
+      "debut": 151,
+      "fin": 155,
+      "debut_original": 351,
+      "fin_original": 355
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#01:event:204-210",
+      "id_passage": "CASE_024/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 204,
+      "fin": 210,
+      "debut_original": 404,
+      "fin_original": 410
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#01:event:232-242",
+      "id_passage": "CASE_024/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 232,
+      "fin": 242,
+      "debut_original": 432,
+      "fin_original": 442
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#01:event:273-285",
+      "id_passage": "CASE_024/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 273,
+      "fin": 285,
+      "debut_original": 473,
+      "fin_original": 485
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#03:event:58-63",
+      "id_passage": "CASE_024/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 58,
+      "fin": 63,
+      "debut_original": 628,
+      "fin_original": 633
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#07:event:25-28",
+      "id_passage": "CASE_024/interview_005#07",
+      "doublon_de": null,
+      "action": "dire",
+      "predicat": "dit",
+      "participants": [
+        {
+          "valeur_originale": "le responsable technique",
+          "valeur_normalisee": "le responsable technique"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le responsable technique dit n'avoir jamais reçu les équipements facturés",
+      "debut": 25,
+      "fin": 28,
+      "debut_original": 1142,
+      "fin_original": 1145
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#07:event:44-48",
+      "id_passage": "CASE_024/interview_005#07",
+      "doublon_de": null,
+      "action": "recevoir",
+      "predicat": "reçu",
+      "participants": [
+        {
+          "valeur_originale": "les équipements",
+          "valeur_normalisee": "les équipements"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le responsable technique dit n'avoir jamais reçu les équipements facturés",
+      "debut": 44,
+      "fin": 48,
+      "debut_original": 1161,
+      "fin_original": 1165
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#07:event:80-87",
+      "id_passage": "CASE_024/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 80,
+      "fin": 87,
+      "debut_original": 1197,
+      "fin_original": 1204
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#07:event:117-127",
+      "id_passage": "CASE_024/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 117,
+      "fin": 127,
+      "debut_original": 1234,
+      "fin_original": 1244
+    },
+    {
+      "id_evenement": "CASE_024/interview_005#07:event:131-136",
+      "id_passage": "CASE_024/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 131,
+      "fin": 136,
+      "debut_original": 1248,
+      "fin_original": 1253
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_024/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_024/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_024/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#01:event:94-102:relation:3",
+      "id_evenement": "CASE_024/interview_005#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#01:event:132-135:relation:4",
+      "id_evenement": "CASE_024/interview_005#01:event:132-135",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le responsable technique",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#01:event:151-155:relation:5",
+      "id_evenement": "CASE_024/interview_005#01:event:151-155",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les équipements",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#01:event:204-210:relation:6",
+      "id_evenement": "CASE_024/interview_005#01:event:204-210",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#01:event:232-242:relation:7",
+      "id_evenement": "CASE_024/interview_005#01:event:232-242",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#03:event:58-63:relation:8",
+      "id_evenement": "CASE_024/interview_005#03:event:58-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#03:event:58-63:relation:9",
+      "id_evenement": "CASE_024/interview_005#03:event:58-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#07:event:25-28:relation:10",
+      "id_evenement": "CASE_024/interview_005#07:event:25-28",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le responsable technique",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#07:event:44-48:relation:11",
+      "id_evenement": "CASE_024/interview_005#07:event:44-48",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les équipements",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#07:event:80-87:relation:12",
+      "id_evenement": "CASE_024/interview_005#07:event:80-87",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_005#07:event:131-136:relation:13",
+      "id_evenement": "CASE_024/interview_005#07:event:131-136",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

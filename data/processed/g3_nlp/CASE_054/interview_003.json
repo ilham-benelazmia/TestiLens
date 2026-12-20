@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_054",
+  "id_entretien": "CASE_054/interview_003",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_054",
+      "titre": "Le Témoin sous couverture",
+      "categorie": "Espionnage et fuite d'informations",
+      "date_faits_texte": "12 mai 2025",
+      "date_faits": "2025-05-12",
+      "site": "Domaine des Cyprès",
+      "voie": "passage des Verriers",
+      "incident": "informateur transmettant des notes sous couverture",
+      "personne_centrale": "Anas Idrissi",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:48.070035"
+    },
+    "entretien": {
+      "id_entretien": "CASE_054/interview_003",
+      "id_dossier": "CASE_054",
+      "id_personne": "CASE_054/P3",
+      "code_entretien": "interview_003",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:48.228426",
+      "transcription_originale": "CASE_054 — Entretien interview_003\nMehdi Belkacem | analyste | Déclaration fictive\nIdentification\nNom — Mehdi Belkacem\nRôle — analyste\nAffaire — CASE_054 — Le Témoin sous couverture\nDéclaration\nJe connaissais Anas Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu\nà 22 h 30, à proximité de Domaine des Cyprès. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas\nassisté à la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis analyste à Domaine des Cyprès. Mon rôle m'a donné accès à la zone\nou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Anas Idrissi dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Domaine des Cyprès. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — l'écriture n'a pas été attribuée Je ne dispose pas d'un élément\nindépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_054/interview_003.pdf",
+      "sha256": "be78be23ea3d6b96ccd9018ff2db7390a0f40e97b6a56e12c539200061b3404b"
+    },
+    "personne": {
+      "id_personne": "CASE_054/P3",
+      "id_dossier": "CASE_054",
+      "nom": "Mehdi Belkacem",
+      "role": "analyste",
+      "perimetre_connaissance": "Contexte relationnel et dernier échange; absence de vision directe de l'incident."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_054 — Entretien interview_003\nMehdi Belkacem | analyste | Déclaration fictive\nIdentification\nNom — Mehdi Belkacem\nRôle — analyste\nAffaire — CASE_054 — Le Témoin sous couverture\nDéclaration\nJe connaissais Anas Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu\nà 22 h 30, à proximité de Domaine des Cyprès. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas\nassisté à la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis analyste à Domaine des Cyprès. Mon rôle m'a donné accès à la zone\nou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Anas Idrissi dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Domaine des Cyprès. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — l'écriture n'a pas été attribuée Je ne dispose pas d'un élément\nindépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_054/interview_003#01",
+        "id_entretien": "CASE_054/interview_003",
+        "id_dossier": "CASE_054",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Je connaissais Anas Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Domaine des Cyprès. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 194,
+        "fin": 471,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_054/interview_003#02",
+        "id_entretien": "CASE_054/interview_003",
+        "id_dossier": "CASE_054",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 494,
+        "fin": 534,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_054/interview_003#03",
+        "id_entretien": "CASE_054/interview_003",
+        "id_dossier": "CASE_054",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis analyste à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 537,
+        "fin": 678,
+        "id_passage_question": "CASE_054/interview_003#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_054/interview_003#04",
+        "id_entretien": "CASE_054/interview_003",
+        "id_dossier": "CASE_054",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 679,
+        "fin": 718,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_054/interview_003#05",
+        "id_entretien": "CASE_054/interview_003",
+        "id_dossier": "CASE_054",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je connaissais Anas Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Domaine des Cyprès. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 721,
+        "fin": 998,
+        "id_passage_question": "CASE_054/interview_003#04",
+        "doublon_de": "CASE_054/interview_003#01"
+      },
+      {
+        "id_passage": "CASE_054/interview_003#06",
+        "id_entretien": "CASE_054/interview_003",
+        "id_dossier": "CASE_054",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 999,
+        "fin": 1048,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_054/interview_003#07",
+        "id_entretien": "CASE_054/interview_003",
+        "id_dossier": "CASE_054",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "l'écriture n'a pas été attribuée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1051,
+        "fin": 1161,
+        "id_passage_question": "CASE_054/interview_003#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_054/interview_003#01:entity:15-27:person",
+      "texte": "Anas Idrissi",
+      "type_entite": "PERSON",
+      "valeur_originale": "Anas Idrissi",
+      "valeur_normalisee": "anas idrissi",
+      "statut_normalisation": "normalized",
+      "debut": 15,
+      "fin": 27,
+      "debut_original": 209,
+      "fin_original": 221,
+      "id_passage": "CASE_054/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_054/interview_003#01:entity:124-131:time",
+      "texte": "22 h 30",
+      "type_entite": "TIME",
+      "valeur_originale": "22 h 30",
+      "valeur_normalisee": "22:30",
+      "statut_normalisation": "normalized",
+      "debut": 124,
+      "fin": 131,
+      "debut_original": 318,
+      "fin_original": 325,
+      "id_passage": "CASE_054/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_054/interview_003#01:entity:148-166:location",
+      "texte": "Domaine des Cyprès",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Domaine des Cyprès",
+      "valeur_normalisee": "domaine des cyprès",
+      "statut_normalisation": "normalized",
+      "debut": 148,
+      "fin": 166,
+      "debut_original": 342,
+      "fin_original": 360,
+      "id_passage": "CASE_054/interview_003#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_054/interview_003#01:event:3-14",
+      "id_passage": "CASE_054/interview_003#01",
+      "doublon_de": null,
+      "action": "connaître",
+      "predicat": "connaissais",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Anas",
+          "valeur_normalisee": "anas"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je connaissais Anas Idrissi dans le cadre de mes fonctions.",
+      "debut": 3,
+      "fin": 14,
+      "debut_original": 197,
+      "fin_original": 208
+    },
+    {
+      "id_evenement": "CASE_054/interview_003#01:event:112-121",
+      "id_passage": "CASE_054/interview_003#01",
+      "doublon_de": null,
+      "action": "avoir lieu",
+      "predicat": "a eu lieu",
+      "participants": [
+        {
+          "valeur_originale": "notre dernier échange vérifiable",
+          "valeur_normalisee": "notre dernier échange vérifiable"
+        },
+        {
+          "valeur_originale": "lieu",
+          "valeur_normalisee": "lieu"
+        }
+      ],
+      "lieux_cites": [
+        "Domaine des Cyprès"
+      ],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "22 h 30",
+          "valeur_normalisee": "22:30",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Domaine des Cyprès.",
+      "debut": 112,
+      "fin": 121,
+      "debut_original": 306,
+      "fin_original": 315
+    },
+    {
+      "id_evenement": "CASE_054/interview_003#01:event:179-184",
+      "id_passage": "CASE_054/interview_003#01",
+      "doublon_de": null,
+      "action": "parler",
+      "predicat": "parlé",
+      "participants": [
+        {
+          "valeur_originale": "Nous",
+          "valeur_normalisee": "nous"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 179,
+      "fin": 184,
+      "debut_original": 373,
+      "fin_original": 378
+    },
+    {
+      "id_evenement": "CASE_054/interview_003#01:event:202-207",
+      "id_passage": "CASE_054/interview_003#01",
+      "doublon_de": null,
+      "action": "prévoir",
+      "predicat": "prévu",
+      "participants": [
+        {
+          "valeur_originale": "le lendemain",
+          "valeur_normalisee": "le lendemain"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 202,
+      "fin": 207,
+      "debut_original": 396,
+      "fin_original": 401
+    },
+    {
+      "id_evenement": "CASE_054/interview_003#01:event:234-241",
+      "id_passage": "CASE_054/interview_003#01",
+      "doublon_de": null,
+      "action": "assister",
+      "predicat": "assisté",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "debut": 234,
+      "fin": 241,
+      "debut_original": 428,
+      "fin_original": 435
+    },
+    {
+      "id_evenement": "CASE_054/interview_003#03:event:52-57",
+      "id_passage": "CASE_054/interview_003#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 52,
+      "fin": 57,
+      "debut_original": 589,
+      "fin_original": 594
+    },
+    {
+      "id_evenement": "CASE_054/interview_003#07:event:23-32",
+      "id_passage": "CASE_054/interview_003#07",
+      "doublon_de": null,
+      "action": "attribuer",
+      "predicat": "attribuée",
+      "participants": [
+        {
+          "valeur_originale": "l'écriture",
+          "valeur_normalisee": "l'écriture"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'écriture n'a pas été attribuée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 23,
+      "fin": 32,
+      "debut_original": 1074,
+      "fin_original": 1083
+    },
+    {
+      "id_evenement": "CASE_054/interview_003#07:event:39-46",
+      "id_passage": "CASE_054/interview_003#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'écriture n'a pas été attribuée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 39,
+      "fin": 46,
+      "debut_original": 1090,
+      "fin_original": 1097
+    },
+    {
+      "id_evenement": "CASE_054/interview_003#07:event:76-86",
+      "id_passage": "CASE_054/interview_003#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'écriture n'a pas été attribuée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 76,
+      "fin": 86,
+      "debut_original": 1127,
+      "fin_original": 1137
+    },
+    {
+      "id_evenement": "CASE_054/interview_003#07:event:90-95",
+      "id_passage": "CASE_054/interview_003#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'écriture n'a pas été attribuée Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 90,
+      "fin": 95,
+      "debut_original": 1141,
+      "fin_original": 1146
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_054/interview_003#01:event:3-14:relation:1",
+      "id_evenement": "CASE_054/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#01:event:3-14:relation:2",
+      "id_evenement": "CASE_054/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Anas",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#01:event:112-121:relation:3",
+      "id_evenement": "CASE_054/interview_003#01:event:112-121",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "notre dernier échange vérifiable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#01:event:112-121:relation:4",
+      "id_evenement": "CASE_054/interview_003#01:event:112-121",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "lieu",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#01:event:112-121:relation:5",
+      "id_evenement": "CASE_054/interview_003#01:event:112-121",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_054/interview_003#01:entity:148-166:location",
+      "valeur_cible": "Domaine des Cyprès",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_054/interview_003#01",
+      "debut_original": 342,
+      "fin_original": 360
+    },
+    {
+      "id_relation": "CASE_054/interview_003#01:event:112-121:relation:6",
+      "id_evenement": "CASE_054/interview_003#01:event:112-121",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_054/interview_003#01:entity:124-131:time",
+      "valeur_cible": "22 h 30",
+      "type_cible": "TIME",
+      "id_passage": "CASE_054/interview_003#01",
+      "debut_original": 318,
+      "fin_original": 325
+    },
+    {
+      "id_relation": "CASE_054/interview_003#01:event:179-184:relation:7",
+      "id_evenement": "CASE_054/interview_003#01:event:179-184",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Nous",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#01:event:202-207:relation:8",
+      "id_evenement": "CASE_054/interview_003#01:event:202-207",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lendemain",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#01:event:234-241:relation:9",
+      "id_evenement": "CASE_054/interview_003#01:event:234-241",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#03:event:52-57:relation:10",
+      "id_evenement": "CASE_054/interview_003#03:event:52-57",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#03:event:52-57:relation:11",
+      "id_evenement": "CASE_054/interview_003#03:event:52-57",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#07:event:23-32:relation:12",
+      "id_evenement": "CASE_054/interview_003#07:event:23-32",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'écriture",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#07:event:39-46:relation:13",
+      "id_evenement": "CASE_054/interview_003#07:event:39-46",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_054/interview_003#07:event:90-95:relation:14",
+      "id_evenement": "CASE_054/interview_003#07:event:90-95",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_054/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

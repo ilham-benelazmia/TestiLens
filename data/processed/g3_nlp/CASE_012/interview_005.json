@@ -1,0 +1,558 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_012",
+  "id_entretien": "CASE_012/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_012",
+      "titre": "Le Nom sur la réservation",
+      "categorie": "Disparitions",
+      "date_faits_texte": "11 octobre 2025",
+      "date_faits": "2025-10-11",
+      "site": "Résidence Alizé",
+      "voie": "avenue du Parc",
+      "incident": "départ d'un hôtel sous une identité contestée",
+      "personne_centrale": "Hicham Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:36.339065"
+    },
+    "entretien": {
+      "id_entretien": "CASE_012/interview_005",
+      "id_dossier": "CASE_012",
+      "id_personne": "CASE_012/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:36.623459",
+      "transcription_originale": "CASE_012 — Entretien interview_005\nSamir Mouline | proche de la famille | Déclaration fictive\nIdentification\nNom — Samir Mouline\nRôle — proche de la famille\nAffaire — CASE_012 — Le Nom sur la réservation\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que l'enregistrement\nvidéo du hall ne couvre pas l'ascenseur. Cette vérification ne permet pas, à elle seule, d'identifier la personne\nresponsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis proche de la famille à Résidence Alizé. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nRésidence Alizé. J'ai constaté que l'enregistrement vidéo du hall ne couvre pas l'ascenseur. Cette vérification ne permet\npas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — l'enregistrement vidéo du hall ne couvre pas l'ascenseur Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_012/interview_005.pdf",
+      "sha256": "f69062b44a970ccd71a535cffff5984096d7e975e6b7cf8a17d01d9c5348d724"
+    },
+    "personne": {
+      "id_personne": "CASE_012/P5",
+      "id_dossier": "CASE_012",
+      "nom": "Samir Mouline",
+      "role": "proche de la famille",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_012 — Entretien interview_005\nSamir Mouline | proche de la famille | Déclaration fictive\nIdentification\nNom — Samir Mouline\nRôle — proche de la famille\nAffaire — CASE_012 — Le Nom sur la réservation\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que l'enregistrement\nvidéo du hall ne couvre pas l'ascenseur. Cette vérification ne permet pas, à elle seule, d'identifier la personne\nresponsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis proche de la famille à Résidence Alizé. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nRésidence Alizé. J'ai constaté que l'enregistrement vidéo du hall ne couvre pas l'ascenseur. Cette vérification ne permet\npas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — l'enregistrement vidéo du hall ne couvre pas l'ascenseur Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_012/interview_005#01",
+        "id_entretien": "CASE_012/interview_005",
+        "id_dossier": "CASE_012",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que l'enregistrement vidéo du hall ne couvre pas l'ascenseur. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 216,
+        "fin": 503,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_012/interview_005#02",
+        "id_entretien": "CASE_012/interview_005",
+        "id_dossier": "CASE_012",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 526,
+        "fin": 566,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_012/interview_005#03",
+        "id_entretien": "CASE_012/interview_005",
+        "id_dossier": "CASE_012",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis proche de la famille à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 569,
+        "fin": 719,
+        "id_passage_question": "CASE_012/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_012/interview_005#04",
+        "id_entretien": "CASE_012/interview_005",
+        "id_dossier": "CASE_012",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 720,
+        "fin": 759,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_012/interview_005#05",
+        "id_entretien": "CASE_012/interview_005",
+        "id_dossier": "CASE_012",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que l'enregistrement vidéo du hall ne couvre pas l'ascenseur. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 762,
+        "fin": 1049,
+        "id_passage_question": "CASE_012/interview_005#04",
+        "doublon_de": "CASE_012/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_012/interview_005#06",
+        "id_entretien": "CASE_012/interview_005",
+        "id_dossier": "CASE_012",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1050,
+        "fin": 1099,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_012/interview_005#07",
+        "id_entretien": "CASE_012/interview_005",
+        "id_dossier": "CASE_012",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "l'enregistrement vidéo du hall ne couvre pas l'ascenseur Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1102,
+        "fin": 1236,
+        "id_passage_question": "CASE_012/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_012/interview_005#01:entity:72-87:person",
+      "texte": "Résidence Alizé",
+      "type_entite": "PERSON",
+      "valeur_originale": "Résidence Alizé",
+      "valeur_normalisee": "résidence alizé",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 87,
+      "debut_original": 288,
+      "fin_original": 303,
+      "id_passage": "CASE_012/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_012/interview_005#01:event:9-18",
+      "id_passage": "CASE_012/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 225,
+      "fin_original": 234
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#01:event:45-53",
+      "id_passage": "CASE_012/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 261,
+      "fin_original": 269
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#01:event:94-102",
+      "id_passage": "CASE_012/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que l'enregistrement vidéo du hall ne couvre pas l'ascenseur.",
+      "debut": 94,
+      "fin": 102,
+      "debut_original": 310,
+      "fin_original": 318
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#01:event:141-147",
+      "id_passage": "CASE_012/interview_005#01",
+      "doublon_de": null,
+      "action": "couvrir",
+      "predicat": "couvre",
+      "participants": [
+        {
+          "valeur_originale": "l'enregistrement vidéo",
+          "valeur_normalisee": "l'enregistrement vidéo"
+        },
+        {
+          "valeur_originale": "l'ascenseur",
+          "valeur_normalisee": "l'ascenseur"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que l'enregistrement vidéo du hall ne couvre pas l'ascenseur.",
+      "debut": 141,
+      "fin": 147,
+      "debut_original": 357,
+      "fin_original": 363
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#01:event:187-193",
+      "id_passage": "CASE_012/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 187,
+      "fin": 193,
+      "debut_original": 403,
+      "fin_original": 409
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#01:event:215-225",
+      "id_passage": "CASE_012/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 215,
+      "fin": 225,
+      "debut_original": 431,
+      "fin_original": 441
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#01:event:256-268",
+      "id_passage": "CASE_012/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 256,
+      "fin": 268,
+      "debut_original": 472,
+      "fin_original": 484
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#03:event:61-66",
+      "id_passage": "CASE_012/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 61,
+      "fin": 66,
+      "debut_original": 630,
+      "fin_original": 635
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#07:event:34-40",
+      "id_passage": "CASE_012/interview_005#07",
+      "doublon_de": null,
+      "action": "couvrir",
+      "predicat": "couvre",
+      "participants": [
+        {
+          "valeur_originale": "l'enregistrement vidéo",
+          "valeur_normalisee": "l'enregistrement vidéo"
+        },
+        {
+          "valeur_originale": "l'ascenseur",
+          "valeur_normalisee": "l'ascenseur"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'enregistrement vidéo du hall ne couvre pas l'ascenseur",
+      "debut": 34,
+      "fin": 40,
+      "debut_original": 1136,
+      "fin_original": 1142
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#07:event:63-70",
+      "id_passage": "CASE_012/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 63,
+      "fin": 70,
+      "debut_original": 1165,
+      "fin_original": 1172
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#07:event:100-110",
+      "id_passage": "CASE_012/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 100,
+      "fin": 110,
+      "debut_original": 1202,
+      "fin_original": 1212
+    },
+    {
+      "id_evenement": "CASE_012/interview_005#07:event:114-119",
+      "id_passage": "CASE_012/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 114,
+      "fin": 119,
+      "debut_original": 1216,
+      "fin_original": 1221
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_012/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_012/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_012/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#01:event:94-102:relation:3",
+      "id_evenement": "CASE_012/interview_005#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#01:event:141-147:relation:4",
+      "id_evenement": "CASE_012/interview_005#01:event:141-147",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'enregistrement vidéo",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#01:event:141-147:relation:5",
+      "id_evenement": "CASE_012/interview_005#01:event:141-147",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'ascenseur",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#01:event:187-193:relation:6",
+      "id_evenement": "CASE_012/interview_005#01:event:187-193",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#01:event:215-225:relation:7",
+      "id_evenement": "CASE_012/interview_005#01:event:215-225",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#03:event:61-66:relation:8",
+      "id_evenement": "CASE_012/interview_005#03:event:61-66",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#03:event:61-66:relation:9",
+      "id_evenement": "CASE_012/interview_005#03:event:61-66",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#07:event:34-40:relation:10",
+      "id_evenement": "CASE_012/interview_005#07:event:34-40",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'enregistrement vidéo",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#07:event:34-40:relation:11",
+      "id_evenement": "CASE_012/interview_005#07:event:34-40",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'ascenseur",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#07:event:63-70:relation:12",
+      "id_evenement": "CASE_012/interview_005#07:event:63-70",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_012/interview_005#07:event:114-119:relation:13",
+      "id_evenement": "CASE_012/interview_005#07:event:114-119",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_012/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

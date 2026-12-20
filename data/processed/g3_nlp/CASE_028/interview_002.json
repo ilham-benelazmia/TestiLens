@@ -1,0 +1,678 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_028",
+  "id_entretien": "CASE_028/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_028",
+      "titre": "Le Rendez-vous au kiosque",
+      "categorie": "Enlèvements et chantage",
+      "date_faits_texte": "09 avril 2025",
+      "date_faits": "2025-04-09",
+      "site": "Atelier Saint-Clair",
+      "voie": "avenue du Parc",
+      "incident": "adolescent retrouvé après un rendez-vous imposé",
+      "personne_centrale": "Yanis Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:41.305340"
+    },
+    "entretien": {
+      "id_entretien": "CASE_028/interview_002",
+      "id_dossier": "CASE_028",
+      "id_personne": "CASE_028/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:41.400285",
+      "transcription_originale": "CASE_028 — Entretien interview_002\nMaya Amrani | standardiste | Déclaration fictive\nIdentification\nNom — Maya Amrani\nRôle — standardiste\nAffaire — CASE_028 — Le Rendez-vous au kiosque\nDéclaration\nMon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : un témoin\na vu l'adolescent monter dans un véhicule blanc. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yanis Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis standardiste à Atelier Saint-Clair. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Atelier Saint-Clair.\nLe document que j'ai consulté indique : un témoin a vu l'adolescent monter dans un véhicule blanc. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nYanis Naciri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — l'adolescent a refusé de décrire le conducteur lors du premier\nentretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_028/interview_002.pdf",
+      "sha256": "f71984682dc9dc9fa6c8687938cd5ddf10955df729c4102a46a29416696159bd"
+    },
+    "personne": {
+      "id_personne": "CASE_028/P2",
+      "id_dossier": "CASE_028",
+      "nom": "Maya Amrani",
+      "role": "standardiste",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_028 — Entretien interview_002\nMaya Amrani | standardiste | Déclaration fictive\nIdentification\nNom — Maya Amrani\nRôle — standardiste\nAffaire — CASE_028 — Le Rendez-vous au kiosque\nDéclaration\nMon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : un témoin\na vu l'adolescent monter dans un véhicule blanc. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yanis Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis standardiste à Atelier Saint-Clair. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Atelier Saint-Clair.\nLe document que j'ai consulté indique : un témoin a vu l'adolescent monter dans un véhicule blanc. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nYanis Naciri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — l'adolescent a refusé de décrire le conducteur lors du premier\nentretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_028/interview_002#01",
+        "id_entretien": "CASE_028/interview_002",
+        "id_dossier": "CASE_028",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : un témoin a vu l'adolescent monter dans un véhicule blanc. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yanis Naciri au moment précis des faits.",
+        "debut": 196,
+        "fin": 547,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_028/interview_002#02",
+        "id_entretien": "CASE_028/interview_002",
+        "id_dossier": "CASE_028",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 570,
+        "fin": 610,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_028/interview_002#03",
+        "id_entretien": "CASE_028/interview_002",
+        "id_dossier": "CASE_028",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis standardiste à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 613,
+        "fin": 759,
+        "id_passage_question": "CASE_028/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_028/interview_002#04",
+        "id_entretien": "CASE_028/interview_002",
+        "id_dossier": "CASE_028",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 760,
+        "fin": 799,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_028/interview_002#05",
+        "id_entretien": "CASE_028/interview_002",
+        "id_dossier": "CASE_028",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Atelier Saint-Clair. Le document que j'ai consulté indique : un témoin a vu l'adolescent monter dans un véhicule blanc. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yanis Naciri au moment précis des faits.",
+        "debut": 802,
+        "fin": 1153,
+        "id_passage_question": "CASE_028/interview_002#04",
+        "doublon_de": "CASE_028/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_028/interview_002#06",
+        "id_entretien": "CASE_028/interview_002",
+        "id_dossier": "CASE_028",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1154,
+        "fin": 1203,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_028/interview_002#07",
+        "id_entretien": "CASE_028/interview_002",
+        "id_dossier": "CASE_028",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1206,
+        "fin": 1356,
+        "id_passage_question": "CASE_028/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_028/interview_002#01:entity:50-69:person",
+      "texte": "Atelier Saint-Clair",
+      "type_entite": "PERSON",
+      "valeur_originale": "Atelier Saint-Clair",
+      "valeur_normalisee": "atelier saint-clair",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 69,
+      "debut_original": 246,
+      "fin_original": 265,
+      "id_passage": "CASE_028/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_028/interview_002#01:entity:311-323:person",
+      "texte": "Yanis Naciri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Yanis Naciri",
+      "valeur_normalisee": "yanis naciri",
+      "statut_normalisation": "normalized",
+      "debut": 311,
+      "fin": 323,
+      "debut_original": 507,
+      "fin_original": 519,
+      "id_passage": "CASE_028/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_028/interview_002#01:event:37-47",
+      "id_passage": "CASE_028/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Atelier Saint-Clair.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 233,
+      "fin_original": 243
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#01:event:92-100",
+      "id_passage": "CASE_028/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un témoin a vu l'adolescent monter dans un véhicule blanc.",
+      "debut": 92,
+      "fin": 100,
+      "debut_original": 288,
+      "fin_original": 296
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#01:event:101-108",
+      "id_passage": "CASE_028/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un témoin a vu l'adolescent monter dans un véhicule blanc.",
+      "debut": 101,
+      "fin": 108,
+      "debut_original": 297,
+      "fin_original": 304
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#01:event:123-125",
+      "id_passage": "CASE_028/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "un témoin",
+          "valeur_normalisee": "un témoin"
+        },
+        {
+          "valeur_originale": "l'adolescent",
+          "valeur_normalisee": "l'adolescent"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un témoin a vu l'adolescent monter dans un véhicule blanc.",
+      "debut": 123,
+      "fin": 125,
+      "debut_original": 319,
+      "fin_original": 321
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#01:event:188-196",
+      "id_passage": "CASE_028/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 188,
+      "fin": 196,
+      "debut_original": 384,
+      "fin_original": 392
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#01:event:243-254",
+      "id_passage": "CASE_028/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 243,
+      "fin": 254,
+      "debut_original": 439,
+      "fin_original": 450
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#01:event:308-310",
+      "id_passage": "CASE_028/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Yanis",
+          "valeur_normalisee": "yanis"
+        },
+        {
+          "valeur_originale": "Naciri",
+          "valeur_normalisee": "naciri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Yanis Naciri au moment précis des faits.",
+      "debut": 308,
+      "fin": 310,
+      "debut_original": 504,
+      "fin_original": 506
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#03:event:57-62",
+      "id_passage": "CASE_028/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 57,
+      "fin": 62,
+      "debut_original": 670,
+      "fin_original": 675
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#07:event:15-21",
+      "id_passage": "CASE_028/interview_002#07",
+      "doublon_de": null,
+      "action": "refuser",
+      "predicat": "refusé",
+      "participants": [
+        {
+          "valeur_originale": "l'adolescent",
+          "valeur_normalisee": "l'adolescent"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 15,
+      "fin": 21,
+      "debut_original": 1221,
+      "fin_original": 1227
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#07:event:25-32",
+      "id_passage": "CASE_028/interview_002#07",
+      "doublon_de": null,
+      "action": "décrire",
+      "predicat": "décrire",
+      "participants": [
+        {
+          "valeur_originale": "le conducteur",
+          "valeur_normalisee": "le conducteur"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 25,
+      "fin": 32,
+      "debut_original": 1231,
+      "fin_original": 1238
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#07:event:79-86",
+      "id_passage": "CASE_028/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 79,
+      "fin": 86,
+      "debut_original": 1285,
+      "fin_original": 1292
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#07:event:116-126",
+      "id_passage": "CASE_028/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 116,
+      "fin": 126,
+      "debut_original": 1322,
+      "fin_original": 1332
+    },
+    {
+      "id_evenement": "CASE_028/interview_002#07:event:130-135",
+      "id_passage": "CASE_028/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'adolescent a refusé de décrire le conducteur lors du premier entretien Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 130,
+      "fin": 135,
+      "debut_original": 1336,
+      "fin_original": 1341
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_028/interview_002#01:event:92-100:relation:1",
+      "id_evenement": "CASE_028/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:92-100:relation:2",
+      "id_evenement": "CASE_028/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:101-108:relation:3",
+      "id_evenement": "CASE_028/interview_002#01:event:101-108",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:123-125:relation:4",
+      "id_evenement": "CASE_028/interview_002#01:event:123-125",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un témoin",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:123-125:relation:5",
+      "id_evenement": "CASE_028/interview_002#01:event:123-125",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'adolescent",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:188-196:relation:6",
+      "id_evenement": "CASE_028/interview_002#01:event:188-196",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:188-196:relation:7",
+      "id_evenement": "CASE_028/interview_002#01:event:188-196",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:188-196:relation:8",
+      "id_evenement": "CASE_028/interview_002#01:event:188-196",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:188-196:relation:9",
+      "id_evenement": "CASE_028/interview_002#01:event:188-196",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:243-254:relation:10",
+      "id_evenement": "CASE_028/interview_002#01:event:243-254",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:308-310:relation:11",
+      "id_evenement": "CASE_028/interview_002#01:event:308-310",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:308-310:relation:12",
+      "id_evenement": "CASE_028/interview_002#01:event:308-310",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Yanis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#01:event:308-310:relation:13",
+      "id_evenement": "CASE_028/interview_002#01:event:308-310",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Naciri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#03:event:57-62:relation:14",
+      "id_evenement": "CASE_028/interview_002#03:event:57-62",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#03:event:57-62:relation:15",
+      "id_evenement": "CASE_028/interview_002#03:event:57-62",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#07:event:15-21:relation:16",
+      "id_evenement": "CASE_028/interview_002#07:event:15-21",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'adolescent",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#07:event:25-32:relation:17",
+      "id_evenement": "CASE_028/interview_002#07:event:25-32",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le conducteur",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#07:event:79-86:relation:18",
+      "id_evenement": "CASE_028/interview_002#07:event:79-86",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_028/interview_002#07:event:130-135:relation:19",
+      "id_evenement": "CASE_028/interview_002#07:event:130-135",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_028/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

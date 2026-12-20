@@ -1,0 +1,646 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_057",
+  "id_entretien": "CASE_057/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_057",
+      "titre": "Le Détail sur la photographie",
+      "categorie": "Mystères et affaires complexes",
+      "date_faits_texte": "21 septembre 2025",
+      "date_faits": "2025-09-21",
+      "site": "Port des Brumes",
+      "voie": "rue des Forges",
+      "incident": "détail inattendu sur une photographie de groupe",
+      "personne_centrale": "Lina El Mansouri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:48.830533"
+    },
+    "entretien": {
+      "id_entretien": "CASE_057/interview_002",
+      "id_dossier": "CASE_057",
+      "id_personne": "CASE_057/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:48.922626",
+      "transcription_originale": "CASE_057 — Entretien interview_002\nOmar Kettani | photographe | Déclaration fictive\nIdentification\nNom — Omar Kettani\nRôle — photographe\nAffaire — CASE_057 — Le Détail sur la photographie\nDéclaration\nMon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : le négatif\noriginal n'a pas encore été retrouvé. Cette information provient du registre ou du support de travail auquel j'avais accès,\net non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis photographe à Port des Brumes. Mon rôle m'a donné accès à la zone\nou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Port des Brumes. Le\ndocument que j'ai consulté indique : le négatif original n'a pas encore été retrouvé. Cette information provient du registre\nou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au\nmoment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la date inscrite au dos contredit le registre de l'événement Je\nne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_057/interview_002.pdf",
+      "sha256": "efbd957186cc0be7f3727a9881dc6f4e5d12847a8a6fb1c4877360b4f017fb1c"
+    },
+    "personne": {
+      "id_personne": "CASE_057/P2",
+      "id_dossier": "CASE_057",
+      "nom": "Omar Kettani",
+      "role": "photographe",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_057 — Entretien interview_002\nOmar Kettani | photographe | Déclaration fictive\nIdentification\nNom — Omar Kettani\nRôle — photographe\nAffaire — CASE_057 — Le Détail sur la photographie\nDéclaration\nMon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : le négatif\noriginal n'a pas encore été retrouvé. Cette information provient du registre ou du support de travail auquel j'avais accès,\net non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis photographe à Port des Brumes. Mon rôle m'a donné accès à la zone\nou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Port des Brumes. Le\ndocument que j'ai consulté indique : le négatif original n'a pas encore été retrouvé. Cette information provient du registre\nou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au\nmoment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la date inscrite au dos contredit le registre de l'événement Je\nne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_057/interview_002#01",
+        "id_entretien": "CASE_057/interview_002",
+        "id_dossier": "CASE_057",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : le négatif original n'a pas encore été retrouvé. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au moment précis des faits.",
+        "debut": 200,
+        "fin": 541,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_057/interview_002#02",
+        "id_entretien": "CASE_057/interview_002",
+        "id_dossier": "CASE_057",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 564,
+        "fin": 604,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_057/interview_002#03",
+        "id_entretien": "CASE_057/interview_002",
+        "id_dossier": "CASE_057",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis photographe à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 607,
+        "fin": 748,
+        "id_passage_question": "CASE_057/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_057/interview_002#04",
+        "id_entretien": "CASE_057/interview_002",
+        "id_dossier": "CASE_057",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 749,
+        "fin": 788,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_057/interview_002#05",
+        "id_entretien": "CASE_057/interview_002",
+        "id_dossier": "CASE_057",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : le négatif original n'a pas encore été retrouvé. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Lina El Mansouri au moment précis des faits.",
+        "debut": 791,
+        "fin": 1132,
+        "id_passage_question": "CASE_057/interview_002#04",
+        "doublon_de": "CASE_057/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_057/interview_002#06",
+        "id_entretien": "CASE_057/interview_002",
+        "id_dossier": "CASE_057",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1133,
+        "fin": 1182,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_057/interview_002#07",
+        "id_entretien": "CASE_057/interview_002",
+        "id_dossier": "CASE_057",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "la date inscrite au dos contredit le registre de l'événement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1185,
+        "fin": 1323,
+        "id_passage_question": "CASE_057/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_057/interview_002#01:entity:50-65:location",
+      "texte": "Port des Brumes",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Port des Brumes",
+      "valeur_normalisee": "port des brumes",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 65,
+      "debut_original": 250,
+      "fin_original": 265,
+      "id_passage": "CASE_057/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_057/interview_002#01:event:37-47",
+      "id_passage": "CASE_057/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Port des Brumes"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Port des Brumes.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 237,
+      "fin_original": 247
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#01:event:88-96",
+      "id_passage": "CASE_057/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le négatif original n'a pas encore été retrouvé.",
+      "debut": 88,
+      "fin": 96,
+      "debut_original": 288,
+      "fin_original": 296
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#01:event:97-104",
+      "id_passage": "CASE_057/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le négatif original n'a pas encore été retrouvé.",
+      "debut": 97,
+      "fin": 104,
+      "debut_original": 297,
+      "fin_original": 304
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#01:event:146-154",
+      "id_passage": "CASE_057/interview_002#01",
+      "doublon_de": null,
+      "action": "retrouver",
+      "predicat": "retrouvé",
+      "participants": [
+        {
+          "valeur_originale": "le négatif original",
+          "valeur_normalisee": "le négatif original"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le négatif original n'a pas encore été retrouvé.",
+      "debut": 146,
+      "fin": 154,
+      "debut_original": 346,
+      "fin_original": 354
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#01:event:174-182",
+      "id_passage": "CASE_057/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 174,
+      "fin": 182,
+      "debut_original": 374,
+      "fin_original": 382
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#01:event:229-240",
+      "id_passage": "CASE_057/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 229,
+      "fin": 240,
+      "debut_original": 429,
+      "fin_original": 440
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#01:event:294-296",
+      "id_passage": "CASE_057/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Lina",
+          "valeur_normalisee": "lina"
+        },
+        {
+          "valeur_originale": "El Mansouri",
+          "valeur_normalisee": "el mansouri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Lina El Mansouri au moment précis des faits.",
+      "debut": 294,
+      "fin": 296,
+      "debut_original": 494,
+      "fin_original": 496
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#03:event:52-57",
+      "id_passage": "CASE_057/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 52,
+      "fin": 57,
+      "debut_original": 659,
+      "fin_original": 664
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#07:event:24-33",
+      "id_passage": "CASE_057/interview_002#07",
+      "doublon_de": null,
+      "action": "contredire",
+      "predicat": "contredit",
+      "participants": [
+        {
+          "valeur_originale": "la date inscrite",
+          "valeur_normalisee": "la date inscrite"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la date inscrite au dos contredit le registre de l'événement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 24,
+      "fin": 33,
+      "debut_original": 1209,
+      "fin_original": 1218
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#07:event:67-74",
+      "id_passage": "CASE_057/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la date inscrite au dos contredit le registre de l'événement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 67,
+      "fin": 74,
+      "debut_original": 1252,
+      "fin_original": 1259
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#07:event:104-114",
+      "id_passage": "CASE_057/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la date inscrite au dos contredit le registre de l'événement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 104,
+      "fin": 114,
+      "debut_original": 1289,
+      "fin_original": 1299
+    },
+    {
+      "id_evenement": "CASE_057/interview_002#07:event:118-123",
+      "id_passage": "CASE_057/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la date inscrite au dos contredit le registre de l'événement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 118,
+      "fin": 123,
+      "debut_original": 1303,
+      "fin_original": 1308
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_057/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_057/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_057/interview_002#01:entity:50-65:location",
+      "valeur_cible": "Port des Brumes",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": 250,
+      "fin_original": 265
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:88-96:relation:2",
+      "id_evenement": "CASE_057/interview_002#01:event:88-96",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:88-96:relation:3",
+      "id_evenement": "CASE_057/interview_002#01:event:88-96",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:97-104:relation:4",
+      "id_evenement": "CASE_057/interview_002#01:event:97-104",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:146-154:relation:5",
+      "id_evenement": "CASE_057/interview_002#01:event:146-154",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le négatif original",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:174-182:relation:6",
+      "id_evenement": "CASE_057/interview_002#01:event:174-182",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:174-182:relation:7",
+      "id_evenement": "CASE_057/interview_002#01:event:174-182",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:174-182:relation:8",
+      "id_evenement": "CASE_057/interview_002#01:event:174-182",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:174-182:relation:9",
+      "id_evenement": "CASE_057/interview_002#01:event:174-182",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:229-240:relation:10",
+      "id_evenement": "CASE_057/interview_002#01:event:229-240",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:294-296:relation:11",
+      "id_evenement": "CASE_057/interview_002#01:event:294-296",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:294-296:relation:12",
+      "id_evenement": "CASE_057/interview_002#01:event:294-296",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Lina",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#01:event:294-296:relation:13",
+      "id_evenement": "CASE_057/interview_002#01:event:294-296",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "El Mansouri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#03:event:52-57:relation:14",
+      "id_evenement": "CASE_057/interview_002#03:event:52-57",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#03:event:52-57:relation:15",
+      "id_evenement": "CASE_057/interview_002#03:event:52-57",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#07:event:24-33:relation:16",
+      "id_evenement": "CASE_057/interview_002#07:event:24-33",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la date inscrite",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#07:event:24-33:relation:17",
+      "id_evenement": "CASE_057/interview_002#07:event:24-33",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#07:event:67-74:relation:18",
+      "id_evenement": "CASE_057/interview_002#07:event:67-74",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_057/interview_002#07:event:118-123:relation:19",
+      "id_evenement": "CASE_057/interview_002#07:event:118-123",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_057/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

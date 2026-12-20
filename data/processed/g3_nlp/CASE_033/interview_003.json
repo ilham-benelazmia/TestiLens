@@ -1,0 +1,538 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_033",
+  "id_entretien": "CASE_033/interview_003",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_033",
+      "titre": "Le Couloir B",
+      "categorie": "Agressions et incidents",
+      "date_faits_texte": "24 septembre 2025",
+      "date_faits": "2025-09-24",
+      "site": "Port des Brumes",
+      "voie": "rue des Forges",
+      "incident": "technicien blessé dans le couloir B",
+      "personne_centrale": "Jade El Mansouri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:42.549835"
+    },
+    "entretien": {
+      "id_entretien": "CASE_033/interview_003",
+      "id_dossier": "CASE_033",
+      "id_personne": "CASE_033/P3",
+      "code_entretien": "interview_003",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:42.675265",
+      "transcription_originale": "CASE_033 — Entretien interview_003\nSalma Saïdi | secouriste | Déclaration fictive\nIdentification\nNom — Salma Saïdi\nRôle — secouriste\nAffaire — CASE_033 — Le Couloir B\nDéclaration\nJe connaissais Jade El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a\neu lieu à 19 h 26, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas\nassisté à la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis secouriste à Port des Brumes. Mon rôle m'a donné accès à la zone\nou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Jade El Mansouri dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 19 h 26, à proximité de Port des Brumes. Nous avons parlé d'un\nrendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le rapport de secours mentionne une chute, sans identifier sa\ncause Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_033/interview_003.pdf",
+      "sha256": "4d174f434377a22e0c63d68883f2057ff89c1744cf4cf20569bf42e70e70b4e4"
+    },
+    "personne": {
+      "id_personne": "CASE_033/P3",
+      "id_dossier": "CASE_033",
+      "nom": "Salma Saïdi",
+      "role": "secouriste",
+      "perimetre_connaissance": "Contexte relationnel et dernier échange; absence de vision directe de l'incident."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_033 — Entretien interview_003\nSalma Saïdi | secouriste | Déclaration fictive\nIdentification\nNom — Salma Saïdi\nRôle — secouriste\nAffaire — CASE_033 — Le Couloir B\nDéclaration\nJe connaissais Jade El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a\neu lieu à 19 h 26, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas\nassisté à la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis secouriste à Port des Brumes. Mon rôle m'a donné accès à la zone\nou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Jade El Mansouri dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 19 h 26, à proximité de Port des Brumes. Nous avons parlé d'un\nrendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le rapport de secours mentionne une chute, sans identifier sa\ncause Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_033/interview_003#01",
+        "id_entretien": "CASE_033/interview_003",
+        "id_dossier": "CASE_033",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Je connaissais Jade El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 19 h 26, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 179,
+        "fin": 457,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_033/interview_003#02",
+        "id_entretien": "CASE_033/interview_003",
+        "id_dossier": "CASE_033",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 480,
+        "fin": 520,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_033/interview_003#03",
+        "id_entretien": "CASE_033/interview_003",
+        "id_dossier": "CASE_033",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis secouriste à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 523,
+        "fin": 663,
+        "id_passage_question": "CASE_033/interview_003#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_033/interview_003#04",
+        "id_entretien": "CASE_033/interview_003",
+        "id_dossier": "CASE_033",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 664,
+        "fin": 703,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_033/interview_003#05",
+        "id_entretien": "CASE_033/interview_003",
+        "id_dossier": "CASE_033",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je connaissais Jade El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 19 h 26, à proximité de Port des Brumes. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 706,
+        "fin": 984,
+        "id_passage_question": "CASE_033/interview_003#04",
+        "doublon_de": "CASE_033/interview_003#01"
+      },
+      {
+        "id_passage": "CASE_033/interview_003#06",
+        "id_entretien": "CASE_033/interview_003",
+        "id_dossier": "CASE_033",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 985,
+        "fin": 1034,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_033/interview_003#07",
+        "id_entretien": "CASE_033/interview_003",
+        "id_dossier": "CASE_033",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le rapport de secours mentionne une chute, sans identifier sa cause Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1037,
+        "fin": 1182,
+        "id_passage_question": "CASE_033/interview_003#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_033/interview_003#01:entity:128-135:time",
+      "texte": "19 h 26",
+      "type_entite": "TIME",
+      "valeur_originale": "19 h 26",
+      "valeur_normalisee": "19:26",
+      "statut_normalisation": "normalized",
+      "debut": 128,
+      "fin": 135,
+      "debut_original": 307,
+      "fin_original": 314,
+      "id_passage": "CASE_033/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_033/interview_003#01:entity:152-167:location",
+      "texte": "Port des Brumes",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Port des Brumes",
+      "valeur_normalisee": "port des brumes",
+      "statut_normalisation": "normalized",
+      "debut": 152,
+      "fin": 167,
+      "debut_original": 331,
+      "fin_original": 346,
+      "id_passage": "CASE_033/interview_003#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_033/interview_003#01:event:3-14",
+      "id_passage": "CASE_033/interview_003#01",
+      "doublon_de": null,
+      "action": "connaître",
+      "predicat": "connaissais",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je connaissais",
+      "debut": 3,
+      "fin": 14,
+      "debut_original": 182,
+      "fin_original": 193
+    },
+    {
+      "id_evenement": "CASE_033/interview_003#01:event:116-125",
+      "id_passage": "CASE_033/interview_003#01",
+      "doublon_de": null,
+      "action": "avoir lieu",
+      "predicat": "a eu lieu",
+      "participants": [
+        {
+          "valeur_originale": "notre dernier échange vérifiable",
+          "valeur_normalisee": "notre dernier échange vérifiable"
+        },
+        {
+          "valeur_originale": "lieu",
+          "valeur_normalisee": "lieu"
+        }
+      ],
+      "lieux_cites": [
+        "Port des Brumes"
+      ],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "19 h 26",
+          "valeur_normalisee": "19:26",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "Avant l'événement, notre dernier échange vérifiable a eu lieu à 19 h 26, à proximité de Port des Brumes.",
+      "debut": 116,
+      "fin": 125,
+      "debut_original": 295,
+      "fin_original": 304
+    },
+    {
+      "id_evenement": "CASE_033/interview_003#01:event:180-185",
+      "id_passage": "CASE_033/interview_003#01",
+      "doublon_de": null,
+      "action": "parler",
+      "predicat": "parlé",
+      "participants": [
+        {
+          "valeur_originale": "Nous",
+          "valeur_normalisee": "nous"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 180,
+      "fin": 185,
+      "debut_original": 359,
+      "fin_original": 364
+    },
+    {
+      "id_evenement": "CASE_033/interview_003#01:event:203-208",
+      "id_passage": "CASE_033/interview_003#01",
+      "doublon_de": null,
+      "action": "prévoir",
+      "predicat": "prévu",
+      "participants": [
+        {
+          "valeur_originale": "le lendemain",
+          "valeur_normalisee": "le lendemain"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 203,
+      "fin": 208,
+      "debut_original": 382,
+      "fin_original": 387
+    },
+    {
+      "id_evenement": "CASE_033/interview_003#01:event:235-242",
+      "id_passage": "CASE_033/interview_003#01",
+      "doublon_de": null,
+      "action": "assister",
+      "predicat": "assisté",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "debut": 235,
+      "fin": 242,
+      "debut_original": 414,
+      "fin_original": 421
+    },
+    {
+      "id_evenement": "CASE_033/interview_003#03:event:51-56",
+      "id_passage": "CASE_033/interview_003#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 51,
+      "fin": 56,
+      "debut_original": 574,
+      "fin_original": 579
+    },
+    {
+      "id_evenement": "CASE_033/interview_003#07:event:48-58",
+      "id_passage": "CASE_033/interview_003#07",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "sa cause",
+          "valeur_normalisee": "sa cause"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "sans identifier sa cause Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 48,
+      "fin": 58,
+      "debut_original": 1085,
+      "fin_original": 1095
+    },
+    {
+      "id_evenement": "CASE_033/interview_003#07:event:74-81",
+      "id_passage": "CASE_033/interview_003#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "sans identifier sa cause Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 74,
+      "fin": 81,
+      "debut_original": 1111,
+      "fin_original": 1118
+    },
+    {
+      "id_evenement": "CASE_033/interview_003#07:event:111-121",
+      "id_passage": "CASE_033/interview_003#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "sans identifier sa cause Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 111,
+      "fin": 121,
+      "debut_original": 1148,
+      "fin_original": 1158
+    },
+    {
+      "id_evenement": "CASE_033/interview_003#07:event:125-130",
+      "id_passage": "CASE_033/interview_003#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "sans identifier sa cause Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 125,
+      "fin": 130,
+      "debut_original": 1162,
+      "fin_original": 1167
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_033/interview_003#01:event:3-14:relation:1",
+      "id_evenement": "CASE_033/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#01:event:116-125:relation:2",
+      "id_evenement": "CASE_033/interview_003#01:event:116-125",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "notre dernier échange vérifiable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#01:event:116-125:relation:3",
+      "id_evenement": "CASE_033/interview_003#01:event:116-125",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "lieu",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#01:event:116-125:relation:4",
+      "id_evenement": "CASE_033/interview_003#01:event:116-125",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_033/interview_003#01:entity:152-167:location",
+      "valeur_cible": "Port des Brumes",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_033/interview_003#01",
+      "debut_original": 331,
+      "fin_original": 346
+    },
+    {
+      "id_relation": "CASE_033/interview_003#01:event:116-125:relation:5",
+      "id_evenement": "CASE_033/interview_003#01:event:116-125",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_033/interview_003#01:entity:128-135:time",
+      "valeur_cible": "19 h 26",
+      "type_cible": "TIME",
+      "id_passage": "CASE_033/interview_003#01",
+      "debut_original": 307,
+      "fin_original": 314
+    },
+    {
+      "id_relation": "CASE_033/interview_003#01:event:180-185:relation:6",
+      "id_evenement": "CASE_033/interview_003#01:event:180-185",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Nous",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#01:event:203-208:relation:7",
+      "id_evenement": "CASE_033/interview_003#01:event:203-208",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lendemain",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#01:event:235-242:relation:8",
+      "id_evenement": "CASE_033/interview_003#01:event:235-242",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#03:event:51-56:relation:9",
+      "id_evenement": "CASE_033/interview_003#03:event:51-56",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#03:event:51-56:relation:10",
+      "id_evenement": "CASE_033/interview_003#03:event:51-56",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#07:event:48-58:relation:11",
+      "id_evenement": "CASE_033/interview_003#07:event:48-58",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "sa cause",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#07:event:74-81:relation:12",
+      "id_evenement": "CASE_033/interview_003#07:event:74-81",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_033/interview_003#07:event:125-130:relation:13",
+      "id_evenement": "CASE_033/interview_003#07:event:125-130",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_033/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

@@ -1,0 +1,629 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_003",
+  "id_entretien": "CASE_003/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_003",
+      "titre": "La Note au dos du miroir",
+      "categorie": "Homicides et décès suspects",
+      "date_faits_texte": "09 avril 2025",
+      "date_faits": "2025-04-09",
+      "site": "Entrepôt des Orangers",
+      "voie": "rue du Belvédère",
+      "incident": "corps découvert dans un bureau fermé",
+      "personne_centrale": "Inès Berrada",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:34.068500"
+    },
+    "entretien": {
+      "id_entretien": "CASE_003/interview_002",
+      "id_dossier": "CASE_003",
+      "id_personne": "CASE_003/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:34.197923",
+      "transcription_originale": "CASE_003 — Entretien interview_002\nMehdi Ouhaddou | serveuse de la réception | Déclaration fictive\nIdentification\nNom — Mehdi Ouhaddou\nRôle — serveuse de la réception\nAffaire — CASE_003 — La Note au dos du miroir\nDéclaration\nMon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : la\nfenêtre était verrouillée de l'intérieur lors de la découverte. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis serveuse de la réception à Entrepôt des Orangers. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Entrepôt des\nOrangers. Le document que j'ai consulté indique : la fenêtre était verrouillée de l'intérieur lors de la découverte. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Inès Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le double de la clé n'a pas été retrouvé dans l'armoire Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_003/interview_002.pdf",
+      "sha256": "cd8542ee11c275dc055500f4b00e4492c1c472fa550b937bbcc0e6153a6c34a5"
+    },
+    "personne": {
+      "id_personne": "CASE_003/P2",
+      "id_dossier": "CASE_003",
+      "nom": "Mehdi Ouhaddou",
+      "role": "serveuse de la réception",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_003 — Entretien interview_002\nMehdi Ouhaddou | serveuse de la réception | Déclaration fictive\nIdentification\nNom — Mehdi Ouhaddou\nRôle — serveuse de la réception\nAffaire — CASE_003 — La Note au dos du miroir\nDéclaration\nMon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : la\nfenêtre était verrouillée de l'intérieur lors de la découverte. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis serveuse de la réception à Entrepôt des Orangers. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Entrepôt des\nOrangers. Le document que j'ai consulté indique : la fenêtre était verrouillée de l'intérieur lors de la découverte. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Inès Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le double de la clé n'a pas été retrouvé dans l'armoire Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_003/interview_002#01",
+        "id_entretien": "CASE_003/interview_002",
+        "id_dossier": "CASE_003",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : la fenêtre était verrouillée de l'intérieur lors de la découverte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.",
+        "debut": 225,
+        "fin": 586,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_002#02",
+        "id_entretien": "CASE_003/interview_002",
+        "id_dossier": "CASE_003",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 609,
+        "fin": 649,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_002#03",
+        "id_entretien": "CASE_003/interview_002",
+        "id_dossier": "CASE_003",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis serveuse de la réception à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 652,
+        "fin": 812,
+        "id_passage_question": "CASE_003/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_002#04",
+        "id_entretien": "CASE_003/interview_002",
+        "id_dossier": "CASE_003",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 813,
+        "fin": 852,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_002#05",
+        "id_entretien": "CASE_003/interview_002",
+        "id_dossier": "CASE_003",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : la fenêtre était verrouillée de l'intérieur lors de la découverte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.",
+        "debut": 855,
+        "fin": 1216,
+        "id_passage_question": "CASE_003/interview_002#04",
+        "doublon_de": "CASE_003/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_003/interview_002#06",
+        "id_entretien": "CASE_003/interview_002",
+        "id_dossier": "CASE_003",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1217,
+        "fin": 1266,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_002#07",
+        "id_entretien": "CASE_003/interview_002",
+        "id_dossier": "CASE_003",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1269,
+        "fin": 1402,
+        "id_passage_question": "CASE_003/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_003/interview_002#01:entity:50-71:location",
+      "texte": "Entrepôt des Orangers",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Entrepôt des Orangers",
+      "valeur_normalisee": "entrepôt des orangers",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 71,
+      "debut_original": 275,
+      "fin_original": 296,
+      "id_passage": "CASE_003/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_003/interview_002#01:entity:321-333:person",
+      "texte": "Inès Berrada",
+      "type_entite": "PERSON",
+      "valeur_originale": "Inès Berrada",
+      "valeur_normalisee": "inès berrada",
+      "statut_normalisation": "normalized",
+      "debut": 321,
+      "fin": 333,
+      "debut_original": 546,
+      "fin_original": 558,
+      "id_passage": "CASE_003/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_003/interview_002#01:event:37-47",
+      "id_passage": "CASE_003/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Entrepôt des Orangers"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Entrepôt des Orangers.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 262,
+      "fin_original": 272
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#01:event:94-102",
+      "id_passage": "CASE_003/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la fenêtre était verrouillée de l'intérieur lors de la découverte.",
+      "debut": 94,
+      "fin": 102,
+      "debut_original": 319,
+      "fin_original": 327
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#01:event:103-110",
+      "id_passage": "CASE_003/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la fenêtre était verrouillée de l'intérieur lors de la découverte.",
+      "debut": 103,
+      "fin": 110,
+      "debut_original": 328,
+      "fin_original": 335
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#01:event:130-141",
+      "id_passage": "CASE_003/interview_002#01",
+      "doublon_de": null,
+      "action": "verrouiller",
+      "predicat": "verrouillée",
+      "participants": [
+        {
+          "valeur_originale": "la fenêtre",
+          "valeur_normalisee": "la fenêtre"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la fenêtre était verrouillée de l'intérieur lors de la découverte.",
+      "debut": 130,
+      "fin": 141,
+      "debut_original": 355,
+      "fin_original": 366
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#01:event:198-206",
+      "id_passage": "CASE_003/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 198,
+      "fin": 206,
+      "debut_original": 423,
+      "fin_original": 431
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#01:event:253-264",
+      "id_passage": "CASE_003/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 253,
+      "fin": 264,
+      "debut_original": 478,
+      "fin_original": 489
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#01:event:318-320",
+      "id_passage": "CASE_003/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Inès Berrada",
+          "valeur_normalisee": "inès berrada"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Inès Berrada au moment précis des faits.",
+      "debut": 318,
+      "fin": 320,
+      "debut_original": 543,
+      "fin_original": 545
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#03:event:71-76",
+      "id_passage": "CASE_003/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 71,
+      "fin": 76,
+      "debut_original": 723,
+      "fin_original": 728
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#07:event:32-40",
+      "id_passage": "CASE_003/interview_002#07",
+      "doublon_de": null,
+      "action": "retrouver",
+      "predicat": "retrouvé",
+      "participants": [
+        {
+          "valeur_originale": "le double",
+          "valeur_normalisee": "le double"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 32,
+      "fin": 40,
+      "debut_original": 1301,
+      "fin_original": 1309
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#07:event:62-69",
+      "id_passage": "CASE_003/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 62,
+      "fin": 69,
+      "debut_original": 1331,
+      "fin_original": 1338
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#07:event:99-109",
+      "id_passage": "CASE_003/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 99,
+      "fin": 109,
+      "debut_original": 1368,
+      "fin_original": 1378
+    },
+    {
+      "id_evenement": "CASE_003/interview_002#07:event:113-118",
+      "id_passage": "CASE_003/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 113,
+      "fin": 118,
+      "debut_original": 1382,
+      "fin_original": 1387
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_003/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_003/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_003/interview_002#01:entity:50-71:location",
+      "valeur_cible": "Entrepôt des Orangers",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": 275,
+      "fin_original": 296
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:94-102:relation:2",
+      "id_evenement": "CASE_003/interview_002#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:94-102:relation:3",
+      "id_evenement": "CASE_003/interview_002#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:103-110:relation:4",
+      "id_evenement": "CASE_003/interview_002#01:event:103-110",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:130-141:relation:5",
+      "id_evenement": "CASE_003/interview_002#01:event:130-141",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la fenêtre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:198-206:relation:6",
+      "id_evenement": "CASE_003/interview_002#01:event:198-206",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:198-206:relation:7",
+      "id_evenement": "CASE_003/interview_002#01:event:198-206",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:198-206:relation:8",
+      "id_evenement": "CASE_003/interview_002#01:event:198-206",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:198-206:relation:9",
+      "id_evenement": "CASE_003/interview_002#01:event:198-206",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:253-264:relation:10",
+      "id_evenement": "CASE_003/interview_002#01:event:253-264",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:318-320:relation:11",
+      "id_evenement": "CASE_003/interview_002#01:event:318-320",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#01:event:318-320:relation:12",
+      "id_evenement": "CASE_003/interview_002#01:event:318-320",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_003/interview_002#01:entity:321-333:person",
+      "valeur_cible": "Inès Berrada",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#01",
+      "debut_original": 546,
+      "fin_original": 558
+    },
+    {
+      "id_relation": "CASE_003/interview_002#03:event:71-76:relation:13",
+      "id_evenement": "CASE_003/interview_002#03:event:71-76",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#03:event:71-76:relation:14",
+      "id_evenement": "CASE_003/interview_002#03:event:71-76",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#07:event:32-40:relation:15",
+      "id_evenement": "CASE_003/interview_002#07:event:32-40",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le double",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#07:event:62-69:relation:16",
+      "id_evenement": "CASE_003/interview_002#07:event:62-69",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_002#07:event:113-118:relation:17",
+      "id_evenement": "CASE_003/interview_002#07:event:113-118",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

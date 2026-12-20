@@ -1,0 +1,603 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_008",
+  "id_entretien": "CASE_008/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_008",
+      "titre": "Le Jardin des rendez-vous",
+      "categorie": "Disparitions",
+      "date_faits_texte": "24 juin 2025",
+      "date_faits": "2025-06-24",
+      "site": "Galerie du Passage",
+      "voie": "impasse des Lilas",
+      "incident": "absence après une promenade",
+      "personne_centrale": "Yanis Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:35.235736"
+    },
+    "entretien": {
+      "id_entretien": "CASE_008/interview_005",
+      "id_dossier": "CASE_008",
+      "id_personne": "CASE_008/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:35.491101",
+      "transcription_originale": "CASE_008 — Entretien interview_005\nKarim Mouline | proche de la famille | Déclaration fictive\nIdentification\nNom — Karim Mouline\nRôle — proche de la famille\nAffaire — CASE_008 — Le Jardin des rendez-vous\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que le téléphone a\ncessé d'émettre à 16 h 51. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de\nreconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis proche de la famille à Galerie du Passage. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que le téléphone a cessé d'émettre à 16 h 51. Cette vérification ne permet pas, à elle\nseule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — le téléphone a cessé d'émettre à 16 h 51 Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_008/interview_005.pdf",
+      "sha256": "64512cdb91ae1b65cdcf30cb0c5c8200f28730795216f0a553f0ce0728446774"
+    },
+    "personne": {
+      "id_personne": "CASE_008/P5",
+      "id_dossier": "CASE_008",
+      "nom": "Karim Mouline",
+      "role": "proche de la famille",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_008 — Entretien interview_005\nKarim Mouline | proche de la famille | Déclaration fictive\nIdentification\nNom — Karim Mouline\nRôle — proche de la famille\nAffaire — CASE_008 — Le Jardin des rendez-vous\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que le téléphone a\ncessé d'émettre à 16 h 51. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de\nreconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis proche de la famille à Galerie du Passage. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que le téléphone a cessé d'émettre à 16 h 51. Cette vérification ne permet pas, à elle\nseule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — le téléphone a cessé d'émettre à 16 h 51 Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_008/interview_005#01",
+        "id_entretien": "CASE_008/interview_005",
+        "id_dossier": "CASE_008",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que le téléphone a cessé d'émettre à 16 h 51. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 216,
+        "fin": 490,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_005#02",
+        "id_entretien": "CASE_008/interview_005",
+        "id_dossier": "CASE_008",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 513,
+        "fin": 553,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_005#03",
+        "id_entretien": "CASE_008/interview_005",
+        "id_dossier": "CASE_008",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis proche de la famille à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 556,
+        "fin": 709,
+        "id_passage_question": "CASE_008/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_005#04",
+        "id_entretien": "CASE_008/interview_005",
+        "id_dossier": "CASE_008",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 710,
+        "fin": 749,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_005#05",
+        "id_entretien": "CASE_008/interview_005",
+        "id_dossier": "CASE_008",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que le téléphone a cessé d'émettre à 16 h 51. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 752,
+        "fin": 1026,
+        "id_passage_question": "CASE_008/interview_005#04",
+        "doublon_de": "CASE_008/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_008/interview_005#06",
+        "id_entretien": "CASE_008/interview_005",
+        "id_dossier": "CASE_008",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1027,
+        "fin": 1076,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_008/interview_005#07",
+        "id_entretien": "CASE_008/interview_005",
+        "id_dossier": "CASE_008",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le téléphone a cessé d'émettre à 16 h 51 Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1079,
+        "fin": 1197,
+        "id_passage_question": "CASE_008/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_008/interview_005#01:entity:72-90:location",
+      "texte": "Galerie du Passage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Galerie du Passage",
+      "valeur_normalisee": "galerie du passage",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 90,
+      "debut_original": 288,
+      "fin_original": 306,
+      "id_passage": "CASE_008/interview_005#01"
+    },
+    {
+      "id_entite": "CASE_008/interview_005#01:entity:143-150:time",
+      "texte": "16 h 51",
+      "type_entite": "TIME",
+      "valeur_originale": "16 h 51",
+      "valeur_normalisee": "16:51",
+      "statut_normalisation": "normalized",
+      "debut": 143,
+      "fin": 150,
+      "debut_original": 359,
+      "fin_original": 366,
+      "id_passage": "CASE_008/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_008/interview_005#01:event:9-18",
+      "id_passage": "CASE_008/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 225,
+      "fin_original": 234
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#01:event:45-53",
+      "id_passage": "CASE_008/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [
+        "Galerie du Passage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 261,
+      "fin_original": 269
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#01:event:97-105",
+      "id_passage": "CASE_008/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que le téléphone a cessé d'émettre à 16 h 51.",
+      "debut": 97,
+      "fin": 105,
+      "debut_original": 313,
+      "fin_original": 321
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#01:event:125-130",
+      "id_passage": "CASE_008/interview_005#01",
+      "doublon_de": null,
+      "action": "cesser",
+      "predicat": "cessé",
+      "participants": [
+        {
+          "valeur_originale": "le téléphone",
+          "valeur_normalisee": "le téléphone"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que le téléphone a cessé d'émettre à 16 h 51.",
+      "debut": 125,
+      "fin": 130,
+      "debut_original": 341,
+      "fin_original": 346
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#01:event:133-140",
+      "id_passage": "CASE_008/interview_005#01",
+      "doublon_de": null,
+      "action": "émettre",
+      "predicat": "émettre",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "16 h 51",
+          "valeur_normalisee": "16:51",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "J'ai constaté que le téléphone a cessé d'émettre à 16 h 51.",
+      "debut": 133,
+      "fin": 140,
+      "debut_original": 349,
+      "fin_original": 356
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#01:event:174-180",
+      "id_passage": "CASE_008/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 174,
+      "fin": 180,
+      "debut_original": 390,
+      "fin_original": 396
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#01:event:202-212",
+      "id_passage": "CASE_008/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 202,
+      "fin": 212,
+      "debut_original": 418,
+      "fin_original": 428
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#01:event:243-255",
+      "id_passage": "CASE_008/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 243,
+      "fin": 255,
+      "debut_original": 459,
+      "fin_original": 471
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#03:event:64-69",
+      "id_passage": "CASE_008/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 64,
+      "fin": 69,
+      "debut_original": 620,
+      "fin_original": 625
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#07:event:15-20",
+      "id_passage": "CASE_008/interview_005#07",
+      "doublon_de": null,
+      "action": "cesser",
+      "predicat": "cessé",
+      "participants": [
+        {
+          "valeur_originale": "le téléphone",
+          "valeur_normalisee": "le téléphone"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le téléphone a cessé d'émettre à 16 h 51",
+      "debut": 15,
+      "fin": 20,
+      "debut_original": 1094,
+      "fin_original": 1099
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#07:event:23-30",
+      "id_passage": "CASE_008/interview_005#07",
+      "doublon_de": null,
+      "action": "émettre",
+      "predicat": "émettre",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le téléphone a cessé d'émettre à 16 h 51",
+      "debut": 23,
+      "fin": 30,
+      "debut_original": 1102,
+      "fin_original": 1109
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#07:event:47-54",
+      "id_passage": "CASE_008/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 47,
+      "fin": 54,
+      "debut_original": 1126,
+      "fin_original": 1133
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#07:event:84-94",
+      "id_passage": "CASE_008/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 84,
+      "fin": 94,
+      "debut_original": 1163,
+      "fin_original": 1173
+    },
+    {
+      "id_evenement": "CASE_008/interview_005#07:event:98-103",
+      "id_passage": "CASE_008/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 98,
+      "fin": 103,
+      "debut_original": 1177,
+      "fin_original": 1182
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_008/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_008/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_008/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#01:event:45-53:relation:3",
+      "id_evenement": "CASE_008/interview_005#01:event:45-53",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_008/interview_005#01:entity:72-90:location",
+      "valeur_cible": "Galerie du Passage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_008/interview_005#01",
+      "debut_original": 288,
+      "fin_original": 306
+    },
+    {
+      "id_relation": "CASE_008/interview_005#01:event:97-105:relation:4",
+      "id_evenement": "CASE_008/interview_005#01:event:97-105",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#01:event:125-130:relation:5",
+      "id_evenement": "CASE_008/interview_005#01:event:125-130",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le téléphone",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#01:event:133-140:relation:6",
+      "id_evenement": "CASE_008/interview_005#01:event:133-140",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_008/interview_005#01:entity:143-150:time",
+      "valeur_cible": "16 h 51",
+      "type_cible": "TIME",
+      "id_passage": "CASE_008/interview_005#01",
+      "debut_original": 359,
+      "fin_original": 366
+    },
+    {
+      "id_relation": "CASE_008/interview_005#01:event:174-180:relation:7",
+      "id_evenement": "CASE_008/interview_005#01:event:174-180",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#01:event:202-212:relation:8",
+      "id_evenement": "CASE_008/interview_005#01:event:202-212",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#03:event:64-69:relation:9",
+      "id_evenement": "CASE_008/interview_005#03:event:64-69",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#03:event:64-69:relation:10",
+      "id_evenement": "CASE_008/interview_005#03:event:64-69",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#07:event:15-20:relation:11",
+      "id_evenement": "CASE_008/interview_005#07:event:15-20",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le téléphone",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#07:event:47-54:relation:12",
+      "id_evenement": "CASE_008/interview_005#07:event:47-54",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_008/interview_005#07:event:98-103:relation:13",
+      "id_evenement": "CASE_008/interview_005#07:event:98-103",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_008/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

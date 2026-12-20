@@ -1,0 +1,659 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_045",
+  "id_entretien": "CASE_045/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_045",
+      "titre": "La Voix empruntée",
+      "categorie": "Usurpations et secrets d'identité",
+      "date_faits_texte": "10 septembre 2025",
+      "date_faits": "2025-09-10",
+      "site": "Port des Brumes",
+      "voie": "boulevard des Écoles",
+      "incident": "imitation de la voix d'une dirigeante",
+      "personne_centrale": "Leïla El Mansouri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:45.702126"
+    },
+    "entretien": {
+      "id_entretien": "CASE_045/interview_002",
+      "id_dossier": "CASE_045",
+      "id_personne": "CASE_045/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:45.839469",
+      "transcription_originale": "CASE_045 — Entretien interview_002\nHicham Kettani | collègue | Déclaration fictive\nIdentification\nNom — Hicham Kettani\nRôle — collègue\nAffaire — CASE_045 — La Voix empruntée\nDéclaration\nMon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : les fichiers\nont été compressés par deux applications différentes. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Leïla El Mansouri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue à Port des Brumes. Mon rôle m'a donné accès à la zone ou\nau document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Port des Brumes. Le\ndocument que j'ai consulté indique : les fichiers ont été compressés par deux applications différentes. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nLeïla El Mansouri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la dirigeante nie avoir enregistré ces messages Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_045/interview_002.pdf",
+      "sha256": "859d3bea8e1ed159cd1517a72510d8d18a8d736cbf192876f5d5abe47fac8a8a"
+    },
+    "personne": {
+      "id_personne": "CASE_045/P2",
+      "id_dossier": "CASE_045",
+      "nom": "Hicham Kettani",
+      "role": "collègue",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_045 — Entretien interview_002\nHicham Kettani | collègue | Déclaration fictive\nIdentification\nNom — Hicham Kettani\nRôle — collègue\nAffaire — CASE_045 — La Voix empruntée\nDéclaration\nMon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : les fichiers\nont été compressés par deux applications différentes. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Leïla El Mansouri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue à Port des Brumes. Mon rôle m'a donné accès à la zone ou\nau document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Port des Brumes. Le\ndocument que j'ai consulté indique : les fichiers ont été compressés par deux applications différentes. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nLeïla El Mansouri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la dirigeante nie avoir enregistré ces messages Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_045/interview_002#01",
+        "id_entretien": "CASE_045/interview_002",
+        "id_dossier": "CASE_045",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : les fichiers ont été compressés par deux applications différentes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Leïla El Mansouri au moment précis des faits.",
+        "debut": 186,
+        "fin": 546,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_045/interview_002#02",
+        "id_entretien": "CASE_045/interview_002",
+        "id_dossier": "CASE_045",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 569,
+        "fin": 609,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_045/interview_002#03",
+        "id_entretien": "CASE_045/interview_002",
+        "id_dossier": "CASE_045",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis collègue à Port des Brumes. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 612,
+        "fin": 750,
+        "id_passage_question": "CASE_045/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_045/interview_002#04",
+        "id_entretien": "CASE_045/interview_002",
+        "id_dossier": "CASE_045",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 751,
+        "fin": 790,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_045/interview_002#05",
+        "id_entretien": "CASE_045/interview_002",
+        "id_dossier": "CASE_045",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Port des Brumes. Le document que j'ai consulté indique : les fichiers ont été compressés par deux applications différentes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Leïla El Mansouri au moment précis des faits.",
+        "debut": 793,
+        "fin": 1153,
+        "id_passage_question": "CASE_045/interview_002#04",
+        "doublon_de": "CASE_045/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_045/interview_002#06",
+        "id_entretien": "CASE_045/interview_002",
+        "id_dossier": "CASE_045",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1154,
+        "fin": 1203,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_045/interview_002#07",
+        "id_entretien": "CASE_045/interview_002",
+        "id_dossier": "CASE_045",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "la dirigeante nie avoir enregistré ces messages Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1206,
+        "fin": 1331,
+        "id_passage_question": "CASE_045/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_045/interview_002#01:entity:50-65:location",
+      "texte": "Port des Brumes",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Port des Brumes",
+      "valeur_normalisee": "port des brumes",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 65,
+      "debut_original": 236,
+      "fin_original": 251,
+      "id_passage": "CASE_045/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_045/interview_002#01:entity:315-332:location",
+      "texte": "Leïla El Mansouri",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Leïla El Mansouri",
+      "valeur_normalisee": "leïla el mansouri",
+      "statut_normalisation": "normalized",
+      "debut": 315,
+      "fin": 332,
+      "debut_original": 501,
+      "fin_original": 518,
+      "id_passage": "CASE_045/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_045/interview_002#01:event:37-47",
+      "id_passage": "CASE_045/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Port des Brumes"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Port des Brumes.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 223,
+      "fin_original": 233
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#01:event:88-96",
+      "id_passage": "CASE_045/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les fichiers ont été compressés par deux applications différentes.",
+      "debut": 88,
+      "fin": 96,
+      "debut_original": 274,
+      "fin_original": 282
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#01:event:97-104",
+      "id_passage": "CASE_045/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les fichiers ont été compressés par deux applications différentes.",
+      "debut": 97,
+      "fin": 104,
+      "debut_original": 283,
+      "fin_original": 290
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#01:event:128-138",
+      "id_passage": "CASE_045/interview_002#01",
+      "doublon_de": null,
+      "action": "compresser",
+      "predicat": "compressés",
+      "participants": [
+        {
+          "valeur_originale": "les fichiers",
+          "valeur_normalisee": "les fichiers"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les fichiers ont été compressés par deux applications différentes.",
+      "debut": 128,
+      "fin": 138,
+      "debut_original": 314,
+      "fin_original": 324
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#01:event:192-200",
+      "id_passage": "CASE_045/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 192,
+      "fin": 200,
+      "debut_original": 378,
+      "fin_original": 386
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#01:event:247-258",
+      "id_passage": "CASE_045/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 247,
+      "fin": 258,
+      "debut_original": 433,
+      "fin_original": 444
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#01:event:312-314",
+      "id_passage": "CASE_045/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Leïla",
+          "valeur_normalisee": "leïla"
+        },
+        {
+          "valeur_originale": "El Mansouri",
+          "valeur_normalisee": "el mansouri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Leïla El Mansouri au moment précis des faits.",
+      "debut": 312,
+      "fin": 314,
+      "debut_original": 498,
+      "fin_original": 500
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#03:event:49-54",
+      "id_passage": "CASE_045/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 49,
+      "fin": 54,
+      "debut_original": 661,
+      "fin_original": 666
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#07:event:24-34",
+      "id_passage": "CASE_045/interview_002#07",
+      "doublon_de": null,
+      "action": "enregistrer",
+      "predicat": "enregistré",
+      "participants": [
+        {
+          "valeur_originale": "la dirigeante nie",
+          "valeur_normalisee": "la dirigeante nie"
+        },
+        {
+          "valeur_originale": "ces messages",
+          "valeur_normalisee": "ces messages"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la dirigeante nie avoir enregistré ces messages",
+      "debut": 24,
+      "fin": 34,
+      "debut_original": 1230,
+      "fin_original": 1240
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#07:event:54-61",
+      "id_passage": "CASE_045/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 54,
+      "fin": 61,
+      "debut_original": 1260,
+      "fin_original": 1267
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#07:event:91-101",
+      "id_passage": "CASE_045/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 91,
+      "fin": 101,
+      "debut_original": 1297,
+      "fin_original": 1307
+    },
+    {
+      "id_evenement": "CASE_045/interview_002#07:event:105-110",
+      "id_passage": "CASE_045/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 105,
+      "fin": 110,
+      "debut_original": 1311,
+      "fin_original": 1316
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_045/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_045/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_045/interview_002#01:entity:50-65:location",
+      "valeur_cible": "Port des Brumes",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": 236,
+      "fin_original": 251
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:88-96:relation:2",
+      "id_evenement": "CASE_045/interview_002#01:event:88-96",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:88-96:relation:3",
+      "id_evenement": "CASE_045/interview_002#01:event:88-96",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:97-104:relation:4",
+      "id_evenement": "CASE_045/interview_002#01:event:97-104",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:128-138:relation:5",
+      "id_evenement": "CASE_045/interview_002#01:event:128-138",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les fichiers",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:192-200:relation:6",
+      "id_evenement": "CASE_045/interview_002#01:event:192-200",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:192-200:relation:7",
+      "id_evenement": "CASE_045/interview_002#01:event:192-200",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:192-200:relation:8",
+      "id_evenement": "CASE_045/interview_002#01:event:192-200",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:192-200:relation:9",
+      "id_evenement": "CASE_045/interview_002#01:event:192-200",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:247-258:relation:10",
+      "id_evenement": "CASE_045/interview_002#01:event:247-258",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:312-314:relation:11",
+      "id_evenement": "CASE_045/interview_002#01:event:312-314",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:312-314:relation:12",
+      "id_evenement": "CASE_045/interview_002#01:event:312-314",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Leïla",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#01:event:312-314:relation:13",
+      "id_evenement": "CASE_045/interview_002#01:event:312-314",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "El Mansouri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#03:event:49-54:relation:14",
+      "id_evenement": "CASE_045/interview_002#03:event:49-54",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#03:event:49-54:relation:15",
+      "id_evenement": "CASE_045/interview_002#03:event:49-54",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#07:event:24-34:relation:16",
+      "id_evenement": "CASE_045/interview_002#07:event:24-34",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la dirigeante nie",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#07:event:24-34:relation:17",
+      "id_evenement": "CASE_045/interview_002#07:event:24-34",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "ces messages",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#07:event:54-61:relation:18",
+      "id_evenement": "CASE_045/interview_002#07:event:54-61",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_045/interview_002#07:event:105-110:relation:19",
+      "id_evenement": "CASE_045/interview_002#07:event:105-110",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_045/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

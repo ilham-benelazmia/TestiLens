@@ -1,0 +1,540 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_022",
+  "id_entretien": "CASE_022/interview_003",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_022",
+      "titre": "La Facture de trop",
+      "categorie": "Fraudes financières",
+      "date_faits_texte": "16 septembre 2025",
+      "date_faits": "2025-09-16",
+      "site": "Clinique des Tilleuls",
+      "voie": "passage des Verriers",
+      "incident": "double paiement d'une même prestation",
+      "personne_centrale": "Karim Idrissi",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:38.972025"
+    },
+    "entretien": {
+      "id_entretien": "CASE_022/interview_003",
+      "id_dossier": "CASE_022",
+      "id_personne": "CASE_022/P3",
+      "code_entretien": "interview_003",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:39.194113",
+      "transcription_originale": "CASE_022 — Entretien interview_003\nAdam Belkacem | chargé de clientèle bancaire | Déclaration fictive\nIdentification\nNom — Adam Belkacem\nRôle — chargé de clientèle bancaire\nAffaire — CASE_022 — La Facture de trop\nDéclaration\nJe connaissais Karim Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu\nlieu à 14 h 22, à proximité de Clinique des Tilleuls. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas\nassisté à la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis chargé de clientèle bancaire à Clinique des Tilleuls. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Karim Idrissi dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Clinique des Tilleuls. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le second a été enregistré depuis un compte utilisateur\npartagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_022/interview_003.pdf",
+      "sha256": "f01e983be70f3b8d8cc4c470f188e4e6207d41ed1eb82b1d723baf547dd2462b"
+    },
+    "personne": {
+      "id_personne": "CASE_022/P3",
+      "id_dossier": "CASE_022",
+      "nom": "Adam Belkacem",
+      "role": "chargé de clientèle bancaire",
+      "perimetre_connaissance": "Contexte relationnel et dernier échange; absence de vision directe de l'incident."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_022 — Entretien interview_003\nAdam Belkacem | chargé de clientèle bancaire | Déclaration fictive\nIdentification\nNom — Adam Belkacem\nRôle — chargé de clientèle bancaire\nAffaire — CASE_022 — La Facture de trop\nDéclaration\nJe connaissais Karim Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu\nlieu à 14 h 22, à proximité de Clinique des Tilleuls. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas\nassisté à la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis chargé de clientèle bancaire à Clinique des Tilleuls. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Karim Idrissi dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Clinique des Tilleuls. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le second a été enregistré depuis un compte utilisateur\npartagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_022/interview_003#01",
+        "id_entretien": "CASE_022/interview_003",
+        "id_dossier": "CASE_022",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Je connaissais Karim Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Clinique des Tilleuls. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 225,
+        "fin": 506,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_022/interview_003#02",
+        "id_entretien": "CASE_022/interview_003",
+        "id_dossier": "CASE_022",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 529,
+        "fin": 569,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_022/interview_003#03",
+        "id_entretien": "CASE_022/interview_003",
+        "id_dossier": "CASE_022",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis chargé de clientèle bancaire à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 572,
+        "fin": 736,
+        "id_passage_question": "CASE_022/interview_003#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_022/interview_003#04",
+        "id_entretien": "CASE_022/interview_003",
+        "id_dossier": "CASE_022",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 737,
+        "fin": 776,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_022/interview_003#05",
+        "id_entretien": "CASE_022/interview_003",
+        "id_dossier": "CASE_022",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je connaissais Karim Idrissi dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Clinique des Tilleuls. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 779,
+        "fin": 1060,
+        "id_passage_question": "CASE_022/interview_003#04",
+        "doublon_de": "CASE_022/interview_003#01"
+      },
+      {
+        "id_passage": "CASE_022/interview_003#06",
+        "id_entretien": "CASE_022/interview_003",
+        "id_dossier": "CASE_022",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1061,
+        "fin": 1110,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_022/interview_003#07",
+        "id_entretien": "CASE_022/interview_003",
+        "id_dossier": "CASE_022",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le second a été enregistré depuis un compte utilisateur partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1113,
+        "fin": 1254,
+        "id_passage_question": "CASE_022/interview_003#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_022/interview_003#01:entity:15-28:person",
+      "texte": "Karim Idrissi",
+      "type_entite": "PERSON",
+      "valeur_originale": "Karim Idrissi",
+      "valeur_normalisee": "karim idrissi",
+      "statut_normalisation": "normalized",
+      "debut": 15,
+      "fin": 28,
+      "debut_original": 240,
+      "fin_original": 253,
+      "id_passage": "CASE_022/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_022/interview_003#01:entity:125-132:time",
+      "texte": "14 h 22",
+      "type_entite": "TIME",
+      "valeur_originale": "14 h 22",
+      "valeur_normalisee": "14:22",
+      "statut_normalisation": "normalized",
+      "debut": 125,
+      "fin": 132,
+      "debut_original": 350,
+      "fin_original": 357,
+      "id_passage": "CASE_022/interview_003#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_022/interview_003#01:event:3-14",
+      "id_passage": "CASE_022/interview_003#01",
+      "doublon_de": null,
+      "action": "connaître",
+      "predicat": "connaissais",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Karim Idrissi",
+          "valeur_normalisee": "karim idrissi"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je connaissais Karim Idrissi dans le cadre de mes fonctions.",
+      "debut": 3,
+      "fin": 14,
+      "debut_original": 228,
+      "fin_original": 239
+    },
+    {
+      "id_evenement": "CASE_022/interview_003#01:event:113-122",
+      "id_passage": "CASE_022/interview_003#01",
+      "doublon_de": null,
+      "action": "avoir lieu",
+      "predicat": "a eu lieu",
+      "participants": [
+        {
+          "valeur_originale": "notre dernier échange vérifiable",
+          "valeur_normalisee": "notre dernier échange vérifiable"
+        },
+        {
+          "valeur_originale": "lieu",
+          "valeur_normalisee": "lieu"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "14 h 22",
+          "valeur_normalisee": "14:22",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "Avant l'événement, notre dernier échange vérifiable a eu lieu à 14 h 22, à proximité de Clinique des Tilleuls.",
+      "debut": 113,
+      "fin": 122,
+      "debut_original": 338,
+      "fin_original": 347
+    },
+    {
+      "id_evenement": "CASE_022/interview_003#01:event:183-188",
+      "id_passage": "CASE_022/interview_003#01",
+      "doublon_de": null,
+      "action": "parler",
+      "predicat": "parlé",
+      "participants": [
+        {
+          "valeur_originale": "Nous",
+          "valeur_normalisee": "nous"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 183,
+      "fin": 188,
+      "debut_original": 408,
+      "fin_original": 413
+    },
+    {
+      "id_evenement": "CASE_022/interview_003#01:event:206-211",
+      "id_passage": "CASE_022/interview_003#01",
+      "doublon_de": null,
+      "action": "prévoir",
+      "predicat": "prévu",
+      "participants": [
+        {
+          "valeur_originale": "le lendemain",
+          "valeur_normalisee": "le lendemain"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 206,
+      "fin": 211,
+      "debut_original": 431,
+      "fin_original": 436
+    },
+    {
+      "id_evenement": "CASE_022/interview_003#01:event:238-245",
+      "id_passage": "CASE_022/interview_003#01",
+      "doublon_de": null,
+      "action": "assister",
+      "predicat": "assisté",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "debut": 238,
+      "fin": 245,
+      "debut_original": 463,
+      "fin_original": 470
+    },
+    {
+      "id_evenement": "CASE_022/interview_003#03:event:75-80",
+      "id_passage": "CASE_022/interview_003#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 75,
+      "fin": 80,
+      "debut_original": 647,
+      "fin_original": 652
+    },
+    {
+      "id_evenement": "CASE_022/interview_003#07:event:16-26",
+      "id_passage": "CASE_022/interview_003#07",
+      "doublon_de": null,
+      "action": "enregistrer",
+      "predicat": "enregistré",
+      "participants": [
+        {
+          "valeur_originale": "le second",
+          "valeur_normalisee": "le second"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le second a été enregistré depuis un compte utilisateur partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 16,
+      "fin": 26,
+      "debut_original": 1129,
+      "fin_original": 1139
+    },
+    {
+      "id_evenement": "CASE_022/interview_003#07:event:70-77",
+      "id_passage": "CASE_022/interview_003#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le second a été enregistré depuis un compte utilisateur partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 70,
+      "fin": 77,
+      "debut_original": 1183,
+      "fin_original": 1190
+    },
+    {
+      "id_evenement": "CASE_022/interview_003#07:event:107-117",
+      "id_passage": "CASE_022/interview_003#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le second a été enregistré depuis un compte utilisateur partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 107,
+      "fin": 117,
+      "debut_original": 1220,
+      "fin_original": 1230
+    },
+    {
+      "id_evenement": "CASE_022/interview_003#07:event:121-126",
+      "id_passage": "CASE_022/interview_003#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le second a été enregistré depuis un compte utilisateur partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 121,
+      "fin": 126,
+      "debut_original": 1234,
+      "fin_original": 1239
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_022/interview_003#01:event:3-14:relation:1",
+      "id_evenement": "CASE_022/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#01:event:3-14:relation:2",
+      "id_evenement": "CASE_022/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_022/interview_003#01:entity:15-28:person",
+      "valeur_cible": "Karim Idrissi",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#01",
+      "debut_original": 240,
+      "fin_original": 253
+    },
+    {
+      "id_relation": "CASE_022/interview_003#01:event:113-122:relation:3",
+      "id_evenement": "CASE_022/interview_003#01:event:113-122",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "notre dernier échange vérifiable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#01:event:113-122:relation:4",
+      "id_evenement": "CASE_022/interview_003#01:event:113-122",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "lieu",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#01:event:113-122:relation:5",
+      "id_evenement": "CASE_022/interview_003#01:event:113-122",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_022/interview_003#01:entity:125-132:time",
+      "valeur_cible": "14 h 22",
+      "type_cible": "TIME",
+      "id_passage": "CASE_022/interview_003#01",
+      "debut_original": 350,
+      "fin_original": 357
+    },
+    {
+      "id_relation": "CASE_022/interview_003#01:event:183-188:relation:6",
+      "id_evenement": "CASE_022/interview_003#01:event:183-188",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Nous",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#01:event:206-211:relation:7",
+      "id_evenement": "CASE_022/interview_003#01:event:206-211",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lendemain",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#01:event:238-245:relation:8",
+      "id_evenement": "CASE_022/interview_003#01:event:238-245",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#03:event:75-80:relation:9",
+      "id_evenement": "CASE_022/interview_003#03:event:75-80",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#03:event:75-80:relation:10",
+      "id_evenement": "CASE_022/interview_003#03:event:75-80",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#07:event:16-26:relation:11",
+      "id_evenement": "CASE_022/interview_003#07:event:16-26",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le second",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#07:event:70-77:relation:12",
+      "id_evenement": "CASE_022/interview_003#07:event:70-77",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_022/interview_003#07:event:121-126:relation:13",
+      "id_evenement": "CASE_022/interview_003#07:event:121-126",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_022/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

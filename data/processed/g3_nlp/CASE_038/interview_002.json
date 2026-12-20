@@ -1,0 +1,631 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_038",
+  "id_entretien": "CASE_038/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_038",
+      "titre": "Le Feu de la scène",
+      "categorie": "Incendies et sabotages",
+      "date_faits_texte": "14 mars 2025",
+      "date_faits": "2025-03-14",
+      "site": "Maison des Verrières",
+      "voie": "passage des Verriers",
+      "incident": "feu limité aux coulisses d'un théâtre",
+      "personne_centrale": "Adam Idrissi",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:43.797442"
+    },
+    "entretien": {
+      "id_entretien": "CASE_038/interview_002",
+      "id_dossier": "CASE_038",
+      "id_personne": "CASE_038/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:43.896871",
+      "transcription_originale": "CASE_038 — Entretien interview_002\nLeïla Gharbi | technicien de maintenance | Déclaration fictive\nIdentification\nNom — Leïla Gharbi\nRôle — technicien de maintenance\nAffaire — CASE_038 — Le Feu de la scène\nDéclaration\nMon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : un\nprojecteur a été déplacé avant l'ouverture des portes. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Adam Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien de maintenance à Maison des Verrières. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Maison des\nVerrières. Le document que j'ai consulté indique : un projecteur a été déplacé avant l'ouverture des portes. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Adam Idrissi au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le carnet de régie ne mentionne pas ce déplacement Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_038/interview_002.pdf",
+      "sha256": "4f65fb5c1a7f3e1a10eb6174f61885b5c93c341de179e7e284c51eea193c2643"
+    },
+    "personne": {
+      "id_personne": "CASE_038/P2",
+      "id_dossier": "CASE_038",
+      "nom": "Leïla Gharbi",
+      "role": "technicien de maintenance",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_038 — Entretien interview_002\nLeïla Gharbi | technicien de maintenance | Déclaration fictive\nIdentification\nNom — Leïla Gharbi\nRôle — technicien de maintenance\nAffaire — CASE_038 — Le Feu de la scène\nDéclaration\nMon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : un\nprojecteur a été déplacé avant l'ouverture des portes. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Adam Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien de maintenance à Maison des Verrières. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Maison des\nVerrières. Le document que j'ai consulté indique : un projecteur a été déplacé avant l'ouverture des portes. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Adam Idrissi au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le carnet de régie ne mentionne pas ce déplacement Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_038/interview_002#01",
+        "id_entretien": "CASE_038/interview_002",
+        "id_dossier": "CASE_038",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : un projecteur a été déplacé avant l'ouverture des portes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Adam Idrissi au moment précis des faits.",
+        "debut": 217,
+        "fin": 568,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_038/interview_002#02",
+        "id_entretien": "CASE_038/interview_002",
+        "id_dossier": "CASE_038",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 591,
+        "fin": 631,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_038/interview_002#03",
+        "id_entretien": "CASE_038/interview_002",
+        "id_dossier": "CASE_038",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis technicien de maintenance à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 634,
+        "fin": 794,
+        "id_passage_question": "CASE_038/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_038/interview_002#04",
+        "id_entretien": "CASE_038/interview_002",
+        "id_dossier": "CASE_038",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 795,
+        "fin": 834,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_038/interview_002#05",
+        "id_entretien": "CASE_038/interview_002",
+        "id_dossier": "CASE_038",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : un projecteur a été déplacé avant l'ouverture des portes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Adam Idrissi au moment précis des faits.",
+        "debut": 837,
+        "fin": 1188,
+        "id_passage_question": "CASE_038/interview_002#04",
+        "doublon_de": "CASE_038/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_038/interview_002#06",
+        "id_entretien": "CASE_038/interview_002",
+        "id_dossier": "CASE_038",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1189,
+        "fin": 1238,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_038/interview_002#07",
+        "id_entretien": "CASE_038/interview_002",
+        "id_dossier": "CASE_038",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le carnet de régie ne mentionne pas ce déplacement Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1241,
+        "fin": 1369,
+        "id_passage_question": "CASE_038/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_038/interview_002#01:entity:50-70:location",
+      "texte": "Maison des Verrières",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Maison des Verrières",
+      "valeur_normalisee": "maison des verrières",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 70,
+      "debut_original": 267,
+      "fin_original": 287,
+      "id_passage": "CASE_038/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_038/interview_002#01:entity:311-323:person",
+      "texte": "Adam Idrissi",
+      "type_entite": "PERSON",
+      "valeur_originale": "Adam Idrissi",
+      "valeur_normalisee": "adam idrissi",
+      "statut_normalisation": "normalized",
+      "debut": 311,
+      "fin": 323,
+      "debut_original": 528,
+      "fin_original": 540,
+      "id_passage": "CASE_038/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_038/interview_002#01:event:37-47",
+      "id_passage": "CASE_038/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Maison des Verrières.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 254,
+      "fin_original": 264
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#01:event:93-101",
+      "id_passage": "CASE_038/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un projecteur a été déplacé avant l'ouverture des portes.",
+      "debut": 93,
+      "fin": 101,
+      "debut_original": 310,
+      "fin_original": 318
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#01:event:102-109",
+      "id_passage": "CASE_038/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un projecteur a été déplacé avant l'ouverture des portes.",
+      "debut": 102,
+      "fin": 109,
+      "debut_original": 319,
+      "fin_original": 326
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#01:event:132-139",
+      "id_passage": "CASE_038/interview_002#01",
+      "doublon_de": null,
+      "action": "déplacer",
+      "predicat": "déplacé",
+      "participants": [
+        {
+          "valeur_originale": "un projecteur",
+          "valeur_normalisee": "un projecteur"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un projecteur a été déplacé avant l'ouverture des portes.",
+      "debut": 132,
+      "fin": 139,
+      "debut_original": 349,
+      "fin_original": 356
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#01:event:188-196",
+      "id_passage": "CASE_038/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 188,
+      "fin": 196,
+      "debut_original": 405,
+      "fin_original": 413
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#01:event:243-254",
+      "id_passage": "CASE_038/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 243,
+      "fin": 254,
+      "debut_original": 460,
+      "fin_original": 471
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#01:event:308-310",
+      "id_passage": "CASE_038/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Adam Idrissi",
+          "valeur_normalisee": "adam idrissi"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Adam Idrissi au moment précis des faits.",
+      "debut": 308,
+      "fin": 310,
+      "debut_original": 525,
+      "fin_original": 527
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#03:event:71-76",
+      "id_passage": "CASE_038/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 71,
+      "fin": 76,
+      "debut_original": 705,
+      "fin_original": 710
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#07:event:22-31",
+      "id_passage": "CASE_038/interview_002#07",
+      "doublon_de": null,
+      "action": "mentionner",
+      "predicat": "mentionne",
+      "participants": [
+        {
+          "valeur_originale": "le carnet",
+          "valeur_normalisee": "le carnet"
+        },
+        {
+          "valeur_originale": "ce déplacement",
+          "valeur_normalisee": "ce déplacement"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le carnet de régie ne mentionne pas ce déplacement",
+      "debut": 22,
+      "fin": 31,
+      "debut_original": 1263,
+      "fin_original": 1272
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#07:event:57-64",
+      "id_passage": "CASE_038/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 57,
+      "fin": 64,
+      "debut_original": 1298,
+      "fin_original": 1305
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#07:event:94-104",
+      "id_passage": "CASE_038/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 94,
+      "fin": 104,
+      "debut_original": 1335,
+      "fin_original": 1345
+    },
+    {
+      "id_evenement": "CASE_038/interview_002#07:event:108-113",
+      "id_passage": "CASE_038/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 108,
+      "fin": 113,
+      "debut_original": 1349,
+      "fin_original": 1354
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_038/interview_002#01:event:93-101:relation:1",
+      "id_evenement": "CASE_038/interview_002#01:event:93-101",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:93-101:relation:2",
+      "id_evenement": "CASE_038/interview_002#01:event:93-101",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:102-109:relation:3",
+      "id_evenement": "CASE_038/interview_002#01:event:102-109",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:132-139:relation:4",
+      "id_evenement": "CASE_038/interview_002#01:event:132-139",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un projecteur",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:188-196:relation:5",
+      "id_evenement": "CASE_038/interview_002#01:event:188-196",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:188-196:relation:6",
+      "id_evenement": "CASE_038/interview_002#01:event:188-196",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:188-196:relation:7",
+      "id_evenement": "CASE_038/interview_002#01:event:188-196",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:188-196:relation:8",
+      "id_evenement": "CASE_038/interview_002#01:event:188-196",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:243-254:relation:9",
+      "id_evenement": "CASE_038/interview_002#01:event:243-254",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:308-310:relation:10",
+      "id_evenement": "CASE_038/interview_002#01:event:308-310",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#01:event:308-310:relation:11",
+      "id_evenement": "CASE_038/interview_002#01:event:308-310",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_038/interview_002#01:entity:311-323:person",
+      "valeur_cible": "Adam Idrissi",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#01",
+      "debut_original": 528,
+      "fin_original": 540
+    },
+    {
+      "id_relation": "CASE_038/interview_002#03:event:71-76:relation:12",
+      "id_evenement": "CASE_038/interview_002#03:event:71-76",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#03:event:71-76:relation:13",
+      "id_evenement": "CASE_038/interview_002#03:event:71-76",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#07:event:22-31:relation:14",
+      "id_evenement": "CASE_038/interview_002#07:event:22-31",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le carnet",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#07:event:22-31:relation:15",
+      "id_evenement": "CASE_038/interview_002#07:event:22-31",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "ce déplacement",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#07:event:57-64:relation:16",
+      "id_evenement": "CASE_038/interview_002#07:event:57-64",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_038/interview_002#07:event:108-113:relation:17",
+      "id_evenement": "CASE_038/interview_002#07:event:108-113",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_038/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

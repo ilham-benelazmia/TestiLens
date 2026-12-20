@@ -1,0 +1,691 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_020",
+  "id_entretien": "CASE_020/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_020",
+      "titre": "La Signature jumelle",
+      "categorie": "Fraudes financières",
+      "date_faits_texte": "10 juin 2025",
+      "date_faits": "2025-06-10",
+      "site": "Galerie du Passage",
+      "voie": "avenue du Parc",
+      "incident": "contrats présentant une signature similaire",
+      "personne_centrale": "Nabil Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:38.361113"
+    },
+    "entretien": {
+      "id_entretien": "CASE_020/interview_002",
+      "id_dossier": "CASE_020",
+      "id_personne": "CASE_020/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:38.486560",
+      "transcription_originale": "CASE_020 — Entretien interview_002\nYasmine Amrani | assistante administrative | Déclaration fictive\nIdentification\nNom — Yasmine Amrani\nRôle — assistante administrative\nAffaire — CASE_020 — La Signature jumelle\nDéclaration\nMon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : les\nfichiers sources indiquent des polices différentes. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nabil Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis assistante administrative à Galerie du Passage. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Galerie du Passage.\nLe document que j'ai consulté indique : les fichiers sources indiquent des polices différentes. Cette information provient\ndu registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nabil Naciri\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la personne dont la signature est copiée conteste avoir signé\nJe ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_020/interview_002.pdf",
+      "sha256": "73aa48127da6f128b52aa66a97a5d31ac43615509641d6acae62d4c8d9effe79"
+    },
+    "personne": {
+      "id_personne": "CASE_020/P2",
+      "id_dossier": "CASE_020",
+      "nom": "Yasmine Amrani",
+      "role": "assistante administrative",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_020 — Entretien interview_002\nYasmine Amrani | assistante administrative | Déclaration fictive\nIdentification\nNom — Yasmine Amrani\nRôle — assistante administrative\nAffaire — CASE_020 — La Signature jumelle\nDéclaration\nMon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : les\nfichiers sources indiquent des polices différentes. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nabil Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis assistante administrative à Galerie du Passage. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Galerie du Passage.\nLe document que j'ai consulté indique : les fichiers sources indiquent des polices différentes. Cette information provient\ndu registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nabil Naciri\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la personne dont la signature est copiée conteste avoir signé\nJe ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_020/interview_002#01",
+        "id_entretien": "CASE_020/interview_002",
+        "id_dossier": "CASE_020",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : les fichiers sources indiquent des polices différentes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nabil Naciri au moment précis des faits.",
+        "debut": 223,
+        "fin": 570,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_002#02",
+        "id_entretien": "CASE_020/interview_002",
+        "id_dossier": "CASE_020",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 593,
+        "fin": 633,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_002#03",
+        "id_entretien": "CASE_020/interview_002",
+        "id_dossier": "CASE_020",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis assistante administrative à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 636,
+        "fin": 794,
+        "id_passage_question": "CASE_020/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_002#04",
+        "id_entretien": "CASE_020/interview_002",
+        "id_dossier": "CASE_020",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 795,
+        "fin": 834,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_002#05",
+        "id_entretien": "CASE_020/interview_002",
+        "id_dossier": "CASE_020",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Galerie du Passage. Le document que j'ai consulté indique : les fichiers sources indiquent des polices différentes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nabil Naciri au moment précis des faits.",
+        "debut": 837,
+        "fin": 1184,
+        "id_passage_question": "CASE_020/interview_002#04",
+        "doublon_de": "CASE_020/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_020/interview_002#06",
+        "id_entretien": "CASE_020/interview_002",
+        "id_dossier": "CASE_020",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1185,
+        "fin": 1234,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_002#07",
+        "id_entretien": "CASE_020/interview_002",
+        "id_dossier": "CASE_020",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1237,
+        "fin": 1376,
+        "id_passage_question": "CASE_020/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_020/interview_002#01:entity:50-68:location",
+      "texte": "Galerie du Passage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Galerie du Passage",
+      "valeur_normalisee": "galerie du passage",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 68,
+      "debut_original": 273,
+      "fin_original": 291,
+      "id_passage": "CASE_020/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_020/interview_002#01:entity:307-319:person",
+      "texte": "Nabil Naciri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Nabil Naciri",
+      "valeur_normalisee": "nabil naciri",
+      "statut_normalisation": "normalized",
+      "debut": 307,
+      "fin": 319,
+      "debut_original": 530,
+      "fin_original": 542,
+      "id_passage": "CASE_020/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_020/interview_002#01:event:37-47",
+      "id_passage": "CASE_020/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Galerie du Passage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Galerie du Passage.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 260,
+      "fin_original": 270
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#01:event:91-99",
+      "id_passage": "CASE_020/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les fichiers sources indiquent des polices différentes.",
+      "debut": 91,
+      "fin": 99,
+      "debut_original": 314,
+      "fin_original": 322
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#01:event:100-107",
+      "id_passage": "CASE_020/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les fichiers sources indiquent des polices différentes.",
+      "debut": 100,
+      "fin": 107,
+      "debut_original": 323,
+      "fin_original": 330
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#01:event:131-140",
+      "id_passage": "CASE_020/interview_002#01",
+      "doublon_de": null,
+      "action": "indiquer",
+      "predicat": "indiquent",
+      "participants": [
+        {
+          "valeur_originale": "les fichiers sources",
+          "valeur_normalisee": "les fichiers sources"
+        },
+        {
+          "valeur_originale": "des polices différentes",
+          "valeur_normalisee": "des polices différentes"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les fichiers sources indiquent des polices différentes.",
+      "debut": 131,
+      "fin": 140,
+      "debut_original": 354,
+      "fin_original": 363
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#01:event:184-192",
+      "id_passage": "CASE_020/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 184,
+      "fin": 192,
+      "debut_original": 407,
+      "fin_original": 415
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#01:event:239-250",
+      "id_passage": "CASE_020/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 239,
+      "fin": 250,
+      "debut_original": 462,
+      "fin_original": 473
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#01:event:304-306",
+      "id_passage": "CASE_020/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Nabil Naciri",
+          "valeur_normalisee": "nabil naciri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Nabil Naciri au moment précis des faits.",
+      "debut": 304,
+      "fin": 306,
+      "debut_original": 527,
+      "fin_original": 529
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#03:event:69-74",
+      "id_passage": "CASE_020/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 69,
+      "fin": 74,
+      "debut_original": 705,
+      "fin_original": 710
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#07:event:34-40",
+      "id_passage": "CASE_020/interview_002#07",
+      "doublon_de": null,
+      "action": "copier",
+      "predicat": "copiée",
+      "participants": [
+        {
+          "valeur_originale": "la personne",
+          "valeur_normalisee": "la personne"
+        },
+        {
+          "valeur_originale": "la signature",
+          "valeur_normalisee": "la signature"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 34,
+      "fin": 40,
+      "debut_original": 1271,
+      "fin_original": 1277
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#07:event:41-49",
+      "id_passage": "CASE_020/interview_002#07",
+      "doublon_de": null,
+      "action": "conteste",
+      "predicat": "conteste",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 41,
+      "fin": 49,
+      "debut_original": 1278,
+      "fin_original": 1286
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#07:event:56-61",
+      "id_passage": "CASE_020/interview_002#07",
+      "doublon_de": null,
+      "action": "signer",
+      "predicat": "signé",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 56,
+      "fin": 61,
+      "debut_original": 1293,
+      "fin_original": 1298
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#07:event:68-75",
+      "id_passage": "CASE_020/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 68,
+      "fin": 75,
+      "debut_original": 1305,
+      "fin_original": 1312
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#07:event:105-115",
+      "id_passage": "CASE_020/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 105,
+      "fin": 115,
+      "debut_original": 1342,
+      "fin_original": 1352
+    },
+    {
+      "id_evenement": "CASE_020/interview_002#07:event:119-124",
+      "id_passage": "CASE_020/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 119,
+      "fin": 124,
+      "debut_original": 1356,
+      "fin_original": 1361
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_020/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_020/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_020/interview_002#01:entity:50-68:location",
+      "valeur_cible": "Galerie du Passage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": 273,
+      "fin_original": 291
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:91-99:relation:2",
+      "id_evenement": "CASE_020/interview_002#01:event:91-99",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:91-99:relation:3",
+      "id_evenement": "CASE_020/interview_002#01:event:91-99",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:100-107:relation:4",
+      "id_evenement": "CASE_020/interview_002#01:event:100-107",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:131-140:relation:5",
+      "id_evenement": "CASE_020/interview_002#01:event:131-140",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les fichiers sources",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:131-140:relation:6",
+      "id_evenement": "CASE_020/interview_002#01:event:131-140",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "des polices différentes",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:184-192:relation:7",
+      "id_evenement": "CASE_020/interview_002#01:event:184-192",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:184-192:relation:8",
+      "id_evenement": "CASE_020/interview_002#01:event:184-192",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:184-192:relation:9",
+      "id_evenement": "CASE_020/interview_002#01:event:184-192",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:184-192:relation:10",
+      "id_evenement": "CASE_020/interview_002#01:event:184-192",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:239-250:relation:11",
+      "id_evenement": "CASE_020/interview_002#01:event:239-250",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:304-306:relation:12",
+      "id_evenement": "CASE_020/interview_002#01:event:304-306",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#01:event:304-306:relation:13",
+      "id_evenement": "CASE_020/interview_002#01:event:304-306",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_020/interview_002#01:entity:307-319:person",
+      "valeur_cible": "Nabil Naciri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#01",
+      "debut_original": 530,
+      "fin_original": 542
+    },
+    {
+      "id_relation": "CASE_020/interview_002#03:event:69-74:relation:14",
+      "id_evenement": "CASE_020/interview_002#03:event:69-74",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#03:event:69-74:relation:15",
+      "id_evenement": "CASE_020/interview_002#03:event:69-74",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#07:event:34-40:relation:16",
+      "id_evenement": "CASE_020/interview_002#07:event:34-40",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#07:event:34-40:relation:17",
+      "id_evenement": "CASE_020/interview_002#07:event:34-40",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la signature",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#07:event:68-75:relation:18",
+      "id_evenement": "CASE_020/interview_002#07:event:68-75",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_002#07:event:119-124:relation:19",
+      "id_evenement": "CASE_020/interview_002#07:event:119-124",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

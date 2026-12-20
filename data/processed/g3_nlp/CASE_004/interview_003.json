@@ -1,0 +1,569 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_004",
+  "id_entretien": "CASE_004/interview_003",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_004",
+      "titre": "Le Dernier rappel",
+      "categorie": "Homicides et décès suspects",
+      "date_faits_texte": "12 avril 2025",
+      "date_faits": "2025-04-12",
+      "site": "Atelier Saint-Clair",
+      "voie": "avenue du Parc",
+      "incident": "décès signalé dans un appartement",
+      "personne_centrale": "Omar Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:34.269172"
+    },
+    "entretien": {
+      "id_entretien": "CASE_004/interview_003",
+      "id_dossier": "CASE_004",
+      "id_personne": "CASE_004/P3",
+      "code_entretien": "interview_003",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:34.402625",
+      "transcription_originale": "CASE_004 — Entretien interview_003\nNabil Fassi | médecin de garde | Déclaration fictive\nIdentification\nNom — Nabil Fassi\nRôle — médecin de garde\nAffaire — CASE_004 — Le Dernier rappel\nDéclaration\nJe connaissais Omar Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu\nà 22 h 30, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à\nla scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis médecin de garde à Atelier Saint-Clair. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Omar Naciri dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Atelier Saint-Clair. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — l'heure du décès reste à établir par expertise Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_004/interview_003.pdf",
+      "sha256": "fefb43c63d05b81c33fab53782b9ca7ba34323617fef09e0c0d29c94ad5aab03"
+    },
+    "personne": {
+      "id_personne": "CASE_004/P3",
+      "id_dossier": "CASE_004",
+      "nom": "Nabil Fassi",
+      "role": "médecin de garde",
+      "perimetre_connaissance": "Contexte relationnel et dernier échange; absence de vision directe de l'incident."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_004 — Entretien interview_003\nNabil Fassi | médecin de garde | Déclaration fictive\nIdentification\nNom — Nabil Fassi\nRôle — médecin de garde\nAffaire — CASE_004 — Le Dernier rappel\nDéclaration\nJe connaissais Omar Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu\nà 22 h 30, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à\nla scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis médecin de garde à Atelier Saint-Clair. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Omar Naciri dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Atelier Saint-Clair. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — l'heure du décès reste à établir par expertise Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_004/interview_003#01",
+        "id_entretien": "CASE_004/interview_003",
+        "id_dossier": "CASE_004",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Je connaissais Omar Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 196,
+        "fin": 473,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_003#02",
+        "id_entretien": "CASE_004/interview_003",
+        "id_dossier": "CASE_004",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 496,
+        "fin": 536,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_003#03",
+        "id_entretien": "CASE_004/interview_003",
+        "id_dossier": "CASE_004",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis médecin de garde à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 539,
+        "fin": 689,
+        "id_passage_question": "CASE_004/interview_003#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_003#04",
+        "id_entretien": "CASE_004/interview_003",
+        "id_dossier": "CASE_004",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 690,
+        "fin": 729,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_003#05",
+        "id_entretien": "CASE_004/interview_003",
+        "id_dossier": "CASE_004",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je connaissais Omar Naciri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Atelier Saint-Clair. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 732,
+        "fin": 1009,
+        "id_passage_question": "CASE_004/interview_003#04",
+        "doublon_de": "CASE_004/interview_003#01"
+      },
+      {
+        "id_passage": "CASE_004/interview_003#06",
+        "id_entretien": "CASE_004/interview_003",
+        "id_dossier": "CASE_004",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1010,
+        "fin": 1059,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_003#07",
+        "id_entretien": "CASE_004/interview_003",
+        "id_dossier": "CASE_004",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "l'heure du décès reste à établir par expertise Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1062,
+        "fin": 1186,
+        "id_passage_question": "CASE_004/interview_003#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_004/interview_003#01:entity:15-26:person",
+      "texte": "Omar Naciri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Omar Naciri",
+      "valeur_normalisee": "omar naciri",
+      "statut_normalisation": "normalized",
+      "debut": 15,
+      "fin": 26,
+      "debut_original": 211,
+      "fin_original": 222,
+      "id_passage": "CASE_004/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_004/interview_003#01:entity:123-130:time",
+      "texte": "22 h 30",
+      "type_entite": "TIME",
+      "valeur_originale": "22 h 30",
+      "valeur_normalisee": "22:30",
+      "statut_normalisation": "normalized",
+      "debut": 123,
+      "fin": 130,
+      "debut_original": 319,
+      "fin_original": 326,
+      "id_passage": "CASE_004/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_004/interview_003#01:entity:147-166:person",
+      "texte": "Atelier Saint-Clair",
+      "type_entite": "PERSON",
+      "valeur_originale": "Atelier Saint-Clair",
+      "valeur_normalisee": "atelier saint-clair",
+      "statut_normalisation": "normalized",
+      "debut": 147,
+      "fin": 166,
+      "debut_original": 343,
+      "fin_original": 362,
+      "id_passage": "CASE_004/interview_003#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_004/interview_003#01:event:3-14",
+      "id_passage": "CASE_004/interview_003#01",
+      "doublon_de": null,
+      "action": "connaître",
+      "predicat": "connaissais",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Omar Naciri",
+          "valeur_normalisee": "omar naciri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je connaissais Omar Naciri dans le cadre de mes fonctions.",
+      "debut": 3,
+      "fin": 14,
+      "debut_original": 199,
+      "fin_original": 210
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#01:event:111-120",
+      "id_passage": "CASE_004/interview_003#01",
+      "doublon_de": null,
+      "action": "avoir lieu",
+      "predicat": "a eu lieu",
+      "participants": [
+        {
+          "valeur_originale": "notre dernier échange vérifiable",
+          "valeur_normalisee": "notre dernier échange vérifiable"
+        },
+        {
+          "valeur_originale": "lieu",
+          "valeur_normalisee": "lieu"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "22 h 30",
+          "valeur_normalisee": "22:30",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "Avant l'événement, notre dernier échange vérifiable a eu lieu à 22 h 30, à proximité de Atelier Saint-Clair.",
+      "debut": 111,
+      "fin": 120,
+      "debut_original": 307,
+      "fin_original": 316
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#01:event:179-184",
+      "id_passage": "CASE_004/interview_003#01",
+      "doublon_de": null,
+      "action": "parler",
+      "predicat": "parlé",
+      "participants": [
+        {
+          "valeur_originale": "Nous",
+          "valeur_normalisee": "nous"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 179,
+      "fin": 184,
+      "debut_original": 375,
+      "fin_original": 380
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#01:event:202-207",
+      "id_passage": "CASE_004/interview_003#01",
+      "doublon_de": null,
+      "action": "prévoir",
+      "predicat": "prévu",
+      "participants": [
+        {
+          "valeur_originale": "le lendemain",
+          "valeur_normalisee": "le lendemain"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 202,
+      "fin": 207,
+      "debut_original": 398,
+      "fin_original": 403
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#01:event:234-241",
+      "id_passage": "CASE_004/interview_003#01",
+      "doublon_de": null,
+      "action": "assister",
+      "predicat": "assisté",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "debut": 234,
+      "fin": 241,
+      "debut_original": 430,
+      "fin_original": 437
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#03:event:61-66",
+      "id_passage": "CASE_004/interview_003#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 61,
+      "fin": 66,
+      "debut_original": 600,
+      "fin_original": 605
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#07:event:17-22",
+      "id_passage": "CASE_004/interview_003#07",
+      "doublon_de": null,
+      "action": "reste",
+      "predicat": "reste",
+      "participants": [
+        {
+          "valeur_originale": "l'heure",
+          "valeur_normalisee": "l'heure"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'heure du décès reste à établir par expertise",
+      "debut": 17,
+      "fin": 22,
+      "debut_original": 1079,
+      "fin_original": 1084
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#07:event:25-32",
+      "id_passage": "CASE_004/interview_003#07",
+      "doublon_de": null,
+      "action": "établir",
+      "predicat": "établir",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'heure du décès reste à établir par expertise",
+      "debut": 25,
+      "fin": 32,
+      "debut_original": 1087,
+      "fin_original": 1094
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#07:event:53-60",
+      "id_passage": "CASE_004/interview_003#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 53,
+      "fin": 60,
+      "debut_original": 1115,
+      "fin_original": 1122
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#07:event:90-100",
+      "id_passage": "CASE_004/interview_003#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 90,
+      "fin": 100,
+      "debut_original": 1152,
+      "fin_original": 1162
+    },
+    {
+      "id_evenement": "CASE_004/interview_003#07:event:104-109",
+      "id_passage": "CASE_004/interview_003#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 104,
+      "fin": 109,
+      "debut_original": 1166,
+      "fin_original": 1171
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_004/interview_003#01:event:3-14:relation:1",
+      "id_evenement": "CASE_004/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#01:event:3-14:relation:2",
+      "id_evenement": "CASE_004/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_004/interview_003#01:entity:15-26:person",
+      "valeur_cible": "Omar Naciri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#01",
+      "debut_original": 211,
+      "fin_original": 222
+    },
+    {
+      "id_relation": "CASE_004/interview_003#01:event:111-120:relation:3",
+      "id_evenement": "CASE_004/interview_003#01:event:111-120",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "notre dernier échange vérifiable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#01:event:111-120:relation:4",
+      "id_evenement": "CASE_004/interview_003#01:event:111-120",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "lieu",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#01:event:111-120:relation:5",
+      "id_evenement": "CASE_004/interview_003#01:event:111-120",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_004/interview_003#01:entity:123-130:time",
+      "valeur_cible": "22 h 30",
+      "type_cible": "TIME",
+      "id_passage": "CASE_004/interview_003#01",
+      "debut_original": 319,
+      "fin_original": 326
+    },
+    {
+      "id_relation": "CASE_004/interview_003#01:event:179-184:relation:6",
+      "id_evenement": "CASE_004/interview_003#01:event:179-184",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Nous",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#01:event:202-207:relation:7",
+      "id_evenement": "CASE_004/interview_003#01:event:202-207",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lendemain",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#01:event:234-241:relation:8",
+      "id_evenement": "CASE_004/interview_003#01:event:234-241",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#03:event:61-66:relation:9",
+      "id_evenement": "CASE_004/interview_003#03:event:61-66",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#03:event:61-66:relation:10",
+      "id_evenement": "CASE_004/interview_003#03:event:61-66",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#07:event:17-22:relation:11",
+      "id_evenement": "CASE_004/interview_003#07:event:17-22",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'heure",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#07:event:53-60:relation:12",
+      "id_evenement": "CASE_004/interview_003#07:event:53-60",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_003#07:event:104-109:relation:13",
+      "id_evenement": "CASE_004/interview_003#07:event:104-109",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

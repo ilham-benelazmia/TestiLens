@@ -1,0 +1,641 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_010",
+  "id_entretien": "CASE_010/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_010",
+      "titre": "Le Quai sans départ",
+      "categorie": "Disparitions",
+      "date_faits_texte": "05 septembre 2025",
+      "date_faits": "2025-09-05",
+      "site": "Clinique des Tilleuls",
+      "voie": "quai des Brumes",
+      "incident": "marin absent d'un bateau amarré",
+      "personne_centrale": "Mehdi Idrissi",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:35.804506"
+    },
+    "entretien": {
+      "id_entretien": "CASE_010/interview_002",
+      "id_dossier": "CASE_010",
+      "id_personne": "CASE_010/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:35.895322",
+      "transcription_originale": "CASE_010 — Entretien interview_002\nLina Gharbi | agent de gare | Déclaration fictive\nIdentification\nNom — Lina Gharbi\nRôle — agent de gare\nAffaire — CASE_010 — Le Quai sans départ\nDéclaration\nMon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : les\namarres avant étaient intactes à 08 h 10. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent de gare à Clinique des Tilleuls. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Clinique des Tilleuls.\nLe document que j'ai consulté indique : les amarres avant étaient intactes à 08 h 10. Cette information provient du\nregistre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le canot de service manque à l'inventaire Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_010/interview_002.pdf",
+      "sha256": "44058f25cd8f7d930dc894e4c730a2be65372bdabfe9af51889990b64450e99b"
+    },
+    "personne": {
+      "id_personne": "CASE_010/P2",
+      "id_dossier": "CASE_010",
+      "nom": "Lina Gharbi",
+      "role": "agent de gare",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_010 — Entretien interview_002\nLina Gharbi | agent de gare | Déclaration fictive\nIdentification\nNom — Lina Gharbi\nRôle — agent de gare\nAffaire — CASE_010 — Le Quai sans départ\nDéclaration\nMon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : les\namarres avant étaient intactes à 08 h 10. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent de gare à Clinique des Tilleuls. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Clinique des Tilleuls.\nLe document que j'ai consulté indique : les amarres avant étaient intactes à 08 h 10. Cette information provient du\nregistre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le canot de service manque à l'inventaire Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_010/interview_002#01",
+        "id_entretien": "CASE_010/interview_002",
+        "id_dossier": "CASE_010",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : les amarres avant étaient intactes à 08 h 10. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi au moment précis des faits.",
+        "debut": 192,
+        "fin": 533,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_010/interview_002#02",
+        "id_entretien": "CASE_010/interview_002",
+        "id_dossier": "CASE_010",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 556,
+        "fin": 596,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_010/interview_002#03",
+        "id_entretien": "CASE_010/interview_002",
+        "id_dossier": "CASE_010",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis agent de gare à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 599,
+        "fin": 748,
+        "id_passage_question": "CASE_010/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_010/interview_002#04",
+        "id_entretien": "CASE_010/interview_002",
+        "id_dossier": "CASE_010",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 749,
+        "fin": 788,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_010/interview_002#05",
+        "id_entretien": "CASE_010/interview_002",
+        "id_dossier": "CASE_010",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : les amarres avant étaient intactes à 08 h 10. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi au moment précis des faits.",
+        "debut": 791,
+        "fin": 1132,
+        "id_passage_question": "CASE_010/interview_002#04",
+        "doublon_de": "CASE_010/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_010/interview_002#06",
+        "id_entretien": "CASE_010/interview_002",
+        "id_dossier": "CASE_010",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1133,
+        "fin": 1182,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_010/interview_002#07",
+        "id_entretien": "CASE_010/interview_002",
+        "id_dossier": "CASE_010",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le canot de service manque à l'inventaire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1185,
+        "fin": 1304,
+        "id_passage_question": "CASE_010/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_010/interview_002#01:entity:50-71:location",
+      "texte": "Clinique des Tilleuls",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Clinique des Tilleuls",
+      "valeur_normalisee": "clinique des tilleuls",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 71,
+      "debut_original": 242,
+      "fin_original": 263,
+      "id_passage": "CASE_010/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_010/interview_002#01:entity:150-157:time",
+      "texte": "08 h 10",
+      "type_entite": "TIME",
+      "valeur_originale": "08 h 10",
+      "valeur_normalisee": "08:10",
+      "statut_normalisation": "normalized",
+      "debut": 150,
+      "fin": 157,
+      "debut_original": 342,
+      "fin_original": 349,
+      "id_passage": "CASE_010/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_010/interview_002#01:entity:300-313:location",
+      "texte": "Mehdi Idrissi",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Mehdi Idrissi",
+      "valeur_normalisee": "mehdi idrissi",
+      "statut_normalisation": "normalized",
+      "debut": 300,
+      "fin": 313,
+      "debut_original": 492,
+      "fin_original": 505,
+      "id_passage": "CASE_010/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_010/interview_002#01:event:37-47",
+      "id_passage": "CASE_010/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Clinique des Tilleuls"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Clinique des Tilleuls.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 229,
+      "fin_original": 239
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#01:event:94-102",
+      "id_passage": "CASE_010/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les amarres avant étaient intactes à 08 h 10.",
+      "debut": 94,
+      "fin": 102,
+      "debut_original": 286,
+      "fin_original": 294
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#01:event:103-110",
+      "id_passage": "CASE_010/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        },
+        {
+          "valeur_originale": "les amarres",
+          "valeur_normalisee": "les amarres"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les amarres avant étaient intactes à 08 h 10.",
+      "debut": 103,
+      "fin": 110,
+      "debut_original": 295,
+      "fin_original": 302
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#01:event:139-147",
+      "id_passage": "CASE_010/interview_002#01",
+      "doublon_de": null,
+      "action": "intacter",
+      "predicat": "intactes",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "08 h 10",
+          "valeur_normalisee": "08:10",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "Le document que j'ai consulté indique : les amarres avant étaient intactes à 08 h 10.",
+      "debut": 139,
+      "fin": 147,
+      "debut_original": 331,
+      "fin_original": 339
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#01:event:177-185",
+      "id_passage": "CASE_010/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 177,
+      "fin": 185,
+      "debut_original": 369,
+      "fin_original": 377
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#01:event:232-243",
+      "id_passage": "CASE_010/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 232,
+      "fin": 243,
+      "debut_original": 424,
+      "fin_original": 435
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#01:event:297-299",
+      "id_passage": "CASE_010/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Mehdi Idrissi",
+          "valeur_normalisee": "mehdi idrissi"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Mehdi Idrissi au moment précis des faits.",
+      "debut": 297,
+      "fin": 299,
+      "debut_original": 489,
+      "fin_original": 491
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#03:event:60-65",
+      "id_passage": "CASE_010/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 60,
+      "fin": 65,
+      "debut_original": 659,
+      "fin_original": 664
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#07:event:48-55",
+      "id_passage": "CASE_010/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "le canot",
+          "valeur_normalisee": "le canot"
+        },
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le canot de service manque à l'inventaire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 48,
+      "fin": 55,
+      "debut_original": 1233,
+      "fin_original": 1240
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#07:event:85-95",
+      "id_passage": "CASE_010/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le canot de service manque à l'inventaire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 85,
+      "fin": 95,
+      "debut_original": 1270,
+      "fin_original": 1280
+    },
+    {
+      "id_evenement": "CASE_010/interview_002#07:event:99-104",
+      "id_passage": "CASE_010/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le canot de service manque à l'inventaire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 99,
+      "fin": 104,
+      "debut_original": 1284,
+      "fin_original": 1289
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_010/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_010/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_010/interview_002#01:entity:50-71:location",
+      "valeur_cible": "Clinique des Tilleuls",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": 242,
+      "fin_original": 263
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:94-102:relation:2",
+      "id_evenement": "CASE_010/interview_002#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:94-102:relation:3",
+      "id_evenement": "CASE_010/interview_002#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:103-110:relation:4",
+      "id_evenement": "CASE_010/interview_002#01:event:103-110",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:103-110:relation:5",
+      "id_evenement": "CASE_010/interview_002#01:event:103-110",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les amarres",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:139-147:relation:6",
+      "id_evenement": "CASE_010/interview_002#01:event:139-147",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_010/interview_002#01:entity:150-157:time",
+      "valeur_cible": "08 h 10",
+      "type_cible": "TIME",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": 342,
+      "fin_original": 349
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:177-185:relation:7",
+      "id_evenement": "CASE_010/interview_002#01:event:177-185",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:177-185:relation:8",
+      "id_evenement": "CASE_010/interview_002#01:event:177-185",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:177-185:relation:9",
+      "id_evenement": "CASE_010/interview_002#01:event:177-185",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:177-185:relation:10",
+      "id_evenement": "CASE_010/interview_002#01:event:177-185",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:232-243:relation:11",
+      "id_evenement": "CASE_010/interview_002#01:event:232-243",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:297-299:relation:12",
+      "id_evenement": "CASE_010/interview_002#01:event:297-299",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#01:event:297-299:relation:13",
+      "id_evenement": "CASE_010/interview_002#01:event:297-299",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mehdi Idrissi",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#03:event:60-65:relation:14",
+      "id_evenement": "CASE_010/interview_002#03:event:60-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#03:event:60-65:relation:15",
+      "id_evenement": "CASE_010/interview_002#03:event:60-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#07:event:48-55:relation:16",
+      "id_evenement": "CASE_010/interview_002#07:event:48-55",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le canot",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#07:event:48-55:relation:17",
+      "id_evenement": "CASE_010/interview_002#07:event:48-55",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_010/interview_002#07:event:99-104:relation:18",
+      "id_evenement": "CASE_010/interview_002#07:event:99-104",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_010/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}
