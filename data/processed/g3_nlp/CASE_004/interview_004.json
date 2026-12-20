@@ -1,0 +1,589 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_004",
+  "id_entretien": "CASE_004/interview_004",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_004",
+      "titre": "Le Dernier rappel",
+      "categorie": "Homicides et décès suspects",
+      "date_faits_texte": "12 avril 2025",
+      "date_faits": "2025-04-12",
+      "site": "Atelier Saint-Clair",
+      "voie": "avenue du Parc",
+      "incident": "décès signalé dans un appartement",
+      "personne_centrale": "Omar Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:34.269172"
+    },
+    "entretien": {
+      "id_entretien": "CASE_004/interview_004",
+      "id_dossier": "CASE_004",
+      "id_personne": "CASE_004/P4",
+      "code_entretien": "interview_004",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:34.470049",
+      "transcription_originale": "CASE_004 — Entretien interview_004\nSalma Berrada | collègue de la victime | Déclaration fictive\nIdentification\nNom — Salma Berrada\nRôle — collègue de la victime\nAffaire — CASE_004 — Le Dernier rappel\nDéclaration\nLors de mon service du 12 avril 2025, j'ai enregistré une opération à 22 h 47. Le support que je tenais mentionne un reçu\nthermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été\ndéplacé.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue de la victime à Atelier Saint-Clair. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Lors de mon service du 12 avril 2025, j'ai enregistré une opération à 22\nh 47. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le\ndocument, mais pas l'heure réelle à laquelle l'objet a été déplacé.\nQuelle information ne pouvez-vous pas confirmer ? — l'heure du décès reste à établir par expertise Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nTraçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_004/interview_004.pdf",
+      "sha256": "ef9b3f226b18ca4667732e583c6f6ef87780c216d14eb987980314b81382ceeb"
+    },
+    "personne": {
+      "id_personne": "CASE_004/P4",
+      "id_dossier": "CASE_004",
+      "nom": "Salma Berrada",
+      "role": "collègue de la victime",
+      "perimetre_connaissance": "Traçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_004 — Entretien interview_004\nSalma Berrada | collègue de la victime | Déclaration fictive\nIdentification\nNom — Salma Berrada\nRôle — collègue de la victime\nAffaire — CASE_004 — Le Dernier rappel\nDéclaration\nLors de mon service du 12 avril 2025, j'ai enregistré une opération à 22 h 47. Le support que je tenais mentionne un reçu\nthermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été\ndéplacé.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue de la victime à Atelier Saint-Clair. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Lors de mon service du 12 avril 2025, j'ai enregistré une opération à 22\nh 47. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le\ndocument, mais pas l'heure réelle à laquelle l'objet a été déplacé.\nQuelle information ne pouvez-vous pas confirmer ? — l'heure du décès reste à établir par expertise Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nTraçabilité d'une opération; limite explicite entre heure d'enregistrement et heure réelle.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_004/interview_004#01",
+        "id_entretien": "CASE_004/interview_004",
+        "id_dossier": "CASE_004",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Lors de mon service du 12 avril 2025, j'ai enregistré une opération à 22 h 47. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+        "debut": 212,
+        "fin": 467,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_004#02",
+        "id_entretien": "CASE_004/interview_004",
+        "id_dossier": "CASE_004",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 490,
+        "fin": 530,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_004#03",
+        "id_entretien": "CASE_004/interview_004",
+        "id_dossier": "CASE_004",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis collègue de la victime à Atelier Saint-Clair. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 533,
+        "fin": 689,
+        "id_passage_question": "CASE_004/interview_004#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_004#04",
+        "id_entretien": "CASE_004/interview_004",
+        "id_dossier": "CASE_004",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 690,
+        "fin": 729,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_004#05",
+        "id_entretien": "CASE_004/interview_004",
+        "id_dossier": "CASE_004",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Lors de mon service du 12 avril 2025, j'ai enregistré une opération à 22 h 47. Le support que je tenais mentionne un reçu thermique plié en quatre. Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+        "debut": 732,
+        "fin": 987,
+        "id_passage_question": "CASE_004/interview_004#04",
+        "doublon_de": "CASE_004/interview_004#01"
+      },
+      {
+        "id_passage": "CASE_004/interview_004#06",
+        "id_entretien": "CASE_004/interview_004",
+        "id_dossier": "CASE_004",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 988,
+        "fin": 1037,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_004/interview_004#07",
+        "id_entretien": "CASE_004/interview_004",
+        "id_dossier": "CASE_004",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "l'heure du décès reste à établir par expertise Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1040,
+        "fin": 1164,
+        "id_passage_question": "CASE_004/interview_004#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_004/interview_004#01:entity:23-36:date",
+      "texte": "12 avril 2025",
+      "type_entite": "DATE",
+      "valeur_originale": "12 avril 2025",
+      "valeur_normalisee": "2025-04-12",
+      "statut_normalisation": "normalized",
+      "debut": 23,
+      "fin": 36,
+      "debut_original": 235,
+      "fin_original": 248,
+      "id_passage": "CASE_004/interview_004#01"
+    },
+    {
+      "id_entite": "CASE_004/interview_004#01:entity:70-77:time",
+      "texte": "22 h 47",
+      "type_entite": "TIME",
+      "valeur_originale": "22 h 47",
+      "valeur_normalisee": "22:47",
+      "statut_normalisation": "normalized",
+      "debut": 70,
+      "fin": 77,
+      "debut_original": 282,
+      "fin_original": 289,
+      "id_passage": "CASE_004/interview_004#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_004/interview_004#01:event:43-53",
+      "id_passage": "CASE_004/interview_004#01",
+      "doublon_de": null,
+      "action": "enregistrer",
+      "predicat": "enregistré",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "une opération",
+          "valeur_normalisee": "une opération"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [
+        {
+          "valeur_originale": "12 avril 2025",
+          "valeur_normalisee": "2025-04-12",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "heures_citees": [
+        {
+          "valeur_originale": "22 h 47",
+          "valeur_normalisee": "22:47",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "Lors de mon service du 12 avril 2025, j'ai enregistré une opération à 22 h 47.",
+      "debut": 43,
+      "fin": 53,
+      "debut_original": 255,
+      "fin_original": 265
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#01:event:97-103",
+      "id_passage": "CASE_004/interview_004#01",
+      "doublon_de": null,
+      "action": "tenir",
+      "predicat": "tenais",
+      "participants": [
+        {
+          "valeur_originale": "je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le support que je tenais mentionne un reçu thermique plié en quatre.",
+      "debut": 97,
+      "fin": 103,
+      "debut_original": 309,
+      "fin_original": 315
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#01:event:104-113",
+      "id_passage": "CASE_004/interview_004#01",
+      "doublon_de": null,
+      "action": "mentionner",
+      "predicat": "mentionne",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le support que je tenais mentionne un reçu thermique plié en quatre.",
+      "debut": 104,
+      "fin": 113,
+      "debut_original": 316,
+      "fin_original": 325
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#01:event:132-136",
+      "id_passage": "CASE_004/interview_004#01",
+      "doublon_de": null,
+      "action": "plier",
+      "predicat": "plié",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le support que je tenais mentionne un reçu thermique plié en quatre.",
+      "debut": 132,
+      "fin": 136,
+      "debut_original": 344,
+      "fin_original": 348
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#01:event:156-165",
+      "id_passage": "CASE_004/interview_004#01",
+      "doublon_de": null,
+      "action": "confirmer",
+      "predicat": "confirmer",
+      "participants": [
+        {
+          "valeur_originale": "l'heure",
+          "valeur_normalisee": "l'heure"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "debut": 156,
+      "fin": 165,
+      "debut_original": 368,
+      "fin_original": 377
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#01:event:174-180",
+      "id_passage": "CASE_004/interview_004#01",
+      "doublon_de": null,
+      "action": "porter",
+      "predicat": "portée",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "debut": 174,
+      "fin": 180,
+      "debut_original": 386,
+      "fin_original": 392
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#01:event:247-254",
+      "id_passage": "CASE_004/interview_004#01",
+      "doublon_de": null,
+      "action": "déplacer",
+      "predicat": "déplacé",
+      "participants": [
+        {
+          "valeur_originale": "l'heure réelle",
+          "valeur_normalisee": "l'heure réelle"
+        },
+        {
+          "valeur_originale": "l'objet",
+          "valeur_normalisee": "l'objet"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux confirmer l'heure portée sur le document, mais pas l'heure réelle à laquelle l'objet a été déplacé.",
+      "debut": 247,
+      "fin": 254,
+      "debut_original": 459,
+      "fin_original": 466
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#03:event:67-72",
+      "id_passage": "CASE_004/interview_004#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 67,
+      "fin": 72,
+      "debut_original": 600,
+      "fin_original": 605
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#07:event:17-22",
+      "id_passage": "CASE_004/interview_004#07",
+      "doublon_de": null,
+      "action": "reste",
+      "predicat": "reste",
+      "participants": [
+        {
+          "valeur_originale": "l'heure",
+          "valeur_normalisee": "l'heure"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'heure du décès reste à établir par expertise",
+      "debut": 17,
+      "fin": 22,
+      "debut_original": 1057,
+      "fin_original": 1062
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#07:event:25-32",
+      "id_passage": "CASE_004/interview_004#07",
+      "doublon_de": null,
+      "action": "établir",
+      "predicat": "établir",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'heure du décès reste à établir par expertise",
+      "debut": 25,
+      "fin": 32,
+      "debut_original": 1065,
+      "fin_original": 1072
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#07:event:53-60",
+      "id_passage": "CASE_004/interview_004#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 53,
+      "fin": 60,
+      "debut_original": 1093,
+      "fin_original": 1100
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#07:event:90-100",
+      "id_passage": "CASE_004/interview_004#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 90,
+      "fin": 100,
+      "debut_original": 1130,
+      "fin_original": 1140
+    },
+    {
+      "id_evenement": "CASE_004/interview_004#07:event:104-109",
+      "id_passage": "CASE_004/interview_004#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 104,
+      "fin": 109,
+      "debut_original": 1144,
+      "fin_original": 1149
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_004/interview_004#01:event:43-53:relation:1",
+      "id_evenement": "CASE_004/interview_004#01:event:43-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#01:event:43-53:relation:2",
+      "id_evenement": "CASE_004/interview_004#01:event:43-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une opération",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#01:event:43-53:relation:3",
+      "id_evenement": "CASE_004/interview_004#01:event:43-53",
+      "type_relation": "OCCURS_ON",
+      "id_entite": "CASE_004/interview_004#01:entity:23-36:date",
+      "valeur_cible": "12 avril 2025",
+      "type_cible": "DATE",
+      "id_passage": "CASE_004/interview_004#01",
+      "debut_original": 235,
+      "fin_original": 248
+    },
+    {
+      "id_relation": "CASE_004/interview_004#01:event:43-53:relation:4",
+      "id_evenement": "CASE_004/interview_004#01:event:43-53",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_004/interview_004#01:entity:70-77:time",
+      "valeur_cible": "22 h 47",
+      "type_cible": "TIME",
+      "id_passage": "CASE_004/interview_004#01",
+      "debut_original": 282,
+      "fin_original": 289
+    },
+    {
+      "id_relation": "CASE_004/interview_004#01:event:97-103:relation:5",
+      "id_evenement": "CASE_004/interview_004#01:event:97-103",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#01:event:156-165:relation:6",
+      "id_evenement": "CASE_004/interview_004#01:event:156-165",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'heure",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#01:event:247-254:relation:7",
+      "id_evenement": "CASE_004/interview_004#01:event:247-254",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'heure réelle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#01:event:247-254:relation:8",
+      "id_evenement": "CASE_004/interview_004#01:event:247-254",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'objet",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#03:event:67-72:relation:9",
+      "id_evenement": "CASE_004/interview_004#03:event:67-72",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#03:event:67-72:relation:10",
+      "id_evenement": "CASE_004/interview_004#03:event:67-72",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#07:event:17-22:relation:11",
+      "id_evenement": "CASE_004/interview_004#07:event:17-22",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'heure",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#07:event:53-60:relation:12",
+      "id_evenement": "CASE_004/interview_004#07:event:53-60",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_004/interview_004#07:event:104-109:relation:13",
+      "id_evenement": "CASE_004/interview_004#07:event:104-109",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_004/interview_004#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

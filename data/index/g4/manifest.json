@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "model_name": "ollama:bge-m3",
+  "dimension": 1024,
+  "count": 645,
+  "updated_at": "2026-12-20T12:05:01.094342+00:00"
+}

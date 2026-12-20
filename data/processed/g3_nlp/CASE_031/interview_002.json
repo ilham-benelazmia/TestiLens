@@ -1,0 +1,557 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_031",
+  "id_entretien": "CASE_031/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_031",
+      "titre": "La Seconde de trop",
+      "categorie": "Agressions et incidents",
+      "date_faits_texte": "18 juin 2025",
+      "date_faits": "2025-06-18",
+      "site": "Bureau des Archives",
+      "voie": "place des Tisserands",
+      "incident": "arbitre blessé dans un vestiaire",
+      "personne_centrale": "Sofia Berrada",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:42.075592"
+    },
+    "entretien": {
+      "id_entretien": "CASE_031/interview_002",
+      "id_dossier": "CASE_031",
+      "id_personne": "CASE_031/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:42.191568",
+      "transcription_originale": "CASE_031 — Entretien interview_002\nAdam Ouhaddou | agent d'accueil | Déclaration fictive\nIdentification\nNom — Adam Ouhaddou\nRôle — agent d'accueil\nAffaire — CASE_031 — La Seconde de trop\nDéclaration\nMon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : un\nsifflet a été retrouvé sous le banc 4. Cette information provient du registre ou du support de travail auquel j'avais accès,\net non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Bureau des Archives. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Bureau des\nArchives. Le document que j'ai consulté indique : un sifflet a été retrouvé sous le banc 4. Cette information provient du\nregistre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — aucune caméra ne filme l'intérieur du vestiaire Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_031/interview_002.pdf",
+      "sha256": "67aae1d3e1103ef046b36ba3ab58bad18e54f33e228eb237bc4b5b265679828c"
+    },
+    "personne": {
+      "id_personne": "CASE_031/P2",
+      "id_dossier": "CASE_031",
+      "nom": "Adam Ouhaddou",
+      "role": "agent d'accueil",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_031 — Entretien interview_002\nAdam Ouhaddou | agent d'accueil | Déclaration fictive\nIdentification\nNom — Adam Ouhaddou\nRôle — agent d'accueil\nAffaire — CASE_031 — La Seconde de trop\nDéclaration\nMon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : un\nsifflet a été retrouvé sous le banc 4. Cette information provient du registre ou du support de travail auquel j'avais accès,\net non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Bureau des Archives. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Bureau des\nArchives. Le document que j'ai consulté indique : un sifflet a été retrouvé sous le banc 4. Cette information provient du\nregistre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — aucune caméra ne filme l'intérieur du vestiaire Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_031/interview_002#01",
+        "id_entretien": "CASE_031/interview_002",
+        "id_dossier": "CASE_031",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : un sifflet a été retrouvé sous le banc 4. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada au moment précis des faits.",
+        "debut": 199,
+        "fin": 534,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_031/interview_002#02",
+        "id_entretien": "CASE_031/interview_002",
+        "id_dossier": "CASE_031",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 557,
+        "fin": 597,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_031/interview_002#03",
+        "id_entretien": "CASE_031/interview_002",
+        "id_dossier": "CASE_031",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis agent d'accueil à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 600,
+        "fin": 749,
+        "id_passage_question": "CASE_031/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_031/interview_002#04",
+        "id_entretien": "CASE_031/interview_002",
+        "id_dossier": "CASE_031",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 750,
+        "fin": 789,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_031/interview_002#05",
+        "id_entretien": "CASE_031/interview_002",
+        "id_dossier": "CASE_031",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : un sifflet a été retrouvé sous le banc 4. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Sofia Berrada au moment précis des faits.",
+        "debut": 792,
+        "fin": 1127,
+        "id_passage_question": "CASE_031/interview_002#04",
+        "doublon_de": "CASE_031/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_031/interview_002#06",
+        "id_entretien": "CASE_031/interview_002",
+        "id_dossier": "CASE_031",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1128,
+        "fin": 1177,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_031/interview_002#07",
+        "id_entretien": "CASE_031/interview_002",
+        "id_dossier": "CASE_031",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "aucune caméra ne filme l'intérieur du vestiaire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1180,
+        "fin": 1305,
+        "id_passage_question": "CASE_031/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [],
+  "evenements": [
+    {
+      "id_evenement": "CASE_031/interview_002#01:event:37-47",
+      "id_passage": "CASE_031/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Bureau des Archives.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 236,
+      "fin_original": 246
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#01:event:92-100",
+      "id_passage": "CASE_031/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un sifflet a été retrouvé sous le banc 4.",
+      "debut": 92,
+      "fin": 100,
+      "debut_original": 291,
+      "fin_original": 299
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#01:event:101-108",
+      "id_passage": "CASE_031/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un sifflet a été retrouvé sous le banc 4.",
+      "debut": 101,
+      "fin": 108,
+      "debut_original": 300,
+      "fin_original": 307
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#01:event:128-136",
+      "id_passage": "CASE_031/interview_002#01",
+      "doublon_de": null,
+      "action": "retrouver",
+      "predicat": "retrouvé",
+      "participants": [
+        {
+          "valeur_originale": "un sifflet",
+          "valeur_normalisee": "un sifflet"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un sifflet a été retrouvé sous le banc 4.",
+      "debut": 128,
+      "fin": 136,
+      "debut_original": 327,
+      "fin_original": 335
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#01:event:171-179",
+      "id_passage": "CASE_031/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 171,
+      "fin": 179,
+      "debut_original": 370,
+      "fin_original": 378
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#01:event:226-237",
+      "id_passage": "CASE_031/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 226,
+      "fin": 237,
+      "debut_original": 425,
+      "fin_original": 436
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#03:event:60-65",
+      "id_passage": "CASE_031/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 60,
+      "fin": 65,
+      "debut_original": 660,
+      "fin_original": 665
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#07:event:17-22",
+      "id_passage": "CASE_031/interview_002#07",
+      "doublon_de": null,
+      "action": "filmer",
+      "predicat": "filme",
+      "participants": [
+        {
+          "valeur_originale": "aucune caméra",
+          "valeur_normalisee": "aucune caméra"
+        },
+        {
+          "valeur_originale": "l'intérieur",
+          "valeur_normalisee": "l'intérieur"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "aucune caméra ne filme l'intérieur du vestiaire",
+      "debut": 17,
+      "fin": 22,
+      "debut_original": 1197,
+      "fin_original": 1202
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#07:event:54-61",
+      "id_passage": "CASE_031/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 54,
+      "fin": 61,
+      "debut_original": 1234,
+      "fin_original": 1241
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#07:event:91-101",
+      "id_passage": "CASE_031/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 91,
+      "fin": 101,
+      "debut_original": 1271,
+      "fin_original": 1281
+    },
+    {
+      "id_evenement": "CASE_031/interview_002#07:event:105-110",
+      "id_passage": "CASE_031/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 105,
+      "fin": 110,
+      "debut_original": 1285,
+      "fin_original": 1290
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_031/interview_002#01:event:92-100:relation:1",
+      "id_evenement": "CASE_031/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#01:event:92-100:relation:2",
+      "id_evenement": "CASE_031/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#01:event:101-108:relation:3",
+      "id_evenement": "CASE_031/interview_002#01:event:101-108",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#01:event:128-136:relation:4",
+      "id_evenement": "CASE_031/interview_002#01:event:128-136",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un sifflet",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#01:event:171-179:relation:5",
+      "id_evenement": "CASE_031/interview_002#01:event:171-179",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#01:event:171-179:relation:6",
+      "id_evenement": "CASE_031/interview_002#01:event:171-179",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#01:event:171-179:relation:7",
+      "id_evenement": "CASE_031/interview_002#01:event:171-179",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#01:event:171-179:relation:8",
+      "id_evenement": "CASE_031/interview_002#01:event:171-179",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#01:event:226-237:relation:9",
+      "id_evenement": "CASE_031/interview_002#01:event:226-237",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#03:event:60-65:relation:10",
+      "id_evenement": "CASE_031/interview_002#03:event:60-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#03:event:60-65:relation:11",
+      "id_evenement": "CASE_031/interview_002#03:event:60-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#07:event:17-22:relation:12",
+      "id_evenement": "CASE_031/interview_002#07:event:17-22",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "aucune caméra",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#07:event:17-22:relation:13",
+      "id_evenement": "CASE_031/interview_002#07:event:17-22",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'intérieur",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#07:event:54-61:relation:14",
+      "id_evenement": "CASE_031/interview_002#07:event:54-61",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_031/interview_002#07:event:105-110:relation:15",
+      "id_evenement": "CASE_031/interview_002#07:event:105-110",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_031/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

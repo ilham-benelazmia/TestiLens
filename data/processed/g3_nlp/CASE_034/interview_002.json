@@ -1,0 +1,659 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_034",
+  "id_entretien": "CASE_034/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_034",
+      "titre": "Le Match rejoué",
+      "categorie": "Agressions et incidents",
+      "date_faits_texte": "27 septembre 2025",
+      "date_faits": "2025-09-27",
+      "site": "Clinique des Tilleuls",
+      "voie": "quai des Brumes",
+      "incident": "altercation après un match",
+      "personne_centrale": "Anas Idrissi",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:42.769032"
+    },
+    "entretien": {
+      "id_entretien": "CASE_034/interview_002",
+      "id_dossier": "CASE_034",
+      "id_personne": "CASE_034/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:42.859221",
+      "transcription_originale": "CASE_034 — Entretien interview_002\nNadia Gharbi | agent d'accueil | Déclaration fictive\nIdentification\nNom — Nadia Gharbi\nRôle — agent d'accueil\nAffaire — CASE_034 — Le Match rejoué\nDéclaration\nMon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : la feuille\nde match comporte une correction manuscrite. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Anas Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Clinique des Tilleuls. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Clinique des Tilleuls.\nLe document que j'ai consulté indique : la feuille de match comporte une correction manuscrite. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nAnas Idrissi au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — les deux protagonistes donnent des versions différentes du\npremier geste Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_034/interview_002.pdf",
+      "sha256": "f30e60e895f72133a11bd749e687bec20b6646dd5ba7756c902d012f681eb9a3"
+    },
+    "personne": {
+      "id_personne": "CASE_034/P2",
+      "id_dossier": "CASE_034",
+      "nom": "Nadia Gharbi",
+      "role": "agent d'accueil",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_034 — Entretien interview_002\nNadia Gharbi | agent d'accueil | Déclaration fictive\nIdentification\nNom — Nadia Gharbi\nRôle — agent d'accueil\nAffaire — CASE_034 — Le Match rejoué\nDéclaration\nMon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : la feuille\nde match comporte une correction manuscrite. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Anas Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Clinique des Tilleuls. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Clinique des Tilleuls.\nLe document que j'ai consulté indique : la feuille de match comporte une correction manuscrite. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nAnas Idrissi au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — les deux protagonistes donnent des versions différentes du\npremier geste Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_034/interview_002#01",
+        "id_entretien": "CASE_034/interview_002",
+        "id_dossier": "CASE_034",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : la feuille de match comporte une correction manuscrite. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Anas Idrissi au moment précis des faits.",
+        "debut": 194,
+        "fin": 544,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_034/interview_002#02",
+        "id_entretien": "CASE_034/interview_002",
+        "id_dossier": "CASE_034",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 567,
+        "fin": 607,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_034/interview_002#03",
+        "id_entretien": "CASE_034/interview_002",
+        "id_dossier": "CASE_034",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis agent d'accueil à Clinique des Tilleuls. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 610,
+        "fin": 761,
+        "id_passage_question": "CASE_034/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_034/interview_002#04",
+        "id_entretien": "CASE_034/interview_002",
+        "id_dossier": "CASE_034",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 762,
+        "fin": 801,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_034/interview_002#05",
+        "id_entretien": "CASE_034/interview_002",
+        "id_dossier": "CASE_034",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Clinique des Tilleuls. Le document que j'ai consulté indique : la feuille de match comporte une correction manuscrite. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Anas Idrissi au moment précis des faits.",
+        "debut": 804,
+        "fin": 1154,
+        "id_passage_question": "CASE_034/interview_002#04",
+        "doublon_de": "CASE_034/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_034/interview_002#06",
+        "id_entretien": "CASE_034/interview_002",
+        "id_dossier": "CASE_034",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1155,
+        "fin": 1204,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_034/interview_002#07",
+        "id_entretien": "CASE_034/interview_002",
+        "id_dossier": "CASE_034",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "les deux protagonistes donnent des versions différentes du premier geste Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1207,
+        "fin": 1357,
+        "id_passage_question": "CASE_034/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_034/interview_002#01:entity:50-71:location",
+      "texte": "Clinique des Tilleuls",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Clinique des Tilleuls",
+      "valeur_normalisee": "clinique des tilleuls",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 71,
+      "debut_original": 244,
+      "fin_original": 265,
+      "id_passage": "CASE_034/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_034/interview_002#01:entity:310-322:person",
+      "texte": "Anas Idrissi",
+      "type_entite": "PERSON",
+      "valeur_originale": "Anas Idrissi",
+      "valeur_normalisee": "anas idrissi",
+      "statut_normalisation": "normalized",
+      "debut": 310,
+      "fin": 322,
+      "debut_original": 504,
+      "fin_original": 516,
+      "id_passage": "CASE_034/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_034/interview_002#01:event:37-47",
+      "id_passage": "CASE_034/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Clinique des Tilleuls"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Clinique des Tilleuls.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 231,
+      "fin_original": 241
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#01:event:94-102",
+      "id_passage": "CASE_034/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la feuille de match comporte une correction manuscrite.",
+      "debut": 94,
+      "fin": 102,
+      "debut_original": 288,
+      "fin_original": 296
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#01:event:103-110",
+      "id_passage": "CASE_034/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la feuille de match comporte une correction manuscrite.",
+      "debut": 103,
+      "fin": 110,
+      "debut_original": 297,
+      "fin_original": 304
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#01:event:133-141",
+      "id_passage": "CASE_034/interview_002#01",
+      "doublon_de": null,
+      "action": "comporte",
+      "predicat": "comporte",
+      "participants": [
+        {
+          "valeur_originale": "la feuille",
+          "valeur_normalisee": "la feuille"
+        },
+        {
+          "valeur_originale": "une correction manuscrite",
+          "valeur_normalisee": "une correction manuscrite"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la feuille de match comporte une correction manuscrite.",
+      "debut": 133,
+      "fin": 141,
+      "debut_original": 327,
+      "fin_original": 335
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#01:event:187-195",
+      "id_passage": "CASE_034/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 187,
+      "fin": 195,
+      "debut_original": 381,
+      "fin_original": 389
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#01:event:242-253",
+      "id_passage": "CASE_034/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 242,
+      "fin": 253,
+      "debut_original": 436,
+      "fin_original": 447
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#01:event:307-309",
+      "id_passage": "CASE_034/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Anas",
+          "valeur_normalisee": "anas"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Anas Idrissi au moment précis des faits.",
+      "debut": 307,
+      "fin": 309,
+      "debut_original": 501,
+      "fin_original": 503
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#03:event:62-67",
+      "id_passage": "CASE_034/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 62,
+      "fin": 67,
+      "debut_original": 672,
+      "fin_original": 677
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#07:event:23-30",
+      "id_passage": "CASE_034/interview_002#07",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donnent",
+      "participants": [
+        {
+          "valeur_originale": "les deux protagonistes",
+          "valeur_normalisee": "les deux protagonistes"
+        },
+        {
+          "valeur_originale": "des versions différentes du premier geste",
+          "valeur_normalisee": "des versions différentes du premier geste"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "les deux protagonistes donnent des versions différentes du premier geste",
+      "debut": 23,
+      "fin": 30,
+      "debut_original": 1230,
+      "fin_original": 1237
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#07:event:79-86",
+      "id_passage": "CASE_034/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 79,
+      "fin": 86,
+      "debut_original": 1286,
+      "fin_original": 1293
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#07:event:116-126",
+      "id_passage": "CASE_034/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 116,
+      "fin": 126,
+      "debut_original": 1323,
+      "fin_original": 1333
+    },
+    {
+      "id_evenement": "CASE_034/interview_002#07:event:130-135",
+      "id_passage": "CASE_034/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 130,
+      "fin": 135,
+      "debut_original": 1337,
+      "fin_original": 1342
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_034/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_034/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_034/interview_002#01:entity:50-71:location",
+      "valeur_cible": "Clinique des Tilleuls",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": 244,
+      "fin_original": 265
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:94-102:relation:2",
+      "id_evenement": "CASE_034/interview_002#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:94-102:relation:3",
+      "id_evenement": "CASE_034/interview_002#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:103-110:relation:4",
+      "id_evenement": "CASE_034/interview_002#01:event:103-110",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:133-141:relation:5",
+      "id_evenement": "CASE_034/interview_002#01:event:133-141",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la feuille",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:133-141:relation:6",
+      "id_evenement": "CASE_034/interview_002#01:event:133-141",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une correction manuscrite",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:187-195:relation:7",
+      "id_evenement": "CASE_034/interview_002#01:event:187-195",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:187-195:relation:8",
+      "id_evenement": "CASE_034/interview_002#01:event:187-195",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:187-195:relation:9",
+      "id_evenement": "CASE_034/interview_002#01:event:187-195",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:187-195:relation:10",
+      "id_evenement": "CASE_034/interview_002#01:event:187-195",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:242-253:relation:11",
+      "id_evenement": "CASE_034/interview_002#01:event:242-253",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:307-309:relation:12",
+      "id_evenement": "CASE_034/interview_002#01:event:307-309",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#01:event:307-309:relation:13",
+      "id_evenement": "CASE_034/interview_002#01:event:307-309",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Anas",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#03:event:62-67:relation:14",
+      "id_evenement": "CASE_034/interview_002#03:event:62-67",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#03:event:62-67:relation:15",
+      "id_evenement": "CASE_034/interview_002#03:event:62-67",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#07:event:23-30:relation:16",
+      "id_evenement": "CASE_034/interview_002#07:event:23-30",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les deux protagonistes",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#07:event:23-30:relation:17",
+      "id_evenement": "CASE_034/interview_002#07:event:23-30",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "des versions différentes du premier geste",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#07:event:79-86:relation:18",
+      "id_evenement": "CASE_034/interview_002#07:event:79-86",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_034/interview_002#07:event:130-135:relation:19",
+      "id_evenement": "CASE_034/interview_002#07:event:130-135",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_034/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

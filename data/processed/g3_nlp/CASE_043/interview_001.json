@@ -1,0 +1,690 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_043",
+  "id_entretien": "CASE_043/interview_001",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_043",
+      "titre": "L'Homme aux trois signatures",
+      "categorie": "Usurpations et secrets d'identité",
+      "date_faits_texte": "04 juin 2025",
+      "date_faits": "2025-06-04",
+      "site": "Bureau des Archives",
+      "voie": "rue du Belvédère",
+      "incident": "un individu associé à trois signatures",
+      "personne_centrale": "Inès Berrada",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:45.160798"
+    },
+    "entretien": {
+      "id_entretien": "CASE_043/interview_001",
+      "id_dossier": "CASE_043",
+      "id_personne": "CASE_043/P1",
+      "code_entretien": "interview_001",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:45.220601",
+      "transcription_originale": "CASE_043 — Entretien interview_001\nNadia Zerouali | agent d'état civil | Déclaration fictive\nIdentification\nNom — Nadia Zerouali\nRôle — agent d'état civil\nAffaire — CASE_043 — L'Homme aux trois signatures\nDéclaration\nLe 04 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un\nélément lié à l'affaire : trois dossiers utilisent des signatures presque identiques. Je peux situer cet événement parce que\nj'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer\nqui l'a placé là.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'état civil à Bureau des Archives. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Le 04 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À\n19 h 12, j'ai personnellement constaté un élément lié à l'affaire : trois dossiers utilisent des signatures presque\nidentiques. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué\nun badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.\nQuelle information ne pouvez-vous pas confirmer ? — les photographies d'identité présentent un même détail\nd'oreille Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nObservation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_043/interview_001.pdf",
+      "sha256": "8d39f06a54056c44f4c3e663f875d5c1271d2dfc94fc379217693c1b10653610"
+    },
+    "personne": {
+      "id_personne": "CASE_043/P1",
+      "id_dossier": "CASE_043",
+      "nom": "Nadia Zerouali",
+      "role": "agent d'état civil",
+      "perimetre_connaissance": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_043 — Entretien interview_001\nNadia Zerouali | agent d'état civil | Déclaration fictive\nIdentification\nNom — Nadia Zerouali\nRôle — agent d'état civil\nAffaire — CASE_043 — L'Homme aux trois signatures\nDéclaration\nLe 04 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un\nélément lié à l'affaire : trois dossiers utilisent des signatures presque identiques. Je peux situer cet événement parce que\nj'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer\nqui l'a placé là.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'état civil à Bureau des Archives. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Le 04 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À\n19 h 12, j'ai personnellement constaté un élément lié à l'affaire : trois dossiers utilisent des signatures presque\nidentiques. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué\nun badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.\nQuelle information ne pouvez-vous pas confirmer ? — les photographies d'identité présentent un même détail\nd'oreille Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nObservation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_043/interview_001#01",
+        "id_entretien": "CASE_043/interview_001",
+        "id_dossier": "CASE_043",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Le 04 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : trois dossiers utilisent des signatures presque identiques. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+        "debut": 217,
+        "fin": 594,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_043/interview_001#02",
+        "id_entretien": "CASE_043/interview_001",
+        "id_dossier": "CASE_043",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 617,
+        "fin": 657,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_043/interview_001#03",
+        "id_entretien": "CASE_043/interview_001",
+        "id_dossier": "CASE_043",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis agent d'état civil à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 660,
+        "fin": 812,
+        "id_passage_question": "CASE_043/interview_001#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_043/interview_001#04",
+        "id_entretien": "CASE_043/interview_001",
+        "id_dossier": "CASE_043",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 813,
+        "fin": 852,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_043/interview_001#05",
+        "id_entretien": "CASE_043/interview_001",
+        "id_dossier": "CASE_043",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Le 04 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : trois dossiers utilisent des signatures presque identiques. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+        "debut": 855,
+        "fin": 1232,
+        "id_passage_question": "CASE_043/interview_001#04",
+        "doublon_de": "CASE_043/interview_001#01"
+      },
+      {
+        "id_passage": "CASE_043/interview_001#06",
+        "id_entretien": "CASE_043/interview_001",
+        "id_dossier": "CASE_043",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1233,
+        "fin": 1282,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_043/interview_001#07",
+        "id_entretien": "CASE_043/interview_001",
+        "id_dossier": "CASE_043",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "les photographies d'identité présentent un même détail d'oreille Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1285,
+        "fin": 1427,
+        "id_passage_question": "CASE_043/interview_001#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_043/interview_001#01:entity:3-15:date",
+      "texte": "04 juin 2025",
+      "type_entite": "DATE",
+      "valeur_originale": "04 juin 2025",
+      "valeur_normalisee": "2025-06-04",
+      "statut_normalisation": "normalized",
+      "debut": 3,
+      "fin": 15,
+      "debut_original": 220,
+      "fin_original": 232,
+      "id_passage": "CASE_043/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_043/interview_001#01:entity:60-69:location",
+      "texte": "Belvédère",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Belvédère",
+      "valeur_normalisee": "belvédère",
+      "statut_normalisation": "normalized",
+      "debut": 60,
+      "fin": 69,
+      "debut_original": 277,
+      "fin_original": 286,
+      "id_passage": "CASE_043/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_043/interview_001#01:entity:73-80:time",
+      "texte": "19 h 12",
+      "type_entite": "TIME",
+      "valeur_originale": "19 h 12",
+      "valeur_normalisee": "19:12",
+      "statut_normalisation": "normalized",
+      "debut": 73,
+      "fin": 80,
+      "debut_original": 290,
+      "fin_original": 297,
+      "id_passage": "CASE_043/interview_001#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_043/interview_001#01:event:19-24",
+      "id_passage": "CASE_043/interview_001#01",
+      "doublon_de": null,
+      "action": "être",
+      "predicat": "étais",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [
+        "Belvédère"
+      ],
+      "dates_citees": [
+        {
+          "valeur_originale": "04 juin 2025",
+          "valeur_normalisee": "2025-06-04",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "heures_citees": [],
+      "phrase": "Le 04 juin 2025, j'étais à Bureau des Archives, côté rue du Belvédère.",
+      "debut": 19,
+      "fin": 24,
+      "debut_original": 236,
+      "fin_original": 241
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#01:event:103-111",
+      "id_passage": "CASE_043/interview_001#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "un élément",
+          "valeur_normalisee": "un élément"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : trois dossiers utilisent des signatures presque identiques.",
+      "debut": 103,
+      "fin": 111,
+      "debut_original": 320,
+      "fin_original": 328
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#01:event:123-126",
+      "id_passage": "CASE_043/interview_001#01",
+      "doublon_de": null,
+      "action": "lier",
+      "predicat": "lié",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : trois dossiers utilisent des signatures presque identiques.",
+      "debut": 123,
+      "fin": 126,
+      "debut_original": 340,
+      "fin_original": 343
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#01:event:209-215",
+      "id_passage": "CASE_043/interview_001#01",
+      "doublon_de": null,
+      "action": "situer",
+      "predicat": "situer",
+      "participants": [
+        {
+          "valeur_originale": "cet événement",
+          "valeur_normalisee": "cet événement"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après.",
+      "debut": 209,
+      "fin": 215,
+      "debut_original": 426,
+      "fin_original": 432
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#01:event:245-253",
+      "id_passage": "CASE_043/interview_001#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "l'horloge",
+          "valeur_normalisee": "l'horloge"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après.",
+      "debut": 245,
+      "fin": 253,
+      "debut_original": 462,
+      "fin_original": 470
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#01:event:301-309",
+      "id_passage": "CASE_043/interview_001#01",
+      "doublon_de": null,
+      "action": "remarquer",
+      "predicat": "remarqué",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "un badge magnétique",
+          "valeur_normalisee": "un badge magnétique"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai ensuite remarqué un badge magnétique bleu.",
+      "debut": 301,
+      "fin": 309,
+      "debut_original": 518,
+      "fin_original": 526
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#01:event:351-359",
+      "id_passage": "CASE_043/interview_001#01",
+      "doublon_de": null,
+      "action": "affirmer",
+      "predicat": "affirmer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne peux pas affirmer qui l'a placé là.",
+      "debut": 351,
+      "fin": 359,
+      "debut_original": 568,
+      "fin_original": 576
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#01:event:368-373",
+      "id_passage": "CASE_043/interview_001#01",
+      "doublon_de": null,
+      "action": "placer",
+      "predicat": "placé",
+      "participants": [
+        {
+          "valeur_originale": "qui",
+          "valeur_normalisee": "qui"
+        },
+        {
+          "valeur_originale": "l'",
+          "valeur_normalisee": "l'"
+        },
+        {
+          "valeur_originale": "là",
+          "valeur_normalisee": "là"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne peux pas affirmer qui l'a placé là.",
+      "debut": 368,
+      "fin": 373,
+      "debut_original": 585,
+      "fin_original": 590
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#03:event:63-68",
+      "id_passage": "CASE_043/interview_001#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 63,
+      "fin": 68,
+      "debut_original": 723,
+      "fin_original": 728
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#07:event:29-39",
+      "id_passage": "CASE_043/interview_001#07",
+      "doublon_de": null,
+      "action": "présenter",
+      "predicat": "présentent",
+      "participants": [
+        {
+          "valeur_originale": "les photographies",
+          "valeur_normalisee": "les photographies"
+        },
+        {
+          "valeur_originale": "un même détail",
+          "valeur_normalisee": "un même détail"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "les photographies d'identité présentent un même détail d'oreille",
+      "debut": 29,
+      "fin": 39,
+      "debut_original": 1314,
+      "fin_original": 1324
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#07:event:71-78",
+      "id_passage": "CASE_043/interview_001#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 71,
+      "fin": 78,
+      "debut_original": 1356,
+      "fin_original": 1363
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#07:event:108-118",
+      "id_passage": "CASE_043/interview_001#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 108,
+      "fin": 118,
+      "debut_original": 1393,
+      "fin_original": 1403
+    },
+    {
+      "id_evenement": "CASE_043/interview_001#07:event:122-127",
+      "id_passage": "CASE_043/interview_001#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 122,
+      "fin": 127,
+      "debut_original": 1407,
+      "fin_original": 1412
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_043/interview_001#01:event:19-24:relation:1",
+      "id_evenement": "CASE_043/interview_001#01:event:19-24",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:19-24:relation:2",
+      "id_evenement": "CASE_043/interview_001#01:event:19-24",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_043/interview_001#01:entity:60-69:location",
+      "valeur_cible": "Belvédère",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": 277,
+      "fin_original": 286
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:19-24:relation:3",
+      "id_evenement": "CASE_043/interview_001#01:event:19-24",
+      "type_relation": "OCCURS_ON",
+      "id_entite": "CASE_043/interview_001#01:entity:3-15:date",
+      "valeur_cible": "04 juin 2025",
+      "type_cible": "DATE",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": 220,
+      "fin_original": 232
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:103-111:relation:4",
+      "id_evenement": "CASE_043/interview_001#01:event:103-111",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:103-111:relation:5",
+      "id_evenement": "CASE_043/interview_001#01:event:103-111",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un élément",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:209-215:relation:6",
+      "id_evenement": "CASE_043/interview_001#01:event:209-215",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cet événement",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:245-253:relation:7",
+      "id_evenement": "CASE_043/interview_001#01:event:245-253",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:245-253:relation:8",
+      "id_evenement": "CASE_043/interview_001#01:event:245-253",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'horloge",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:301-309:relation:9",
+      "id_evenement": "CASE_043/interview_001#01:event:301-309",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:301-309:relation:10",
+      "id_evenement": "CASE_043/interview_001#01:event:301-309",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un badge magnétique",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:368-373:relation:11",
+      "id_evenement": "CASE_043/interview_001#01:event:368-373",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "qui",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:368-373:relation:12",
+      "id_evenement": "CASE_043/interview_001#01:event:368-373",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#01:event:368-373:relation:13",
+      "id_evenement": "CASE_043/interview_001#01:event:368-373",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "là",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#03:event:63-68:relation:14",
+      "id_evenement": "CASE_043/interview_001#03:event:63-68",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#03:event:63-68:relation:15",
+      "id_evenement": "CASE_043/interview_001#03:event:63-68",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#07:event:29-39:relation:16",
+      "id_evenement": "CASE_043/interview_001#07:event:29-39",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les photographies",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#07:event:29-39:relation:17",
+      "id_evenement": "CASE_043/interview_001#07:event:29-39",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un même détail",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#07:event:71-78:relation:18",
+      "id_evenement": "CASE_043/interview_001#07:event:71-78",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_043/interview_001#07:event:122-127:relation:19",
+      "id_evenement": "CASE_043/interview_001#07:event:122-127",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_043/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

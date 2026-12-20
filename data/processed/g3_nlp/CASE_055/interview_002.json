@@ -1,0 +1,604 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_055",
+  "id_entretien": "CASE_055/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_055",
+      "titre": "La Lettre de dix ans",
+      "categorie": "Mystères et affaires complexes",
+      "date_faits_texte": "15 juin 2025",
+      "date_faits": "2025-06-15",
+      "site": "Bureau des Archives",
+      "voie": "place des Tisserands",
+      "incident": "lettre anonyme décrivant un événement ancien",
+      "personne_centrale": "Maya Berrada",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:48.334299"
+    },
+    "entretien": {
+      "id_entretien": "CASE_055/interview_002",
+      "id_dossier": "CASE_055",
+      "id_personne": "CASE_055/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:48.424864",
+      "transcription_originale": "CASE_055 — Entretien interview_002\nKarim Ouhaddou | photographe | Déclaration fictive\nIdentification\nNom — Karim Ouhaddou\nRôle — photographe\nAffaire — CASE_055 — La Lettre de dix ans\nDéclaration\nMon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : le\npapier porte un filigrane produit après la date alléguée. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis photographe à Bureau des Archives. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Bureau des\nArchives. Le document que j'ai consulté indique : le papier porte un filigrane produit après la date alléguée. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Maya Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — l'enveloppe a été oblitérée dans une autre région Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_055/interview_002.pdf",
+      "sha256": "b424883c4a472d6b234c9417323d6d665c2722eea88efdae46c8c59555054683"
+    },
+    "personne": {
+      "id_personne": "CASE_055/P2",
+      "id_dossier": "CASE_055",
+      "nom": "Karim Ouhaddou",
+      "role": "photographe",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_055 — Entretien interview_002\nKarim Ouhaddou | photographe | Déclaration fictive\nIdentification\nNom — Karim Ouhaddou\nRôle — photographe\nAffaire — CASE_055 — La Lettre de dix ans\nDéclaration\nMon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : le\npapier porte un filigrane produit après la date alléguée. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis photographe à Bureau des Archives. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Bureau des\nArchives. Le document que j'ai consulté indique : le papier porte un filigrane produit après la date alléguée. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Maya Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — l'enveloppe a été oblitérée dans une autre région Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_055/interview_002#01",
+        "id_entretien": "CASE_055/interview_002",
+        "id_dossier": "CASE_055",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : le papier porte un filigrane produit après la date alléguée. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.",
+        "debut": 195,
+        "fin": 548,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_055/interview_002#02",
+        "id_entretien": "CASE_055/interview_002",
+        "id_dossier": "CASE_055",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 571,
+        "fin": 611,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_055/interview_002#03",
+        "id_entretien": "CASE_055/interview_002",
+        "id_dossier": "CASE_055",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis photographe à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 614,
+        "fin": 759,
+        "id_passage_question": "CASE_055/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_055/interview_002#04",
+        "id_entretien": "CASE_055/interview_002",
+        "id_dossier": "CASE_055",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 760,
+        "fin": 799,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_055/interview_002#05",
+        "id_entretien": "CASE_055/interview_002",
+        "id_dossier": "CASE_055",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : le papier porte un filigrane produit après la date alléguée. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.",
+        "debut": 802,
+        "fin": 1155,
+        "id_passage_question": "CASE_055/interview_002#04",
+        "doublon_de": "CASE_055/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_055/interview_002#06",
+        "id_entretien": "CASE_055/interview_002",
+        "id_dossier": "CASE_055",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1156,
+        "fin": 1205,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_055/interview_002#07",
+        "id_entretien": "CASE_055/interview_002",
+        "id_dossier": "CASE_055",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "l'enveloppe a été oblitérée dans une autre région Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1208,
+        "fin": 1335,
+        "id_passage_question": "CASE_055/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [],
+  "evenements": [
+    {
+      "id_evenement": "CASE_055/interview_002#01:event:37-47",
+      "id_passage": "CASE_055/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Bureau des Archives.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 232,
+      "fin_original": 242
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#01:event:92-100",
+      "id_passage": "CASE_055/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le papier porte un filigrane produit après la date alléguée.",
+      "debut": 92,
+      "fin": 100,
+      "debut_original": 287,
+      "fin_original": 295
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#01:event:101-108",
+      "id_passage": "CASE_055/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le papier porte un filigrane produit après la date alléguée.",
+      "debut": 101,
+      "fin": 108,
+      "debut_original": 296,
+      "fin_original": 303
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#01:event:121-126",
+      "id_passage": "CASE_055/interview_002#01",
+      "doublon_de": null,
+      "action": "porte",
+      "predicat": "porte",
+      "participants": [
+        {
+          "valeur_originale": "le papier",
+          "valeur_normalisee": "le papier"
+        },
+        {
+          "valeur_originale": "un filigrane produit",
+          "valeur_normalisee": "un filigrane produit"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le papier porte un filigrane produit après la date alléguée.",
+      "debut": 121,
+      "fin": 126,
+      "debut_original": 316,
+      "fin_original": 321
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#01:event:190-198",
+      "id_passage": "CASE_055/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 190,
+      "fin": 198,
+      "debut_original": 385,
+      "fin_original": 393
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#01:event:245-256",
+      "id_passage": "CASE_055/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 245,
+      "fin": 256,
+      "debut_original": 440,
+      "fin_original": 451
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#01:event:310-312",
+      "id_passage": "CASE_055/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Maya Berrada",
+          "valeur_normalisee": "maya berrada"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Maya Berrada au moment précis des faits.",
+      "debut": 310,
+      "fin": 312,
+      "debut_original": 505,
+      "fin_original": 507
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#03:event:56-61",
+      "id_passage": "CASE_055/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 56,
+      "fin": 61,
+      "debut_original": 670,
+      "fin_original": 675
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#07:event:18-27",
+      "id_passage": "CASE_055/interview_002#07",
+      "doublon_de": null,
+      "action": "oblitérer",
+      "predicat": "oblitérée",
+      "participants": [
+        {
+          "valeur_originale": "l'enveloppe",
+          "valeur_normalisee": "l'enveloppe"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'enveloppe a été oblitérée dans une autre région Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 18,
+      "fin": 27,
+      "debut_original": 1226,
+      "fin_original": 1235
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#07:event:56-63",
+      "id_passage": "CASE_055/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'enveloppe a été oblitérée dans une autre région Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 56,
+      "fin": 63,
+      "debut_original": 1264,
+      "fin_original": 1271
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#07:event:93-103",
+      "id_passage": "CASE_055/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'enveloppe a été oblitérée dans une autre région Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 93,
+      "fin": 103,
+      "debut_original": 1301,
+      "fin_original": 1311
+    },
+    {
+      "id_evenement": "CASE_055/interview_002#07:event:107-112",
+      "id_passage": "CASE_055/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'enveloppe a été oblitérée dans une autre région Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 107,
+      "fin": 112,
+      "debut_original": 1315,
+      "fin_original": 1320
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_055/interview_002#01:event:92-100:relation:1",
+      "id_evenement": "CASE_055/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:92-100:relation:2",
+      "id_evenement": "CASE_055/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:101-108:relation:3",
+      "id_evenement": "CASE_055/interview_002#01:event:101-108",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:121-126:relation:4",
+      "id_evenement": "CASE_055/interview_002#01:event:121-126",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le papier",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:121-126:relation:5",
+      "id_evenement": "CASE_055/interview_002#01:event:121-126",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un filigrane produit",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:190-198:relation:6",
+      "id_evenement": "CASE_055/interview_002#01:event:190-198",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:190-198:relation:7",
+      "id_evenement": "CASE_055/interview_002#01:event:190-198",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:190-198:relation:8",
+      "id_evenement": "CASE_055/interview_002#01:event:190-198",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:190-198:relation:9",
+      "id_evenement": "CASE_055/interview_002#01:event:190-198",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:245-256:relation:10",
+      "id_evenement": "CASE_055/interview_002#01:event:245-256",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:310-312:relation:11",
+      "id_evenement": "CASE_055/interview_002#01:event:310-312",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#01:event:310-312:relation:12",
+      "id_evenement": "CASE_055/interview_002#01:event:310-312",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Maya Berrada",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#03:event:56-61:relation:13",
+      "id_evenement": "CASE_055/interview_002#03:event:56-61",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#03:event:56-61:relation:14",
+      "id_evenement": "CASE_055/interview_002#03:event:56-61",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#07:event:18-27:relation:15",
+      "id_evenement": "CASE_055/interview_002#07:event:18-27",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'enveloppe",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#07:event:56-63:relation:16",
+      "id_evenement": "CASE_055/interview_002#07:event:56-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_055/interview_002#07:event:107-112:relation:17",
+      "id_evenement": "CASE_055/interview_002#07:event:107-112",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_055/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

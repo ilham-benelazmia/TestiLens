@@ -1,0 +1,571 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_056",
+  "id_entretien": "CASE_056/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_056",
+      "titre": "Les Quatre versions",
+      "categorie": "Mystères et affaires complexes",
+      "date_faits_texte": "18 juin 2025",
+      "date_faits": "2025-06-18",
+      "site": "Galerie du Passage",
+      "voie": "impasse des Lilas",
+      "incident": "réunion racontée en quatre versions",
+      "personne_centrale": "Rachid Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:48.522662"
+    },
+    "entretien": {
+      "id_entretien": "CASE_056/interview_005",
+      "id_dossier": "CASE_056",
+      "id_personne": "CASE_056/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:48.740353",
+      "transcription_originale": "CASE_056 — Entretien interview_005\nMehdi Mouline | technicien | Déclaration fictive\nIdentification\nNom — Mehdi Mouline\nRôle — technicien\nAffaire — CASE_056 — Les Quatre versions\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que\nl'enregistrement audio ne couvre que les onze dernières minutes. Cette vérification ne permet pas, à elle seule,\nd'identifier la personne responsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien à Galerie du Passage. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que l'enregistrement audio ne couvre que les onze dernières minutes. Cette\nvérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — l'enregistrement audio ne couvre que les onze dernières\nminutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_056/interview_005.pdf",
+      "sha256": "e6427d3727e3e92d5fb896e32208d4d04c17bc3f0ca11cf3c4fee896315f6ff8"
+    },
+    "personne": {
+      "id_personne": "CASE_056/P5",
+      "id_dossier": "CASE_056",
+      "nom": "Mehdi Mouline",
+      "role": "technicien",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_056 — Entretien interview_005\nMehdi Mouline | technicien | Déclaration fictive\nIdentification\nNom — Mehdi Mouline\nRôle — technicien\nAffaire — CASE_056 — Les Quatre versions\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que\nl'enregistrement audio ne couvre que les onze dernières minutes. Cette vérification ne permet pas, à elle seule,\nd'identifier la personne responsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien à Galerie du Passage. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que l'enregistrement audio ne couvre que les onze dernières minutes. Cette\nvérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — l'enregistrement audio ne couvre que les onze dernières\nminutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_056/interview_005#01",
+        "id_entretien": "CASE_056/interview_005",
+        "id_dossier": "CASE_056",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que l'enregistrement audio ne couvre que les onze dernières minutes. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 190,
+        "fin": 487,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_056/interview_005#02",
+        "id_entretien": "CASE_056/interview_005",
+        "id_dossier": "CASE_056",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 510,
+        "fin": 550,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_056/interview_005#03",
+        "id_entretien": "CASE_056/interview_005",
+        "id_dossier": "CASE_056",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis technicien à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 553,
+        "fin": 696,
+        "id_passage_question": "CASE_056/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_056/interview_005#04",
+        "id_entretien": "CASE_056/interview_005",
+        "id_dossier": "CASE_056",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 697,
+        "fin": 736,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_056/interview_005#05",
+        "id_entretien": "CASE_056/interview_005",
+        "id_dossier": "CASE_056",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que l'enregistrement audio ne couvre que les onze dernières minutes. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 739,
+        "fin": 1036,
+        "id_passage_question": "CASE_056/interview_005#04",
+        "doublon_de": "CASE_056/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_056/interview_005#06",
+        "id_entretien": "CASE_056/interview_005",
+        "id_dossier": "CASE_056",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1037,
+        "fin": 1086,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_056/interview_005#07",
+        "id_entretien": "CASE_056/interview_005",
+        "id_dossier": "CASE_056",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1089,
+        "fin": 1230,
+        "id_passage_question": "CASE_056/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_056/interview_005#01:entity:72-90:location",
+      "texte": "Galerie du Passage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Galerie du Passage",
+      "valeur_normalisee": "galerie du passage",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 90,
+      "debut_original": 262,
+      "fin_original": 280,
+      "id_passage": "CASE_056/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_056/interview_005#01:event:9-18",
+      "id_passage": "CASE_056/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 199,
+      "fin_original": 208
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#01:event:45-53",
+      "id_passage": "CASE_056/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [
+        "Galerie du Passage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 235,
+      "fin_original": 243
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#01:event:97-105",
+      "id_passage": "CASE_056/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que l'enregistrement audio ne couvre que les onze dernières minutes.",
+      "debut": 97,
+      "fin": 105,
+      "debut_original": 287,
+      "fin_original": 295
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#01:event:136-142",
+      "id_passage": "CASE_056/interview_005#01",
+      "doublon_de": null,
+      "action": "couvrir",
+      "predicat": "couvre",
+      "participants": [
+        {
+          "valeur_originale": "l'enregistrement audio",
+          "valeur_normalisee": "l'enregistrement audio"
+        },
+        {
+          "valeur_originale": "les onze dernières minutes",
+          "valeur_normalisee": "les onze dernières minutes"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que l'enregistrement audio ne couvre que les onze dernières minutes.",
+      "debut": 136,
+      "fin": 142,
+      "debut_original": 326,
+      "fin_original": 332
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#01:event:197-203",
+      "id_passage": "CASE_056/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 197,
+      "fin": 203,
+      "debut_original": 387,
+      "fin_original": 393
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#01:event:225-235",
+      "id_passage": "CASE_056/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 225,
+      "fin": 235,
+      "debut_original": 415,
+      "fin_original": 425
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#01:event:266-278",
+      "id_passage": "CASE_056/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 266,
+      "fin": 278,
+      "debut_original": 456,
+      "fin_original": 468
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#03:event:54-59",
+      "id_passage": "CASE_056/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 54,
+      "fin": 59,
+      "debut_original": 607,
+      "fin_original": 612
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#07:event:26-32",
+      "id_passage": "CASE_056/interview_005#07",
+      "doublon_de": null,
+      "action": "couvrir",
+      "predicat": "couvre",
+      "participants": [
+        {
+          "valeur_originale": "l'enregistrement audio",
+          "valeur_normalisee": "l'enregistrement audio"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 26,
+      "fin": 32,
+      "debut_original": 1115,
+      "fin_original": 1121
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#07:event:70-77",
+      "id_passage": "CASE_056/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "les onze dernières minutes",
+          "valeur_normalisee": "les onze dernières minutes"
+        },
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 70,
+      "fin": 77,
+      "debut_original": 1159,
+      "fin_original": 1166
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#07:event:107-117",
+      "id_passage": "CASE_056/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 107,
+      "fin": 117,
+      "debut_original": 1196,
+      "fin_original": 1206
+    },
+    {
+      "id_evenement": "CASE_056/interview_005#07:event:121-126",
+      "id_passage": "CASE_056/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'enregistrement audio ne couvre que les onze dernières minutes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 121,
+      "fin": 126,
+      "debut_original": 1210,
+      "fin_original": 1215
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_056/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_056/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_056/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#01:event:45-53:relation:3",
+      "id_evenement": "CASE_056/interview_005#01:event:45-53",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_056/interview_005#01:entity:72-90:location",
+      "valeur_cible": "Galerie du Passage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_056/interview_005#01",
+      "debut_original": 262,
+      "fin_original": 280
+    },
+    {
+      "id_relation": "CASE_056/interview_005#01:event:97-105:relation:4",
+      "id_evenement": "CASE_056/interview_005#01:event:97-105",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#01:event:136-142:relation:5",
+      "id_evenement": "CASE_056/interview_005#01:event:136-142",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'enregistrement audio",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#01:event:136-142:relation:6",
+      "id_evenement": "CASE_056/interview_005#01:event:136-142",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les onze dernières minutes",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#01:event:197-203:relation:7",
+      "id_evenement": "CASE_056/interview_005#01:event:197-203",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#01:event:225-235:relation:8",
+      "id_evenement": "CASE_056/interview_005#01:event:225-235",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#03:event:54-59:relation:9",
+      "id_evenement": "CASE_056/interview_005#03:event:54-59",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#03:event:54-59:relation:10",
+      "id_evenement": "CASE_056/interview_005#03:event:54-59",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#07:event:26-32:relation:11",
+      "id_evenement": "CASE_056/interview_005#07:event:26-32",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'enregistrement audio",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#07:event:70-77:relation:12",
+      "id_evenement": "CASE_056/interview_005#07:event:70-77",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les onze dernières minutes",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#07:event:70-77:relation:13",
+      "id_evenement": "CASE_056/interview_005#07:event:70-77",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_056/interview_005#07:event:121-126:relation:14",
+      "id_evenement": "CASE_056/interview_005#07:event:121-126",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_056/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

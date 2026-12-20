@@ -1,0 +1,663 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_024",
+  "id_entretien": "CASE_024/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_024",
+      "titre": "Le Budget fantôme",
+      "categorie": "Fraudes financières",
+      "date_faits_texte": "22 octobre 2025",
+      "date_faits": "2025-10-22",
+      "site": "Résidence Alizé",
+      "voie": "impasse des Lilas",
+      "incident": "écarts dans le budget d'un festival",
+      "personne_centrale": "Omar Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:39.594016"
+    },
+    "entretien": {
+      "id_entretien": "CASE_024/interview_002",
+      "id_dossier": "CASE_024",
+      "id_personne": "CASE_024/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:39.733800",
+      "transcription_originale": "CASE_024 — Entretien interview_002\nSofia Amrani | assistante administrative | Déclaration fictive\nIdentification\nNom — Sofia Amrani\nRôle — assistante administrative\nAffaire — CASE_024 — Le Budget fantôme\nDéclaration\nMon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : quatre\nfactures mentionnent un même numéro de téléphone. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis assistante administrative à Résidence Alizé. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Résidence Alizé. Le\ndocument que j'ai consulté indique : quatre factures mentionnent un même numéro de téléphone. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nOmar Naciri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le responsable technique dit n'avoir jamais reçu les\néquipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_024/interview_002.pdf",
+      "sha256": "b164071ffb08a67f7dc6ed82bb0408f0e35edff7edde4ea5663a8822ac699e1f"
+    },
+    "personne": {
+      "id_personne": "CASE_024/P2",
+      "id_dossier": "CASE_024",
+      "nom": "Sofia Amrani",
+      "role": "assistante administrative",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_024 — Entretien interview_002\nSofia Amrani | assistante administrative | Déclaration fictive\nIdentification\nNom — Sofia Amrani\nRôle — assistante administrative\nAffaire — CASE_024 — Le Budget fantôme\nDéclaration\nMon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : quatre\nfactures mentionnent un même numéro de téléphone. Cette information provient du registre ou du support de travail\nauquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis assistante administrative à Résidence Alizé. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Résidence Alizé. Le\ndocument que j'ai consulté indique : quatre factures mentionnent un même numéro de téléphone. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nOmar Naciri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le responsable technique dit n'avoir jamais reçu les\néquipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_024/interview_002#01",
+        "id_entretien": "CASE_024/interview_002",
+        "id_dossier": "CASE_024",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : quatre factures mentionnent un même numéro de téléphone. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits.",
+        "debut": 216,
+        "fin": 560,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_002#02",
+        "id_entretien": "CASE_024/interview_002",
+        "id_dossier": "CASE_024",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 583,
+        "fin": 623,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_002#03",
+        "id_entretien": "CASE_024/interview_002",
+        "id_dossier": "CASE_024",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis assistante administrative à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 626,
+        "fin": 781,
+        "id_passage_question": "CASE_024/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_002#04",
+        "id_entretien": "CASE_024/interview_002",
+        "id_dossier": "CASE_024",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 782,
+        "fin": 821,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_002#05",
+        "id_entretien": "CASE_024/interview_002",
+        "id_dossier": "CASE_024",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : quatre factures mentionnent un même numéro de téléphone. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Omar Naciri au moment précis des faits.",
+        "debut": 824,
+        "fin": 1168,
+        "id_passage_question": "CASE_024/interview_002#04",
+        "doublon_de": "CASE_024/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_024/interview_002#06",
+        "id_entretien": "CASE_024/interview_002",
+        "id_dossier": "CASE_024",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1169,
+        "fin": 1218,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_024/interview_002#07",
+        "id_entretien": "CASE_024/interview_002",
+        "id_dossier": "CASE_024",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le responsable technique dit n'avoir jamais reçu les équipements facturés Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1221,
+        "fin": 1372,
+        "id_passage_question": "CASE_024/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_024/interview_002#01:entity:50-65:person",
+      "texte": "Résidence Alizé",
+      "type_entite": "PERSON",
+      "valeur_originale": "Résidence Alizé",
+      "valeur_normalisee": "résidence alizé",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 65,
+      "debut_original": 266,
+      "fin_original": 281,
+      "id_passage": "CASE_024/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_024/interview_002#01:entity:305-316:person",
+      "texte": "Omar Naciri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Omar Naciri",
+      "valeur_normalisee": "omar naciri",
+      "statut_normalisation": "normalized",
+      "debut": 305,
+      "fin": 316,
+      "debut_original": 521,
+      "fin_original": 532,
+      "id_passage": "CASE_024/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_024/interview_002#01:event:37-47",
+      "id_passage": "CASE_024/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Résidence Alizé.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 253,
+      "fin_original": 263
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#01:event:88-96",
+      "id_passage": "CASE_024/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : quatre factures mentionnent un même numéro de téléphone.",
+      "debut": 88,
+      "fin": 96,
+      "debut_original": 304,
+      "fin_original": 312
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#01:event:97-104",
+      "id_passage": "CASE_024/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : quatre factures mentionnent un même numéro de téléphone.",
+      "debut": 97,
+      "fin": 104,
+      "debut_original": 313,
+      "fin_original": 320
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#01:event:123-134",
+      "id_passage": "CASE_024/interview_002#01",
+      "doublon_de": null,
+      "action": "mentionner",
+      "predicat": "mentionnent",
+      "participants": [
+        {
+          "valeur_originale": "quatre factures",
+          "valeur_normalisee": "quatre factures"
+        },
+        {
+          "valeur_originale": "un même numéro",
+          "valeur_normalisee": "un même numéro"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : quatre factures mentionnent un même numéro de téléphone.",
+      "debut": 123,
+      "fin": 134,
+      "debut_original": 339,
+      "fin_original": 350
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#01:event:182-190",
+      "id_passage": "CASE_024/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 182,
+      "fin": 190,
+      "debut_original": 398,
+      "fin_original": 406
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#01:event:237-248",
+      "id_passage": "CASE_024/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 237,
+      "fin": 248,
+      "debut_original": 453,
+      "fin_original": 464
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#01:event:302-304",
+      "id_passage": "CASE_024/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Omar Naciri",
+          "valeur_normalisee": "omar naciri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Omar Naciri au moment précis des faits.",
+      "debut": 302,
+      "fin": 304,
+      "debut_original": 518,
+      "fin_original": 520
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#03:event:66-71",
+      "id_passage": "CASE_024/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 66,
+      "fin": 71,
+      "debut_original": 692,
+      "fin_original": 697
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#07:event:25-28",
+      "id_passage": "CASE_024/interview_002#07",
+      "doublon_de": null,
+      "action": "dire",
+      "predicat": "dit",
+      "participants": [
+        {
+          "valeur_originale": "le responsable technique",
+          "valeur_normalisee": "le responsable technique"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le responsable technique dit n'avoir jamais reçu les équipements facturés",
+      "debut": 25,
+      "fin": 28,
+      "debut_original": 1246,
+      "fin_original": 1249
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#07:event:44-48",
+      "id_passage": "CASE_024/interview_002#07",
+      "doublon_de": null,
+      "action": "recevoir",
+      "predicat": "reçu",
+      "participants": [
+        {
+          "valeur_originale": "les équipements",
+          "valeur_normalisee": "les équipements"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le responsable technique dit n'avoir jamais reçu les équipements facturés",
+      "debut": 44,
+      "fin": 48,
+      "debut_original": 1265,
+      "fin_original": 1269
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#07:event:80-87",
+      "id_passage": "CASE_024/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 80,
+      "fin": 87,
+      "debut_original": 1301,
+      "fin_original": 1308
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#07:event:117-127",
+      "id_passage": "CASE_024/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 117,
+      "fin": 127,
+      "debut_original": 1338,
+      "fin_original": 1348
+    },
+    {
+      "id_evenement": "CASE_024/interview_002#07:event:131-136",
+      "id_passage": "CASE_024/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 131,
+      "fin": 136,
+      "debut_original": 1352,
+      "fin_original": 1357
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_024/interview_002#01:event:88-96:relation:1",
+      "id_evenement": "CASE_024/interview_002#01:event:88-96",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:88-96:relation:2",
+      "id_evenement": "CASE_024/interview_002#01:event:88-96",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:97-104:relation:3",
+      "id_evenement": "CASE_024/interview_002#01:event:97-104",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:123-134:relation:4",
+      "id_evenement": "CASE_024/interview_002#01:event:123-134",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "quatre factures",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:123-134:relation:5",
+      "id_evenement": "CASE_024/interview_002#01:event:123-134",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un même numéro",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:182-190:relation:6",
+      "id_evenement": "CASE_024/interview_002#01:event:182-190",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:182-190:relation:7",
+      "id_evenement": "CASE_024/interview_002#01:event:182-190",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:182-190:relation:8",
+      "id_evenement": "CASE_024/interview_002#01:event:182-190",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:182-190:relation:9",
+      "id_evenement": "CASE_024/interview_002#01:event:182-190",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:237-248:relation:10",
+      "id_evenement": "CASE_024/interview_002#01:event:237-248",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:302-304:relation:11",
+      "id_evenement": "CASE_024/interview_002#01:event:302-304",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#01:event:302-304:relation:12",
+      "id_evenement": "CASE_024/interview_002#01:event:302-304",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_024/interview_002#01:entity:305-316:person",
+      "valeur_cible": "Omar Naciri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#01",
+      "debut_original": 521,
+      "fin_original": 532
+    },
+    {
+      "id_relation": "CASE_024/interview_002#03:event:66-71:relation:13",
+      "id_evenement": "CASE_024/interview_002#03:event:66-71",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#03:event:66-71:relation:14",
+      "id_evenement": "CASE_024/interview_002#03:event:66-71",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#07:event:25-28:relation:15",
+      "id_evenement": "CASE_024/interview_002#07:event:25-28",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le responsable technique",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#07:event:44-48:relation:16",
+      "id_evenement": "CASE_024/interview_002#07:event:44-48",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les équipements",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#07:event:80-87:relation:17",
+      "id_evenement": "CASE_024/interview_002#07:event:80-87",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_024/interview_002#07:event:131-136:relation:18",
+      "id_evenement": "CASE_024/interview_002#07:event:131-136",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_024/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

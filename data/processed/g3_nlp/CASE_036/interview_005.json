@@ -1,0 +1,528 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_036",
+  "id_entretien": "CASE_036/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_036",
+      "titre": "La Porte qui claque",
+      "categorie": "Agressions et incidents",
+      "date_faits_texte": "08 octobre 2025",
+      "date_faits": "2025-10-08",
+      "site": "Résidence Alizé",
+      "voie": "avenue du Parc",
+      "incident": "photographe enfermée dans une pièce",
+      "personne_centrale": "Rachid Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:43.225352"
+    },
+    "entretien": {
+      "id_entretien": "CASE_036/interview_005",
+      "id_dossier": "CASE_036",
+      "id_personne": "CASE_036/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:43.483385",
+      "transcription_originale": "CASE_036 — Entretien interview_005\nMehdi Mouline | responsable du site | Déclaration fictive\nIdentification\nNom — Mehdi Mouline\nRôle — responsable du site\nAffaire — CASE_036 — La Porte qui claque\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le badge de la\nphotographe a été utilisé au rez-de-chaussée pendant l'incident. Cette vérification ne permet pas, à elle seule, d'identifier\nla personne responsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis responsable du site à Résidence Alizé. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nRésidence Alizé. J'ai constaté que le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident. Cette\nvérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — le badge de la photographe a été utilisé au rez-de-chaussée\npendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_036/interview_005.pdf",
+      "sha256": "42eba978a3ab3eba965991152b5d6ea4ce3ad1cac87f0601f8f64f99c3eeeb80"
+    },
+    "personne": {
+      "id_personne": "CASE_036/P5",
+      "id_dossier": "CASE_036",
+      "nom": "Mehdi Mouline",
+      "role": "responsable du site",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_036 — Entretien interview_005\nMehdi Mouline | responsable du site | Déclaration fictive\nIdentification\nNom — Mehdi Mouline\nRôle — responsable du site\nAffaire — CASE_036 — La Porte qui claque\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le badge de la\nphotographe a été utilisé au rez-de-chaussée pendant l'incident. Cette vérification ne permet pas, à elle seule, d'identifier\nla personne responsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis responsable du site à Résidence Alizé. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nRésidence Alizé. J'ai constaté que le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident. Cette\nvérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — le badge de la photographe a été utilisé au rez-de-chaussée\npendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_036/interview_005#01",
+        "id_entretien": "CASE_036/interview_005",
+        "id_dossier": "CASE_036",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 208,
+        "fin": 517,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_005#02",
+        "id_entretien": "CASE_036/interview_005",
+        "id_dossier": "CASE_036",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 540,
+        "fin": 580,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_005#03",
+        "id_entretien": "CASE_036/interview_005",
+        "id_dossier": "CASE_036",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis responsable du site à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 583,
+        "fin": 732,
+        "id_passage_question": "CASE_036/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_005#04",
+        "id_entretien": "CASE_036/interview_005",
+        "id_dossier": "CASE_036",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 733,
+        "fin": 772,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_005#05",
+        "id_entretien": "CASE_036/interview_005",
+        "id_dossier": "CASE_036",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé. J'ai constaté que le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 775,
+        "fin": 1084,
+        "id_passage_question": "CASE_036/interview_005#04",
+        "doublon_de": "CASE_036/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_036/interview_005#06",
+        "id_entretien": "CASE_036/interview_005",
+        "id_dossier": "CASE_036",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1085,
+        "fin": 1134,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_005#07",
+        "id_entretien": "CASE_036/interview_005",
+        "id_dossier": "CASE_036",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1137,
+        "fin": 1293,
+        "id_passage_question": "CASE_036/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_036/interview_005#01:entity:72-87:person",
+      "texte": "Résidence Alizé",
+      "type_entite": "PERSON",
+      "valeur_originale": "Résidence Alizé",
+      "valeur_normalisee": "résidence alizé",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 87,
+      "debut_original": 280,
+      "fin_original": 295,
+      "id_passage": "CASE_036/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_036/interview_005#01:event:9-18",
+      "id_passage": "CASE_036/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 217,
+      "fin_original": 226
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#01:event:45-53",
+      "id_passage": "CASE_036/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Résidence Alizé.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 253,
+      "fin_original": 261
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#01:event:94-102",
+      "id_passage": "CASE_036/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident.",
+      "debut": 94,
+      "fin": 102,
+      "debut_original": 302,
+      "fin_original": 310
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#01:event:140-147",
+      "id_passage": "CASE_036/interview_005#01",
+      "doublon_de": null,
+      "action": "utiliser",
+      "predicat": "utilisé",
+      "participants": [
+        {
+          "valeur_originale": "le badge",
+          "valeur_normalisee": "le badge"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident.",
+      "debut": 140,
+      "fin": 147,
+      "debut_original": 348,
+      "fin_original": 355
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#01:event:209-215",
+      "id_passage": "CASE_036/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 209,
+      "fin": 215,
+      "debut_original": 417,
+      "fin_original": 423
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#01:event:237-247",
+      "id_passage": "CASE_036/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 237,
+      "fin": 247,
+      "debut_original": 445,
+      "fin_original": 455
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#01:event:278-290",
+      "id_passage": "CASE_036/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 278,
+      "fin": 290,
+      "debut_original": 486,
+      "fin_original": 498
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#03:event:60-65",
+      "id_passage": "CASE_036/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 60,
+      "fin": 65,
+      "debut_original": 643,
+      "fin_original": 648
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#07:event:33-40",
+      "id_passage": "CASE_036/interview_005#07",
+      "doublon_de": null,
+      "action": "utiliser",
+      "predicat": "utilisé",
+      "participants": [
+        {
+          "valeur_originale": "le badge",
+          "valeur_normalisee": "le badge"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 33,
+      "fin": 40,
+      "debut_original": 1170,
+      "fin_original": 1177
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#07:event:85-92",
+      "id_passage": "CASE_036/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 85,
+      "fin": 92,
+      "debut_original": 1222,
+      "fin_original": 1229
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#07:event:122-132",
+      "id_passage": "CASE_036/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 122,
+      "fin": 132,
+      "debut_original": 1259,
+      "fin_original": 1269
+    },
+    {
+      "id_evenement": "CASE_036/interview_005#07:event:136-141",
+      "id_passage": "CASE_036/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 136,
+      "fin": 141,
+      "debut_original": 1273,
+      "fin_original": 1278
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_036/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_036/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_036/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#01:event:94-102:relation:3",
+      "id_evenement": "CASE_036/interview_005#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#01:event:140-147:relation:4",
+      "id_evenement": "CASE_036/interview_005#01:event:140-147",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le badge",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#01:event:209-215:relation:5",
+      "id_evenement": "CASE_036/interview_005#01:event:209-215",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#01:event:237-247:relation:6",
+      "id_evenement": "CASE_036/interview_005#01:event:237-247",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#03:event:60-65:relation:7",
+      "id_evenement": "CASE_036/interview_005#03:event:60-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#03:event:60-65:relation:8",
+      "id_evenement": "CASE_036/interview_005#03:event:60-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#07:event:33-40:relation:9",
+      "id_evenement": "CASE_036/interview_005#07:event:33-40",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le badge",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#07:event:85-92:relation:10",
+      "id_evenement": "CASE_036/interview_005#07:event:85-92",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_005#07:event:136-141:relation:11",
+      "id_evenement": "CASE_036/interview_005#07:event:136-141",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

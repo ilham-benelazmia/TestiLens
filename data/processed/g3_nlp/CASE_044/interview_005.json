@@ -1,0 +1,603 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_044",
+  "id_entretien": "CASE_044/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_044",
+      "titre": "Le Faux héritier",
+      "categorie": "Usurpations et secrets d'identité",
+      "date_faits_texte": "07 juin 2025",
+      "date_faits": "2025-06-07",
+      "site": "Galerie du Passage",
+      "voie": "avenue du Parc",
+      "incident": "revendication d'un héritage sous une identité douteuse",
+      "personne_centrale": "Omar Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:45.346705"
+    },
+    "entretien": {
+      "id_entretien": "CASE_044/interview_005",
+      "id_dossier": "CASE_044",
+      "id_personne": "CASE_044/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:45.624538",
+      "transcription_originale": "CASE_044 — Entretien interview_005\nAdam Mouline | ancien associé | Déclaration fictive\nIdentification\nNom — Adam Mouline\nRôle — ancien associé\nAffaire — CASE_044 — Le Faux héritier\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que le registre\nd'état civil ne confirme pas encore le lien revendiqué. Cette vérification ne permet pas, à elle seule, d'identifier la\npersonne responsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis ancien associé à Galerie du Passage. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que le registre d'état civil ne confirme pas encore le lien revendiqué. Cette vérification\nne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — le registre d'état civil ne confirme pas encore le lien\nrevendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_044/interview_005.pdf",
+      "sha256": "90ede015b71d5892bfb1cba854c5e5a6caafe7f3c6103ac3684f10e2adace76e"
+    },
+    "personne": {
+      "id_personne": "CASE_044/P5",
+      "id_dossier": "CASE_044",
+      "nom": "Adam Mouline",
+      "role": "ancien associé",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_044 — Entretien interview_005\nAdam Mouline | ancien associé | Déclaration fictive\nIdentification\nNom — Adam Mouline\nRôle — ancien associé\nAffaire — CASE_044 — Le Faux héritier\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que le registre\nd'état civil ne confirme pas encore le lien revendiqué. Cette vérification ne permet pas, à elle seule, d'identifier la\npersonne responsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis ancien associé à Galerie du Passage. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que le registre d'état civil ne confirme pas encore le lien revendiqué. Cette vérification\nne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — le registre d'état civil ne confirme pas encore le lien\nrevendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_044/interview_005#01",
+        "id_entretien": "CASE_044/interview_005",
+        "id_dossier": "CASE_044",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que le registre d'état civil ne confirme pas encore le lien revendiqué. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 193,
+        "fin": 493,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_005#02",
+        "id_entretien": "CASE_044/interview_005",
+        "id_dossier": "CASE_044",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 516,
+        "fin": 556,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_005#03",
+        "id_entretien": "CASE_044/interview_005",
+        "id_dossier": "CASE_044",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis ancien associé à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 559,
+        "fin": 706,
+        "id_passage_question": "CASE_044/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_005#04",
+        "id_entretien": "CASE_044/interview_005",
+        "id_dossier": "CASE_044",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 707,
+        "fin": 746,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_005#05",
+        "id_entretien": "CASE_044/interview_005",
+        "id_dossier": "CASE_044",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que le registre d'état civil ne confirme pas encore le lien revendiqué. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 749,
+        "fin": 1049,
+        "id_passage_question": "CASE_044/interview_005#04",
+        "doublon_de": "CASE_044/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_044/interview_005#06",
+        "id_entretien": "CASE_044/interview_005",
+        "id_dossier": "CASE_044",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1050,
+        "fin": 1099,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_044/interview_005#07",
+        "id_entretien": "CASE_044/interview_005",
+        "id_dossier": "CASE_044",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1102,
+        "fin": 1246,
+        "id_passage_question": "CASE_044/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_044/interview_005#01:entity:72-90:location",
+      "texte": "Galerie du Passage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Galerie du Passage",
+      "valeur_normalisee": "galerie du passage",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 90,
+      "debut_original": 265,
+      "fin_original": 283,
+      "id_passage": "CASE_044/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_044/interview_005#01:event:9-18",
+      "id_passage": "CASE_044/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 202,
+      "fin_original": 211
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#01:event:45-53",
+      "id_passage": "CASE_044/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [
+        "Galerie du Passage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 238,
+      "fin_original": 246
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#01:event:97-105",
+      "id_passage": "CASE_044/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que le registre d'état civil ne confirme pas encore le lien revendiqué.",
+      "debut": 97,
+      "fin": 105,
+      "debut_original": 290,
+      "fin_original": 298
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#01:event:138-146",
+      "id_passage": "CASE_044/interview_005#01",
+      "doublon_de": null,
+      "action": "confirmer",
+      "predicat": "confirme",
+      "participants": [
+        {
+          "valeur_originale": "le lien revendiqué",
+          "valeur_normalisee": "le lien revendiqué"
+        },
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que le registre d'état civil ne confirme pas encore le lien revendiqué.",
+      "debut": 138,
+      "fin": 146,
+      "debut_original": 331,
+      "fin_original": 339
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#01:event:200-206",
+      "id_passage": "CASE_044/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 200,
+      "fin": 206,
+      "debut_original": 393,
+      "fin_original": 399
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#01:event:228-238",
+      "id_passage": "CASE_044/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 228,
+      "fin": 238,
+      "debut_original": 421,
+      "fin_original": 431
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#01:event:269-281",
+      "id_passage": "CASE_044/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 269,
+      "fin": 281,
+      "debut_original": 462,
+      "fin_original": 474
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#03:event:15-22",
+      "id_passage": "CASE_044/interview_005#03",
+      "doublon_de": null,
+      "action": "associer",
+      "predicat": "associé",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je suis ancien associé à Galerie du Passage.",
+      "debut": 15,
+      "fin": 22,
+      "debut_original": 574,
+      "fin_original": 581
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#03:event:58-63",
+      "id_passage": "CASE_044/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 58,
+      "fin": 63,
+      "debut_original": 617,
+      "fin_original": 622
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#07:event:28-36",
+      "id_passage": "CASE_044/interview_005#07",
+      "doublon_de": null,
+      "action": "confirmer",
+      "predicat": "confirme",
+      "participants": [
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "le lien revendiqué",
+          "valeur_normalisee": "le lien revendiqué"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 28,
+      "fin": 36,
+      "debut_original": 1130,
+      "fin_original": 1138
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#07:event:73-80",
+      "id_passage": "CASE_044/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 73,
+      "fin": 80,
+      "debut_original": 1175,
+      "fin_original": 1182
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#07:event:110-120",
+      "id_passage": "CASE_044/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 110,
+      "fin": 120,
+      "debut_original": 1212,
+      "fin_original": 1222
+    },
+    {
+      "id_evenement": "CASE_044/interview_005#07:event:124-129",
+      "id_passage": "CASE_044/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le registre d'état civil ne confirme pas encore le lien revendiqué Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 124,
+      "fin": 129,
+      "debut_original": 1226,
+      "fin_original": 1231
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_044/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_044/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_044/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#01:event:45-53:relation:3",
+      "id_evenement": "CASE_044/interview_005#01:event:45-53",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_044/interview_005#01:entity:72-90:location",
+      "valeur_cible": "Galerie du Passage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_044/interview_005#01",
+      "debut_original": 265,
+      "fin_original": 283
+    },
+    {
+      "id_relation": "CASE_044/interview_005#01:event:97-105:relation:4",
+      "id_evenement": "CASE_044/interview_005#01:event:97-105",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#01:event:138-146:relation:5",
+      "id_evenement": "CASE_044/interview_005#01:event:138-146",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lien revendiqué",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#01:event:138-146:relation:6",
+      "id_evenement": "CASE_044/interview_005#01:event:138-146",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#01:event:200-206:relation:7",
+      "id_evenement": "CASE_044/interview_005#01:event:200-206",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#01:event:228-238:relation:8",
+      "id_evenement": "CASE_044/interview_005#01:event:228-238",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#03:event:15-22:relation:9",
+      "id_evenement": "CASE_044/interview_005#03:event:15-22",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#03:event:58-63:relation:10",
+      "id_evenement": "CASE_044/interview_005#03:event:58-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#03:event:58-63:relation:11",
+      "id_evenement": "CASE_044/interview_005#03:event:58-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#07:event:28-36:relation:12",
+      "id_evenement": "CASE_044/interview_005#07:event:28-36",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#07:event:28-36:relation:13",
+      "id_evenement": "CASE_044/interview_005#07:event:28-36",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lien revendiqué",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#07:event:73-80:relation:14",
+      "id_evenement": "CASE_044/interview_005#07:event:73-80",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_044/interview_005#07:event:124-129:relation:15",
+      "id_evenement": "CASE_044/interview_005#07:event:124-129",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_044/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

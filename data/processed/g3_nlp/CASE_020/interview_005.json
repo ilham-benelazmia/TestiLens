@@ -1,0 +1,635 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_020",
+  "id_entretien": "CASE_020/interview_005",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_020",
+      "titre": "La Signature jumelle",
+      "categorie": "Fraudes financières",
+      "date_faits_texte": "10 juin 2025",
+      "date_faits": "2025-06-10",
+      "site": "Galerie du Passage",
+      "voie": "avenue du Parc",
+      "incident": "contrats présentant une signature similaire",
+      "personne_centrale": "Nabil Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:38.361113"
+    },
+    "entretien": {
+      "id_entretien": "CASE_020/interview_005",
+      "id_dossier": "CASE_020",
+      "id_personne": "CASE_020/P5",
+      "code_entretien": "interview_005",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:38.614855",
+      "transcription_originale": "CASE_020 — Entretien interview_005\nAnas Mouline | membre du conseil | Déclaration fictive\nIdentification\nNom — Anas Mouline\nRôle — membre du conseil\nAffaire — CASE_020 — La Signature jumelle\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que la personne\ndont la signature est copiée conteste avoir signé. Cette vérification ne permet pas, à elle seule, d'identifier la personne\nresponsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis membre du conseil à Galerie du Passage. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que la personne dont la signature est copiée conteste avoir signé. Cette vérification ne\npermet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — la personne dont la signature est copiée conteste avoir signé\nJe ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_020/interview_005.pdf",
+      "sha256": "98cc6e9243e7c63bc275fbdc1eeb32a3792fceba0cfe636c40bd72fcd093070d"
+    },
+    "personne": {
+      "id_personne": "CASE_020/P5",
+      "id_dossier": "CASE_020",
+      "nom": "Anas Mouline",
+      "role": "membre du conseil",
+      "perimetre_connaissance": "Constat postérieur et limité; aucune attribution de responsabilité."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_020 — Entretien interview_005\nAnas Mouline | membre du conseil | Déclaration fictive\nIdentification\nNom — Anas Mouline\nRôle — membre du conseil\nAffaire — CASE_020 — La Signature jumelle\nDéclaration\nJ'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que la personne\ndont la signature est copiée conteste avoir signé. Cette vérification ne permet pas, à elle seule, d'identifier la personne\nresponsable ni de reconstituer toute la séquence.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis membre du conseil à Galerie du Passage. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — J'ai été sollicité après le signalement pour vérifier un point précis à\nGalerie du Passage. J'ai constaté que la personne dont la signature est copiée conteste avoir signé. Cette vérification ne\npermet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.\nQuelle information ne pouvez-vous pas confirmer ? — la personne dont la signature est copiée conteste avoir signé\nJe ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConstat postérieur et limité; aucune attribution de responsabilité.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_020/interview_005#01",
+        "id_entretien": "CASE_020/interview_005",
+        "id_dossier": "CASE_020",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que la personne dont la signature est copiée conteste avoir signé. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 203,
+        "fin": 498,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_005#02",
+        "id_entretien": "CASE_020/interview_005",
+        "id_dossier": "CASE_020",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 521,
+        "fin": 561,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_005#03",
+        "id_entretien": "CASE_020/interview_005",
+        "id_dossier": "CASE_020",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis membre du conseil à Galerie du Passage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 564,
+        "fin": 714,
+        "id_passage_question": "CASE_020/interview_005#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_005#04",
+        "id_entretien": "CASE_020/interview_005",
+        "id_dossier": "CASE_020",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 715,
+        "fin": 754,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_005#05",
+        "id_entretien": "CASE_020/interview_005",
+        "id_dossier": "CASE_020",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage. J'ai constaté que la personne dont la signature est copiée conteste avoir signé. Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+        "debut": 757,
+        "fin": 1052,
+        "id_passage_question": "CASE_020/interview_005#04",
+        "doublon_de": "CASE_020/interview_005#01"
+      },
+      {
+        "id_passage": "CASE_020/interview_005#06",
+        "id_entretien": "CASE_020/interview_005",
+        "id_dossier": "CASE_020",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1053,
+        "fin": 1102,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_020/interview_005#07",
+        "id_entretien": "CASE_020/interview_005",
+        "id_dossier": "CASE_020",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1105,
+        "fin": 1244,
+        "id_passage_question": "CASE_020/interview_005#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_020/interview_005#01:entity:72-90:location",
+      "texte": "Galerie du Passage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Galerie du Passage",
+      "valeur_normalisee": "galerie du passage",
+      "statut_normalisation": "normalized",
+      "debut": 72,
+      "fin": 90,
+      "debut_original": 275,
+      "fin_original": 293,
+      "id_passage": "CASE_020/interview_005#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_020/interview_005#01:event:9-18",
+      "id_passage": "CASE_020/interview_005#01",
+      "doublon_de": null,
+      "action": "solliciter",
+      "predicat": "sollicité",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 9,
+      "fin": 18,
+      "debut_original": 212,
+      "fin_original": 221
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#01:event:45-53",
+      "id_passage": "CASE_020/interview_005#01",
+      "doublon_de": null,
+      "action": "vérifier",
+      "predicat": "vérifier",
+      "participants": [
+        {
+          "valeur_originale": "un point précis",
+          "valeur_normalisee": "un point précis"
+        }
+      ],
+      "lieux_cites": [
+        "Galerie du Passage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai été sollicité après le signalement pour vérifier un point précis à Galerie du Passage.",
+      "debut": 45,
+      "fin": 53,
+      "debut_original": 248,
+      "fin_original": 256
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#01:event:97-105",
+      "id_passage": "CASE_020/interview_005#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que la personne dont la signature est copiée conteste avoir signé.",
+      "debut": 97,
+      "fin": 105,
+      "debut_original": 300,
+      "fin_original": 308
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#01:event:144-150",
+      "id_passage": "CASE_020/interview_005#01",
+      "doublon_de": null,
+      "action": "copier",
+      "predicat": "copiée",
+      "participants": [
+        {
+          "valeur_originale": "la personne",
+          "valeur_normalisee": "la personne"
+        },
+        {
+          "valeur_originale": "la signature",
+          "valeur_normalisee": "la signature"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que la personne dont la signature est copiée conteste avoir signé.",
+      "debut": 144,
+      "fin": 150,
+      "debut_original": 347,
+      "fin_original": 353
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#01:event:151-159",
+      "id_passage": "CASE_020/interview_005#01",
+      "doublon_de": null,
+      "action": "conteste",
+      "predicat": "conteste",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que la personne dont la signature est copiée conteste avoir signé.",
+      "debut": 151,
+      "fin": 159,
+      "debut_original": 354,
+      "fin_original": 362
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#01:event:166-171",
+      "id_passage": "CASE_020/interview_005#01",
+      "doublon_de": null,
+      "action": "signer",
+      "predicat": "signé",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai constaté que la personne dont la signature est copiée conteste avoir signé.",
+      "debut": 166,
+      "fin": 171,
+      "debut_original": 369,
+      "fin_original": 374
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#01:event:195-201",
+      "id_passage": "CASE_020/interview_005#01",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permet",
+      "participants": [
+        {
+          "valeur_originale": "Cette vérification",
+          "valeur_normalisee": "cette vérification"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 195,
+      "fin": 201,
+      "debut_original": 398,
+      "fin_original": 404
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#01:event:223-233",
+      "id_passage": "CASE_020/interview_005#01",
+      "doublon_de": null,
+      "action": "identifier",
+      "predicat": "identifier",
+      "participants": [
+        {
+          "valeur_originale": "la personne responsable",
+          "valeur_normalisee": "la personne responsable"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 223,
+      "fin": 233,
+      "debut_original": 426,
+      "fin_original": 436
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#01:event:264-276",
+      "id_passage": "CASE_020/interview_005#01",
+      "doublon_de": null,
+      "action": "reconstituer",
+      "predicat": "reconstituer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette vérification ne permet pas, à elle seule, d'identifier la personne responsable ni de reconstituer toute la séquence.",
+      "debut": 264,
+      "fin": 276,
+      "debut_original": 467,
+      "fin_original": 479
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#03:event:61-66",
+      "id_passage": "CASE_020/interview_005#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 61,
+      "fin": 66,
+      "debut_original": 625,
+      "fin_original": 630
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#07:event:34-40",
+      "id_passage": "CASE_020/interview_005#07",
+      "doublon_de": null,
+      "action": "copier",
+      "predicat": "copiée",
+      "participants": [
+        {
+          "valeur_originale": "la personne",
+          "valeur_normalisee": "la personne"
+        },
+        {
+          "valeur_originale": "la signature",
+          "valeur_normalisee": "la signature"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 34,
+      "fin": 40,
+      "debut_original": 1139,
+      "fin_original": 1145
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#07:event:41-49",
+      "id_passage": "CASE_020/interview_005#07",
+      "doublon_de": null,
+      "action": "conteste",
+      "predicat": "conteste",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 41,
+      "fin": 49,
+      "debut_original": 1146,
+      "fin_original": 1154
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#07:event:56-61",
+      "id_passage": "CASE_020/interview_005#07",
+      "doublon_de": null,
+      "action": "signer",
+      "predicat": "signé",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 56,
+      "fin": 61,
+      "debut_original": 1161,
+      "fin_original": 1166
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#07:event:68-75",
+      "id_passage": "CASE_020/interview_005#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 68,
+      "fin": 75,
+      "debut_original": 1173,
+      "fin_original": 1180
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#07:event:105-115",
+      "id_passage": "CASE_020/interview_005#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 105,
+      "fin": 115,
+      "debut_original": 1210,
+      "fin_original": 1220
+    },
+    {
+      "id_evenement": "CASE_020/interview_005#07:event:119-124",
+      "id_passage": "CASE_020/interview_005#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne dont la signature est copiée conteste avoir signé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 119,
+      "fin": 124,
+      "debut_original": 1224,
+      "fin_original": 1229
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_020/interview_005#01:event:9-18:relation:1",
+      "id_evenement": "CASE_020/interview_005#01:event:9-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#01:event:45-53:relation:2",
+      "id_evenement": "CASE_020/interview_005#01:event:45-53",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un point précis",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#01:event:45-53:relation:3",
+      "id_evenement": "CASE_020/interview_005#01:event:45-53",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_020/interview_005#01:entity:72-90:location",
+      "valeur_cible": "Galerie du Passage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_020/interview_005#01",
+      "debut_original": 275,
+      "fin_original": 293
+    },
+    {
+      "id_relation": "CASE_020/interview_005#01:event:97-105:relation:4",
+      "id_evenement": "CASE_020/interview_005#01:event:97-105",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#01:event:144-150:relation:5",
+      "id_evenement": "CASE_020/interview_005#01:event:144-150",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#01:event:144-150:relation:6",
+      "id_evenement": "CASE_020/interview_005#01:event:144-150",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la signature",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#01:event:195-201:relation:7",
+      "id_evenement": "CASE_020/interview_005#01:event:195-201",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette vérification",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#01:event:223-233:relation:8",
+      "id_evenement": "CASE_020/interview_005#01:event:223-233",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne responsable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#03:event:61-66:relation:9",
+      "id_evenement": "CASE_020/interview_005#03:event:61-66",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#03:event:61-66:relation:10",
+      "id_evenement": "CASE_020/interview_005#03:event:61-66",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#07:event:34-40:relation:11",
+      "id_evenement": "CASE_020/interview_005#07:event:34-40",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#07:event:34-40:relation:12",
+      "id_evenement": "CASE_020/interview_005#07:event:34-40",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la signature",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#07:event:68-75:relation:13",
+      "id_evenement": "CASE_020/interview_005#07:event:68-75",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_020/interview_005#07:event:119-124:relation:14",
+      "id_evenement": "CASE_020/interview_005#07:event:119-124",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_020/interview_005#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

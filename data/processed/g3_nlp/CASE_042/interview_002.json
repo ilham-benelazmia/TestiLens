@@ -1,0 +1,613 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_042",
+  "id_entretien": "CASE_042/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_042",
+      "titre": "Le Signal rouge",
+      "categorie": "Incendies et sabotages",
+      "date_faits_texte": "26 mai 2025",
+      "date_faits": "2025-05-26",
+      "site": "Domaine des Cyprès",
+      "voie": "quai des Brumes",
+      "incident": "feu dans une station relais",
+      "personne_centrale": "Karim Idrissi",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:44.869175"
+    },
+    "entretien": {
+      "id_entretien": "CASE_042/interview_002",
+      "id_dossier": "CASE_042",
+      "id_personne": "CASE_042/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:44.964038",
+      "transcription_originale": "CASE_042 — Entretien interview_002\nSalma Gharbi | technicien de maintenance | Déclaration fictive\nIdentification\nNom — Salma Gharbi\nRôle — technicien de maintenance\nAffaire — CASE_042 — Le Signal rouge\nDéclaration\nMon intervention concerne les traces conservées à Domaine des Cyprès. Le document que j'ai consulté indique : une\ntrappe technique a été retrouvée ouverte. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Karim Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien de maintenance à Domaine des Cyprès. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Domaine des\nCyprès. Le document que j'ai consulté indique : une trappe technique a été retrouvée ouverte. Cette information provient\ndu registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Karim\nIdrissi au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le badge utilisé appartient à un ancien prestataire Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_042/interview_002.pdf",
+      "sha256": "4b8864d3152ce6e5c28f71e12f07897d8a0ea3744a3085da4e8626c30eba211a"
+    },
+    "personne": {
+      "id_personne": "CASE_042/P2",
+      "id_dossier": "CASE_042",
+      "nom": "Salma Gharbi",
+      "role": "technicien de maintenance",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_042 — Entretien interview_002\nSalma Gharbi | technicien de maintenance | Déclaration fictive\nIdentification\nNom — Salma Gharbi\nRôle — technicien de maintenance\nAffaire — CASE_042 — Le Signal rouge\nDéclaration\nMon intervention concerne les traces conservées à Domaine des Cyprès. Le document que j'ai consulté indique : une\ntrappe technique a été retrouvée ouverte. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Karim Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien de maintenance à Domaine des Cyprès. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Domaine des\nCyprès. Le document que j'ai consulté indique : une trappe technique a été retrouvée ouverte. Cette information provient\ndu registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Karim\nIdrissi au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le badge utilisé appartient à un ancien prestataire Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_042/interview_002#01",
+        "id_entretien": "CASE_042/interview_002",
+        "id_dossier": "CASE_042",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Domaine des Cyprès. Le document que j'ai consulté indique : une trappe technique a été retrouvée ouverte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Karim Idrissi au moment précis des faits.",
+        "debut": 214,
+        "fin": 552,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_042/interview_002#02",
+        "id_entretien": "CASE_042/interview_002",
+        "id_dossier": "CASE_042",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 575,
+        "fin": 615,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_042/interview_002#03",
+        "id_entretien": "CASE_042/interview_002",
+        "id_dossier": "CASE_042",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis technicien de maintenance à Domaine des Cyprès. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 618,
+        "fin": 776,
+        "id_passage_question": "CASE_042/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_042/interview_002#04",
+        "id_entretien": "CASE_042/interview_002",
+        "id_dossier": "CASE_042",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 777,
+        "fin": 816,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_042/interview_002#05",
+        "id_entretien": "CASE_042/interview_002",
+        "id_dossier": "CASE_042",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Domaine des Cyprès. Le document que j'ai consulté indique : une trappe technique a été retrouvée ouverte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Karim Idrissi au moment précis des faits.",
+        "debut": 819,
+        "fin": 1157,
+        "id_passage_question": "CASE_042/interview_002#04",
+        "doublon_de": "CASE_042/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_042/interview_002#06",
+        "id_entretien": "CASE_042/interview_002",
+        "id_dossier": "CASE_042",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1158,
+        "fin": 1207,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_042/interview_002#07",
+        "id_entretien": "CASE_042/interview_002",
+        "id_dossier": "CASE_042",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le badge utilisé appartient à un ancien prestataire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1210,
+        "fin": 1339,
+        "id_passage_question": "CASE_042/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_042/interview_002#01:entity:50-68:location",
+      "texte": "Domaine des Cyprès",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Domaine des Cyprès",
+      "valeur_normalisee": "domaine des cyprès",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 68,
+      "debut_original": 264,
+      "fin_original": 282,
+      "id_passage": "CASE_042/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_042/interview_002#01:entity:297-310:person",
+      "texte": "Karim Idrissi",
+      "type_entite": "PERSON",
+      "valeur_originale": "Karim Idrissi",
+      "valeur_normalisee": "karim idrissi",
+      "statut_normalisation": "normalized",
+      "debut": 297,
+      "fin": 310,
+      "debut_original": 511,
+      "fin_original": 524,
+      "id_passage": "CASE_042/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_042/interview_002#01:event:37-47",
+      "id_passage": "CASE_042/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Domaine des Cyprès"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Domaine des Cyprès.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 251,
+      "fin_original": 261
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#01:event:91-99",
+      "id_passage": "CASE_042/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : une trappe technique a été retrouvée ouverte.",
+      "debut": 91,
+      "fin": 99,
+      "debut_original": 305,
+      "fin_original": 313
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#01:event:100-107",
+      "id_passage": "CASE_042/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : une trappe technique a été retrouvée ouverte.",
+      "debut": 100,
+      "fin": 107,
+      "debut_original": 314,
+      "fin_original": 321
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#01:event:147-154",
+      "id_passage": "CASE_042/interview_002#01",
+      "doublon_de": null,
+      "action": "ouvrir",
+      "predicat": "ouverte",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : une trappe technique a été retrouvée ouverte.",
+      "debut": 147,
+      "fin": 154,
+      "debut_original": 361,
+      "fin_original": 368
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#01:event:174-182",
+      "id_passage": "CASE_042/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 174,
+      "fin": 182,
+      "debut_original": 388,
+      "fin_original": 396
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#01:event:229-240",
+      "id_passage": "CASE_042/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 229,
+      "fin": 240,
+      "debut_original": 443,
+      "fin_original": 454
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#01:event:294-296",
+      "id_passage": "CASE_042/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Karim Idrissi",
+          "valeur_normalisee": "karim idrissi"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Karim Idrissi au moment précis des faits.",
+      "debut": 294,
+      "fin": 296,
+      "debut_original": 508,
+      "fin_original": 510
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#03:event:69-74",
+      "id_passage": "CASE_042/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 69,
+      "fin": 74,
+      "debut_original": 687,
+      "fin_original": 692
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#07:event:17-27",
+      "id_passage": "CASE_042/interview_002#07",
+      "doublon_de": null,
+      "action": "appartenir",
+      "predicat": "appartient",
+      "participants": [
+        {
+          "valeur_originale": "le badge",
+          "valeur_normalisee": "le badge"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le badge utilisé appartient à un ancien prestataire",
+      "debut": 17,
+      "fin": 27,
+      "debut_original": 1227,
+      "fin_original": 1237
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#07:event:58-65",
+      "id_passage": "CASE_042/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 58,
+      "fin": 65,
+      "debut_original": 1268,
+      "fin_original": 1275
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#07:event:95-105",
+      "id_passage": "CASE_042/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 95,
+      "fin": 105,
+      "debut_original": 1305,
+      "fin_original": 1315
+    },
+    {
+      "id_evenement": "CASE_042/interview_002#07:event:109-114",
+      "id_passage": "CASE_042/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 109,
+      "fin": 114,
+      "debut_original": 1319,
+      "fin_original": 1324
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_042/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_042/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_042/interview_002#01:entity:50-68:location",
+      "valeur_cible": "Domaine des Cyprès",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": 264,
+      "fin_original": 282
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:91-99:relation:2",
+      "id_evenement": "CASE_042/interview_002#01:event:91-99",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:91-99:relation:3",
+      "id_evenement": "CASE_042/interview_002#01:event:91-99",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:100-107:relation:4",
+      "id_evenement": "CASE_042/interview_002#01:event:100-107",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:174-182:relation:5",
+      "id_evenement": "CASE_042/interview_002#01:event:174-182",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:174-182:relation:6",
+      "id_evenement": "CASE_042/interview_002#01:event:174-182",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:174-182:relation:7",
+      "id_evenement": "CASE_042/interview_002#01:event:174-182",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:174-182:relation:8",
+      "id_evenement": "CASE_042/interview_002#01:event:174-182",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:229-240:relation:9",
+      "id_evenement": "CASE_042/interview_002#01:event:229-240",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:294-296:relation:10",
+      "id_evenement": "CASE_042/interview_002#01:event:294-296",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#01:event:294-296:relation:11",
+      "id_evenement": "CASE_042/interview_002#01:event:294-296",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_042/interview_002#01:entity:297-310:person",
+      "valeur_cible": "Karim Idrissi",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#01",
+      "debut_original": 511,
+      "fin_original": 524
+    },
+    {
+      "id_relation": "CASE_042/interview_002#03:event:69-74:relation:12",
+      "id_evenement": "CASE_042/interview_002#03:event:69-74",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#03:event:69-74:relation:13",
+      "id_evenement": "CASE_042/interview_002#03:event:69-74",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#07:event:17-27:relation:14",
+      "id_evenement": "CASE_042/interview_002#07:event:17-27",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le badge",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#07:event:58-65:relation:15",
+      "id_evenement": "CASE_042/interview_002#07:event:58-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_042/interview_002#07:event:109-114:relation:16",
+      "id_evenement": "CASE_042/interview_002#07:event:109-114",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_042/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

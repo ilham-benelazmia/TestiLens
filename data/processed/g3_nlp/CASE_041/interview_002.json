@@ -1,0 +1,659 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_041",
+  "id_entretien": "CASE_041/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_041",
+      "titre": "La Maison sans fumée",
+      "categorie": "Incendies et sabotages",
+      "date_faits_texte": "23 mai 2025",
+      "date_faits": "2025-05-23",
+      "site": "Théâtre du Rivage",
+      "voie": "rue des Forges",
+      "incident": "dégâts thermiques dans une maison sans fumée visible",
+      "personne_centrale": "Nadia El Mansouri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:44.620519"
+    },
+    "entretien": {
+      "id_entretien": "CASE_041/interview_002",
+      "id_dossier": "CASE_041",
+      "id_personne": "CASE_041/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:44.748833",
+      "transcription_originale": "CASE_041 — Entretien interview_002\nYanis Kettani | technicien de maintenance | Déclaration fictive\nIdentification\nNom — Yanis Kettani\nRôle — technicien de maintenance\nAffaire — CASE_041 — La Maison sans fumée\nDéclaration\nMon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : le\ncompteur électrique n'a pas disjoncté. Cette information provient du registre ou du support de travail auquel j'avais accès,\net non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien de maintenance à Théâtre du Rivage. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Théâtre du Rivage.\nLe document que j'ai consulté indique : le compteur électrique n'a pas disjoncté. Cette information provient du registre ou\ndu support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au\nmoment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — l'expert n'a pas encore établi le mécanisme de départ Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_041/interview_002.pdf",
+      "sha256": "adbfacc2084f0be00ea3af09cb1aac5a313005caf7eb06427196324d4d6aa5c4"
+    },
+    "personne": {
+      "id_personne": "CASE_041/P2",
+      "id_dossier": "CASE_041",
+      "nom": "Yanis Kettani",
+      "role": "technicien de maintenance",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_041 — Entretien interview_002\nYanis Kettani | technicien de maintenance | Déclaration fictive\nIdentification\nNom — Yanis Kettani\nRôle — technicien de maintenance\nAffaire — CASE_041 — La Maison sans fumée\nDéclaration\nMon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : le\ncompteur électrique n'a pas disjoncté. Cette information provient du registre ou du support de travail auquel j'avais accès,\net non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien de maintenance à Théâtre du Rivage. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Théâtre du Rivage.\nLe document que j'ai consulté indique : le compteur électrique n'a pas disjoncté. Cette information provient du registre ou\ndu support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au\nmoment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — l'expert n'a pas encore établi le mécanisme de départ Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_041/interview_002#01",
+        "id_entretien": "CASE_041/interview_002",
+        "id_dossier": "CASE_041",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : le compteur électrique n'a pas disjoncté. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis des faits.",
+        "debut": 221,
+        "fin": 558,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_041/interview_002#02",
+        "id_entretien": "CASE_041/interview_002",
+        "id_dossier": "CASE_041",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 581,
+        "fin": 621,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_041/interview_002#03",
+        "id_entretien": "CASE_041/interview_002",
+        "id_dossier": "CASE_041",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis technicien de maintenance à Théâtre du Rivage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 624,
+        "fin": 781,
+        "id_passage_question": "CASE_041/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_041/interview_002#04",
+        "id_entretien": "CASE_041/interview_002",
+        "id_dossier": "CASE_041",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 782,
+        "fin": 821,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_041/interview_002#05",
+        "id_entretien": "CASE_041/interview_002",
+        "id_dossier": "CASE_041",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : le compteur électrique n'a pas disjoncté. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis des faits.",
+        "debut": 824,
+        "fin": 1161,
+        "id_passage_question": "CASE_041/interview_002#04",
+        "doublon_de": "CASE_041/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_041/interview_002#06",
+        "id_entretien": "CASE_041/interview_002",
+        "id_dossier": "CASE_041",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1162,
+        "fin": 1211,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_041/interview_002#07",
+        "id_entretien": "CASE_041/interview_002",
+        "id_dossier": "CASE_041",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "l'expert n'a pas encore établi le mécanisme de départ Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1214,
+        "fin": 1345,
+        "id_passage_question": "CASE_041/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_041/interview_002#01:entity:50-67:location",
+      "texte": "Théâtre du Rivage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Théâtre du Rivage",
+      "valeur_normalisee": "théâtre du rivage",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 67,
+      "debut_original": 271,
+      "fin_original": 288,
+      "id_passage": "CASE_041/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_041/interview_002#01:entity:292-309:person",
+      "texte": "Nadia El Mansouri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Nadia El Mansouri",
+      "valeur_normalisee": "nadia el mansouri",
+      "statut_normalisation": "normalized",
+      "debut": 292,
+      "fin": 309,
+      "debut_original": 513,
+      "fin_original": 530,
+      "id_passage": "CASE_041/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_041/interview_002#01:event:37-47",
+      "id_passage": "CASE_041/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Théâtre du Rivage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Théâtre du Rivage.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 258,
+      "fin_original": 268
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#01:event:90-98",
+      "id_passage": "CASE_041/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le compteur électrique n'a pas disjoncté.",
+      "debut": 90,
+      "fin": 98,
+      "debut_original": 311,
+      "fin_original": 319
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#01:event:99-106",
+      "id_passage": "CASE_041/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le compteur électrique n'a pas disjoncté.",
+      "debut": 99,
+      "fin": 106,
+      "debut_original": 320,
+      "fin_original": 327
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#01:event:140-149",
+      "id_passage": "CASE_041/interview_002#01",
+      "doublon_de": null,
+      "action": "disjoncter",
+      "predicat": "disjoncté",
+      "participants": [
+        {
+          "valeur_originale": "le compteur électrique",
+          "valeur_normalisee": "le compteur électrique"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le compteur électrique n'a pas disjoncté.",
+      "debut": 140,
+      "fin": 149,
+      "debut_original": 361,
+      "fin_original": 370
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#01:event:169-177",
+      "id_passage": "CASE_041/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 169,
+      "fin": 177,
+      "debut_original": 390,
+      "fin_original": 398
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#01:event:224-235",
+      "id_passage": "CASE_041/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 224,
+      "fin": 235,
+      "debut_original": 445,
+      "fin_original": 456
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#01:event:289-291",
+      "id_passage": "CASE_041/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Nadia",
+          "valeur_normalisee": "nadia"
+        },
+        {
+          "valeur_originale": "El Mansouri",
+          "valeur_normalisee": "el mansouri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Nadia El Mansouri au moment précis des faits.",
+      "debut": 289,
+      "fin": 291,
+      "debut_original": 510,
+      "fin_original": 512
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#03:event:68-73",
+      "id_passage": "CASE_041/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 68,
+      "fin": 73,
+      "debut_original": 692,
+      "fin_original": 697
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#07:event:24-30",
+      "id_passage": "CASE_041/interview_002#07",
+      "doublon_de": null,
+      "action": "établir",
+      "predicat": "établi",
+      "participants": [
+        {
+          "valeur_originale": "l'expert",
+          "valeur_normalisee": "l'expert"
+        },
+        {
+          "valeur_originale": "le mécanisme",
+          "valeur_normalisee": "le mécanisme"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'expert n'a pas encore établi le mécanisme de départ",
+      "debut": 24,
+      "fin": 30,
+      "debut_original": 1238,
+      "fin_original": 1244
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#07:event:60-67",
+      "id_passage": "CASE_041/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 60,
+      "fin": 67,
+      "debut_original": 1274,
+      "fin_original": 1281
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#07:event:97-107",
+      "id_passage": "CASE_041/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 97,
+      "fin": 107,
+      "debut_original": 1311,
+      "fin_original": 1321
+    },
+    {
+      "id_evenement": "CASE_041/interview_002#07:event:111-116",
+      "id_passage": "CASE_041/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 111,
+      "fin": 116,
+      "debut_original": 1325,
+      "fin_original": 1330
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_041/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_041/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_041/interview_002#01:entity:50-67:location",
+      "valeur_cible": "Théâtre du Rivage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": 271,
+      "fin_original": 288
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:90-98:relation:2",
+      "id_evenement": "CASE_041/interview_002#01:event:90-98",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:90-98:relation:3",
+      "id_evenement": "CASE_041/interview_002#01:event:90-98",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:99-106:relation:4",
+      "id_evenement": "CASE_041/interview_002#01:event:99-106",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:140-149:relation:5",
+      "id_evenement": "CASE_041/interview_002#01:event:140-149",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le compteur électrique",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:169-177:relation:6",
+      "id_evenement": "CASE_041/interview_002#01:event:169-177",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:169-177:relation:7",
+      "id_evenement": "CASE_041/interview_002#01:event:169-177",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:169-177:relation:8",
+      "id_evenement": "CASE_041/interview_002#01:event:169-177",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:169-177:relation:9",
+      "id_evenement": "CASE_041/interview_002#01:event:169-177",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:224-235:relation:10",
+      "id_evenement": "CASE_041/interview_002#01:event:224-235",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:289-291:relation:11",
+      "id_evenement": "CASE_041/interview_002#01:event:289-291",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:289-291:relation:12",
+      "id_evenement": "CASE_041/interview_002#01:event:289-291",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Nadia",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#01:event:289-291:relation:13",
+      "id_evenement": "CASE_041/interview_002#01:event:289-291",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "El Mansouri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#03:event:68-73:relation:14",
+      "id_evenement": "CASE_041/interview_002#03:event:68-73",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#03:event:68-73:relation:15",
+      "id_evenement": "CASE_041/interview_002#03:event:68-73",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#07:event:24-30:relation:16",
+      "id_evenement": "CASE_041/interview_002#07:event:24-30",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'expert",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#07:event:24-30:relation:17",
+      "id_evenement": "CASE_041/interview_002#07:event:24-30",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le mécanisme",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#07:event:60-67:relation:18",
+      "id_evenement": "CASE_041/interview_002#07:event:60-67",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_041/interview_002#07:event:111-116:relation:19",
+      "id_evenement": "CASE_041/interview_002#07:event:111-116",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_041/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

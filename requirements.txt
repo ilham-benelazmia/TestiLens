@@ -1,5 +1,21 @@
-pdfplumber>=0.11
-SQLAlchemy>=2.0
-pytest>=8.0
+# ---- G2 : ingestion (PDF -> SQLite) -------------------------------------------
+pdfplumber>=0.11          # main PDF reader (src/ingestion/pdf_reader.py)
+pypdf>=4.0                # fallback PDF reader, imported by pdf_reader.py
+SQLAlchemy>=2.0           # database layer
+
+# ---- G3 : NLP -----------------------------------------------------------------
 spacy>=3.8,<3.9
 fr-core-news-sm @ https://github.com/explosion/spacy-models/releases/download/fr_core_news_sm-3.8.0/fr_core_news_sm-3.8.0-py3-none-any.whl
+
+# ---- G4 : RAG -----------------------------------------------------------------
+numpy>=1.26               # vector store (src/rag/indexing/vector_store.py); also installed by spaCy
+
+# ---- Tests --------------------------------------------------------------------
+pytest>=8.0
+
+# ---- NOT installed with pip ---------------------------------------------------
+# Ollama is a separate application (https://ollama.com/download). It provides:
+#   - llama3.2  : answer generation   -> ollama pull llama3.2
+#   - bge-m3    : embeddings          -> ollama pull bge-m3
+# The project talks to it over HTTP with the standard library (urllib), so the
+# "ollama" Python package is not needed.

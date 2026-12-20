@@ -1,0 +1,619 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_007",
+  "id_entretien": "CASE_007/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_007",
+      "titre": "La Valise restée ouverte",
+      "categorie": "Disparitions",
+      "date_faits_texte": "21 juin 2025",
+      "date_faits": "2025-06-21",
+      "site": "Bureau des Archives",
+      "voie": "place des Tisserands",
+      "incident": "disparition avant un trajet ferroviaire",
+      "personne_centrale": "Yasmine Berrada",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:35.043189"
+    },
+    "entretien": {
+      "id_entretien": "CASE_007/interview_002",
+      "id_dossier": "CASE_007",
+      "id_personne": "CASE_007/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:35.161310",
+      "transcription_originale": "CASE_007 — Entretien interview_002\nAnas Ouhaddou | agent de gare | Déclaration fictive\nIdentification\nNom — Anas Ouhaddou\nRôle — agent de gare\nAffaire — CASE_007 — La Valise restée ouverte\nDéclaration\nMon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : un\nbagage étiqueté au nom de la personne est resté dans la consigne 18. Cette information provient du registre ou du\nsupport de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au\nmoment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent de gare à Bureau des Archives. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Bureau des\nArchives. Le document que j'ai consulté indique : un bagage étiqueté au nom de la personne est resté dans la consigne\n18. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de\nl'incident. Je n'ai pas vu Yasmine Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — aucun billet composté n'a été retrouvé à ce stade Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_007/interview_002.pdf",
+      "sha256": "57863247273cc1c7538fca9205007254ad5776998799ee02ed46e8cb90bad461"
+    },
+    "personne": {
+      "id_personne": "CASE_007/P2",
+      "id_dossier": "CASE_007",
+      "nom": "Anas Ouhaddou",
+      "role": "agent de gare",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_007 — Entretien interview_002\nAnas Ouhaddou | agent de gare | Déclaration fictive\nIdentification\nNom — Anas Ouhaddou\nRôle — agent de gare\nAffaire — CASE_007 — La Valise restée ouverte\nDéclaration\nMon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : un\nbagage étiqueté au nom de la personne est resté dans la consigne 18. Cette information provient du registre ou du\nsupport de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au\nmoment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent de gare à Bureau des Archives. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Bureau des\nArchives. Le document que j'ai consulté indique : un bagage étiqueté au nom de la personne est resté dans la consigne\n18. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de\nl'incident. Je n'ai pas vu Yasmine Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — aucun billet composté n'a été retrouvé à ce stade Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_007/interview_002#01",
+        "id_entretien": "CASE_007/interview_002",
+        "id_dossier": "CASE_007",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : un bagage étiqueté au nom de la personne est resté dans la consigne 18. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au moment précis des faits.",
+        "debut": 201,
+        "fin": 568,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_007/interview_002#02",
+        "id_entretien": "CASE_007/interview_002",
+        "id_dossier": "CASE_007",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 591,
+        "fin": 631,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_007/interview_002#03",
+        "id_entretien": "CASE_007/interview_002",
+        "id_dossier": "CASE_007",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis agent de gare à Bureau des Archives. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 634,
+        "fin": 781,
+        "id_passage_question": "CASE_007/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_007/interview_002#04",
+        "id_entretien": "CASE_007/interview_002",
+        "id_dossier": "CASE_007",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 782,
+        "fin": 821,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_007/interview_002#05",
+        "id_entretien": "CASE_007/interview_002",
+        "id_dossier": "CASE_007",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Bureau des Archives. Le document que j'ai consulté indique : un bagage étiqueté au nom de la personne est resté dans la consigne 18. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au moment précis des faits.",
+        "debut": 824,
+        "fin": 1191,
+        "id_passage_question": "CASE_007/interview_002#04",
+        "doublon_de": "CASE_007/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_007/interview_002#06",
+        "id_entretien": "CASE_007/interview_002",
+        "id_dossier": "CASE_007",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1192,
+        "fin": 1241,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_007/interview_002#07",
+        "id_entretien": "CASE_007/interview_002",
+        "id_dossier": "CASE_007",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "aucun billet composté n'a été retrouvé à ce stade Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1244,
+        "fin": 1371,
+        "id_passage_question": "CASE_007/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_007/interview_002#01:entity:324-339:person",
+      "texte": "Yasmine Berrada",
+      "type_entite": "PERSON",
+      "valeur_originale": "Yasmine Berrada",
+      "valeur_normalisee": "yasmine berrada",
+      "statut_normalisation": "normalized",
+      "debut": 324,
+      "fin": 339,
+      "debut_original": 525,
+      "fin_original": 540,
+      "id_passage": "CASE_007/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_007/interview_002#01:event:37-47",
+      "id_passage": "CASE_007/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Bureau des Archives.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 238,
+      "fin_original": 248
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#01:event:92-100",
+      "id_passage": "CASE_007/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un bagage étiqueté au nom de la personne est resté dans la consigne 18.",
+      "debut": 92,
+      "fin": 100,
+      "debut_original": 293,
+      "fin_original": 301
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#01:event:101-108",
+      "id_passage": "CASE_007/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un bagage étiqueté au nom de la personne est resté dans la consigne 18.",
+      "debut": 101,
+      "fin": 108,
+      "debut_original": 302,
+      "fin_original": 309
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#01:event:121-129",
+      "id_passage": "CASE_007/interview_002#01",
+      "doublon_de": null,
+      "action": "étiqueter",
+      "predicat": "étiqueté",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un bagage étiqueté au nom de la personne est resté dans la consigne 18.",
+      "debut": 121,
+      "fin": 129,
+      "debut_original": 322,
+      "fin_original": 330
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#01:event:156-161",
+      "id_passage": "CASE_007/interview_002#01",
+      "doublon_de": null,
+      "action": "rester",
+      "predicat": "resté",
+      "participants": [
+        {
+          "valeur_originale": "un bagage",
+          "valeur_normalisee": "un bagage"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un bagage étiqueté au nom de la personne est resté dans la consigne 18.",
+      "debut": 156,
+      "fin": 161,
+      "debut_original": 357,
+      "fin_original": 362
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#01:event:201-209",
+      "id_passage": "CASE_007/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 201,
+      "fin": 209,
+      "debut_original": 402,
+      "fin_original": 410
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#01:event:256-267",
+      "id_passage": "CASE_007/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 256,
+      "fin": 267,
+      "debut_original": 457,
+      "fin_original": 468
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#01:event:321-323",
+      "id_passage": "CASE_007/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Yasmine Berrada",
+          "valeur_normalisee": "yasmine berrada"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Yasmine Berrada au moment précis des faits.",
+      "debut": 321,
+      "fin": 323,
+      "debut_original": 522,
+      "fin_original": 524
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#03:event:58-63",
+      "id_passage": "CASE_007/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 58,
+      "fin": 63,
+      "debut_original": 692,
+      "fin_original": 697
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#07:event:30-38",
+      "id_passage": "CASE_007/interview_002#07",
+      "doublon_de": null,
+      "action": "retrouver",
+      "predicat": "retrouvé",
+      "participants": [
+        {
+          "valeur_originale": "aucun billet composté",
+          "valeur_normalisee": "aucun billet composté"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "aucun billet composté n'a été retrouvé à ce stade Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 30,
+      "fin": 38,
+      "debut_original": 1274,
+      "fin_original": 1282
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#07:event:56-63",
+      "id_passage": "CASE_007/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "aucun billet composté n'a été retrouvé à ce stade Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 56,
+      "fin": 63,
+      "debut_original": 1300,
+      "fin_original": 1307
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#07:event:93-103",
+      "id_passage": "CASE_007/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "aucun billet composté n'a été retrouvé à ce stade Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 93,
+      "fin": 103,
+      "debut_original": 1337,
+      "fin_original": 1347
+    },
+    {
+      "id_evenement": "CASE_007/interview_002#07:event:107-112",
+      "id_passage": "CASE_007/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "aucun billet composté n'a été retrouvé à ce stade Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 107,
+      "fin": 112,
+      "debut_original": 1351,
+      "fin_original": 1356
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_007/interview_002#01:event:92-100:relation:1",
+      "id_evenement": "CASE_007/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:92-100:relation:2",
+      "id_evenement": "CASE_007/interview_002#01:event:92-100",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:101-108:relation:3",
+      "id_evenement": "CASE_007/interview_002#01:event:101-108",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:156-161:relation:4",
+      "id_evenement": "CASE_007/interview_002#01:event:156-161",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un bagage",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:201-209:relation:5",
+      "id_evenement": "CASE_007/interview_002#01:event:201-209",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:201-209:relation:6",
+      "id_evenement": "CASE_007/interview_002#01:event:201-209",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:201-209:relation:7",
+      "id_evenement": "CASE_007/interview_002#01:event:201-209",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:201-209:relation:8",
+      "id_evenement": "CASE_007/interview_002#01:event:201-209",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:256-267:relation:9",
+      "id_evenement": "CASE_007/interview_002#01:event:256-267",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:321-323:relation:10",
+      "id_evenement": "CASE_007/interview_002#01:event:321-323",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#01:event:321-323:relation:11",
+      "id_evenement": "CASE_007/interview_002#01:event:321-323",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_007/interview_002#01:entity:324-339:person",
+      "valeur_cible": "Yasmine Berrada",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#01",
+      "debut_original": 525,
+      "fin_original": 540
+    },
+    {
+      "id_relation": "CASE_007/interview_002#03:event:58-63:relation:12",
+      "id_evenement": "CASE_007/interview_002#03:event:58-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#03:event:58-63:relation:13",
+      "id_evenement": "CASE_007/interview_002#03:event:58-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#07:event:30-38:relation:14",
+      "id_evenement": "CASE_007/interview_002#07:event:30-38",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "aucun billet composté",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#07:event:56-63:relation:15",
+      "id_evenement": "CASE_007/interview_002#07:event:56-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_007/interview_002#07:event:107-112:relation:16",
+      "id_evenement": "CASE_007/interview_002#07:event:107-112",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_007/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

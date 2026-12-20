@@ -1,0 +1,643 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_049",
+  "id_entretien": "CASE_049/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_049",
+      "titre": "La Fuite du lundi",
+      "categorie": "Espionnage et fuite d'informations",
+      "date_faits_texte": "22 mars 2025",
+      "date_faits": "2025-03-22",
+      "site": "Hôtel des Arcades",
+      "voie": "rue des Forges",
+      "incident": "rapport confidentiel diffusé un lundi",
+      "personne_centrale": "Salma El Mansouri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:46.811208"
+    },
+    "entretien": {
+      "id_entretien": "CASE_049/interview_002",
+      "id_dossier": "CASE_049",
+      "id_personne": "CASE_049/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:46.931802",
+      "transcription_originale": "CASE_049 — Entretien interview_002\nRachid Kettani | agent d'accueil | Déclaration fictive\nIdentification\nNom — Rachid Kettani\nRôle — agent d'accueil\nAffaire — CASE_049 — La Fuite du lundi\nDéclaration\nMon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : la version\ndiffusée contient une faute présente dans le brouillon interne. Cette information provient du registre ou du support de\ntravail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis\ndes faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Hôtel des Arcades. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Hôtel des Arcades.\nLe document que j'ai consulté indique : la version diffusée contient une faute présente dans le brouillon interne. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Salma El Mansouri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — quatre comptes avaient accès au brouillon Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_049/interview_002.pdf",
+      "sha256": "b1c43adfef4cf561911de502a06baa705442a9f61cf0c0e9fe5825d177090303"
+    },
+    "personne": {
+      "id_personne": "CASE_049/P2",
+      "id_dossier": "CASE_049",
+      "nom": "Rachid Kettani",
+      "role": "agent d'accueil",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_049 — Entretien interview_002\nRachid Kettani | agent d'accueil | Déclaration fictive\nIdentification\nNom — Rachid Kettani\nRôle — agent d'accueil\nAffaire — CASE_049 — La Fuite du lundi\nDéclaration\nMon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : la version\ndiffusée contient une faute présente dans le brouillon interne. Cette information provient du registre ou du support de\ntravail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis\ndes faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Hôtel des Arcades. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Hôtel des Arcades.\nLe document que j'ai consulté indique : la version diffusée contient une faute présente dans le brouillon interne. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Salma El Mansouri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — quatre comptes avaient accès au brouillon Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_049/interview_002#01",
+        "id_entretien": "CASE_049/interview_002",
+        "id_dossier": "CASE_049",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : la version diffusée contient une faute présente dans le brouillon interne. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis des faits.",
+        "debut": 200,
+        "fin": 570,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_049/interview_002#02",
+        "id_entretien": "CASE_049/interview_002",
+        "id_dossier": "CASE_049",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 593,
+        "fin": 633,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_049/interview_002#03",
+        "id_entretien": "CASE_049/interview_002",
+        "id_dossier": "CASE_049",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis agent d'accueil à Hôtel des Arcades. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 636,
+        "fin": 783,
+        "id_passage_question": "CASE_049/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_049/interview_002#04",
+        "id_entretien": "CASE_049/interview_002",
+        "id_dossier": "CASE_049",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 784,
+        "fin": 823,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_049/interview_002#05",
+        "id_entretien": "CASE_049/interview_002",
+        "id_dossier": "CASE_049",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : la version diffusée contient une faute présente dans le brouillon interne. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis des faits.",
+        "debut": 826,
+        "fin": 1196,
+        "id_passage_question": "CASE_049/interview_002#04",
+        "doublon_de": "CASE_049/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_049/interview_002#06",
+        "id_entretien": "CASE_049/interview_002",
+        "id_dossier": "CASE_049",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1197,
+        "fin": 1246,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_049/interview_002#07",
+        "id_entretien": "CASE_049/interview_002",
+        "id_dossier": "CASE_049",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "quatre comptes avaient accès au brouillon Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1249,
+        "fin": 1368,
+        "id_passage_question": "CASE_049/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_049/interview_002#01:entity:50-67:location",
+      "texte": "Hôtel des Arcades",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Hôtel des Arcades",
+      "valeur_normalisee": "hôtel des arcades",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 67,
+      "debut_original": 250,
+      "fin_original": 267,
+      "id_passage": "CASE_049/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_049/interview_002#01:entity:325-342:person",
+      "texte": "Salma El Mansouri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Salma El Mansouri",
+      "valeur_normalisee": "salma el mansouri",
+      "statut_normalisation": "normalized",
+      "debut": 325,
+      "fin": 342,
+      "debut_original": 525,
+      "fin_original": 542,
+      "id_passage": "CASE_049/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_049/interview_002#01:event:37-47",
+      "id_passage": "CASE_049/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Hôtel des Arcades"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Hôtel des Arcades.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 237,
+      "fin_original": 247
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#01:event:90-98",
+      "id_passage": "CASE_049/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la version diffusée contient une faute présente dans le brouillon interne.",
+      "debut": 90,
+      "fin": 98,
+      "debut_original": 290,
+      "fin_original": 298
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#01:event:99-106",
+      "id_passage": "CASE_049/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la version diffusée contient une faute présente dans le brouillon interne.",
+      "debut": 99,
+      "fin": 106,
+      "debut_original": 299,
+      "fin_original": 306
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#01:event:129-137",
+      "id_passage": "CASE_049/interview_002#01",
+      "doublon_de": null,
+      "action": "contenir",
+      "predicat": "contient",
+      "participants": [
+        {
+          "valeur_originale": "la version diffusée",
+          "valeur_normalisee": "la version diffusée"
+        },
+        {
+          "valeur_originale": "une faute présente",
+          "valeur_normalisee": "une faute présente"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la version diffusée contient une faute présente dans le brouillon interne.",
+      "debut": 129,
+      "fin": 137,
+      "debut_original": 329,
+      "fin_original": 337
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#01:event:202-210",
+      "id_passage": "CASE_049/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 202,
+      "fin": 210,
+      "debut_original": 402,
+      "fin_original": 410
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#01:event:257-268",
+      "id_passage": "CASE_049/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 257,
+      "fin": 268,
+      "debut_original": 457,
+      "fin_original": 468
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#01:event:322-324",
+      "id_passage": "CASE_049/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Salma",
+          "valeur_normalisee": "salma"
+        },
+        {
+          "valeur_originale": "El Mansouri",
+          "valeur_normalisee": "el mansouri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Salma El Mansouri au moment précis des faits.",
+      "debut": 322,
+      "fin": 324,
+      "debut_original": 522,
+      "fin_original": 524
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#03:event:58-63",
+      "id_passage": "CASE_049/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 58,
+      "fin": 63,
+      "debut_original": 694,
+      "fin_original": 699
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#07:event:15-28",
+      "id_passage": "CASE_049/interview_002#07",
+      "doublon_de": null,
+      "action": "avoir accès",
+      "predicat": "avaient accès",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "quatre comptes avaient accès au brouillon Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 15,
+      "fin": 28,
+      "debut_original": 1264,
+      "fin_original": 1277
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#07:event:48-55",
+      "id_passage": "CASE_049/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "quatre comptes avaient accès au brouillon Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 48,
+      "fin": 55,
+      "debut_original": 1297,
+      "fin_original": 1304
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#07:event:85-95",
+      "id_passage": "CASE_049/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "quatre comptes avaient accès au brouillon Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 85,
+      "fin": 95,
+      "debut_original": 1334,
+      "fin_original": 1344
+    },
+    {
+      "id_evenement": "CASE_049/interview_002#07:event:99-104",
+      "id_passage": "CASE_049/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "quatre comptes avaient accès au brouillon Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 99,
+      "fin": 104,
+      "debut_original": 1348,
+      "fin_original": 1353
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_049/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_049/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_049/interview_002#01:entity:50-67:location",
+      "valeur_cible": "Hôtel des Arcades",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": 250,
+      "fin_original": 267
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:90-98:relation:2",
+      "id_evenement": "CASE_049/interview_002#01:event:90-98",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:90-98:relation:3",
+      "id_evenement": "CASE_049/interview_002#01:event:90-98",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:99-106:relation:4",
+      "id_evenement": "CASE_049/interview_002#01:event:99-106",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:129-137:relation:5",
+      "id_evenement": "CASE_049/interview_002#01:event:129-137",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la version diffusée",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:129-137:relation:6",
+      "id_evenement": "CASE_049/interview_002#01:event:129-137",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une faute présente",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:202-210:relation:7",
+      "id_evenement": "CASE_049/interview_002#01:event:202-210",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:202-210:relation:8",
+      "id_evenement": "CASE_049/interview_002#01:event:202-210",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:202-210:relation:9",
+      "id_evenement": "CASE_049/interview_002#01:event:202-210",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:202-210:relation:10",
+      "id_evenement": "CASE_049/interview_002#01:event:202-210",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:257-268:relation:11",
+      "id_evenement": "CASE_049/interview_002#01:event:257-268",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:322-324:relation:12",
+      "id_evenement": "CASE_049/interview_002#01:event:322-324",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:322-324:relation:13",
+      "id_evenement": "CASE_049/interview_002#01:event:322-324",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Salma",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#01:event:322-324:relation:14",
+      "id_evenement": "CASE_049/interview_002#01:event:322-324",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "El Mansouri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#03:event:58-63:relation:15",
+      "id_evenement": "CASE_049/interview_002#03:event:58-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#03:event:58-63:relation:16",
+      "id_evenement": "CASE_049/interview_002#03:event:58-63",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#07:event:48-55:relation:17",
+      "id_evenement": "CASE_049/interview_002#07:event:48-55",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_049/interview_002#07:event:99-104:relation:18",
+      "id_evenement": "CASE_049/interview_002#07:event:99-104",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_049/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

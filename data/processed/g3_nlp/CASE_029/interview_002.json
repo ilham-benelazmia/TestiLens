@@ -1,0 +1,674 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_029",
+  "id_entretien": "CASE_029/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_029",
+      "titre": "Les Trois enveloppes",
+      "categorie": "Enlèvements et chantage",
+      "date_faits_texte": "12 mai 2025",
+      "date_faits": "2025-05-12",
+      "site": "Théâtre du Rivage",
+      "voie": "boulevard des Écoles",
+      "incident": "trois demandes de rançon contradictoires",
+      "personne_centrale": "Salma El Mansouri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:41.619468"
+    },
+    "entretien": {
+      "id_entretien": "CASE_029/interview_002",
+      "id_dossier": "CASE_029",
+      "id_personne": "CASE_029/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:41.706908",
+      "transcription_originale": "CASE_029 — Entretien interview_002\nRachid Kettani | standardiste | Déclaration fictive\nIdentification\nNom — Rachid Kettani\nRôle — standardiste\nAffaire — CASE_029 — Les Trois enveloppes\nDéclaration\nMon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : les\ninstructions de remise utilisent deux formulations distinctes. Cette information provient du registre ou du support de\ntravail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis\ndes faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis standardiste à Théâtre du Rivage. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Théâtre du Rivage.\nLe document que j'ai consulté indique : les instructions de remise utilisent deux formulations distinctes. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nSalma El Mansouri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — aucune preuve ne relie encore les trois expéditeurs Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_029/interview_002.pdf",
+      "sha256": "53adf123eca480a99b08e4a5747ea6ee8730222a5c5a3b1fdc7b6282f8616ffb"
+    },
+    "personne": {
+      "id_personne": "CASE_029/P2",
+      "id_dossier": "CASE_029",
+      "nom": "Rachid Kettani",
+      "role": "standardiste",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_029 — Entretien interview_002\nRachid Kettani | standardiste | Déclaration fictive\nIdentification\nNom — Rachid Kettani\nRôle — standardiste\nAffaire — CASE_029 — Les Trois enveloppes\nDéclaration\nMon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : les\ninstructions de remise utilisent deux formulations distinctes. Cette information provient du registre ou du support de\ntravail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis\ndes faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis standardiste à Théâtre du Rivage. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Théâtre du Rivage.\nLe document que j'ai consulté indique : les instructions de remise utilisent deux formulations distinctes. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nSalma El Mansouri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — aucune preuve ne relie encore les trois expéditeurs Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_029/interview_002#01",
+        "id_entretien": "CASE_029/interview_002",
+        "id_dossier": "CASE_029",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : les instructions de remise utilisent deux formulations distinctes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis des faits.",
+        "debut": 197,
+        "fin": 559,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_029/interview_002#02",
+        "id_entretien": "CASE_029/interview_002",
+        "id_dossier": "CASE_029",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 582,
+        "fin": 622,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_029/interview_002#03",
+        "id_entretien": "CASE_029/interview_002",
+        "id_dossier": "CASE_029",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis standardiste à Théâtre du Rivage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 625,
+        "fin": 769,
+        "id_passage_question": "CASE_029/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_029/interview_002#04",
+        "id_entretien": "CASE_029/interview_002",
+        "id_dossier": "CASE_029",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 770,
+        "fin": 809,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_029/interview_002#05",
+        "id_entretien": "CASE_029/interview_002",
+        "id_dossier": "CASE_029",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Théâtre du Rivage. Le document que j'ai consulté indique : les instructions de remise utilisent deux formulations distinctes. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Salma El Mansouri au moment précis des faits.",
+        "debut": 812,
+        "fin": 1174,
+        "id_passage_question": "CASE_029/interview_002#04",
+        "doublon_de": "CASE_029/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_029/interview_002#06",
+        "id_entretien": "CASE_029/interview_002",
+        "id_dossier": "CASE_029",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1175,
+        "fin": 1224,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_029/interview_002#07",
+        "id_entretien": "CASE_029/interview_002",
+        "id_dossier": "CASE_029",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "aucune preuve ne relie encore les trois expéditeurs Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1227,
+        "fin": 1356,
+        "id_passage_question": "CASE_029/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_029/interview_002#01:entity:50-67:location",
+      "texte": "Théâtre du Rivage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Théâtre du Rivage",
+      "valeur_normalisee": "théâtre du rivage",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 67,
+      "debut_original": 247,
+      "fin_original": 264,
+      "id_passage": "CASE_029/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_029/interview_002#01:entity:317-334:person",
+      "texte": "Salma El Mansouri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Salma El Mansouri",
+      "valeur_normalisee": "salma el mansouri",
+      "statut_normalisation": "normalized",
+      "debut": 317,
+      "fin": 334,
+      "debut_original": 514,
+      "fin_original": 531,
+      "id_passage": "CASE_029/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_029/interview_002#01:event:37-47",
+      "id_passage": "CASE_029/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Théâtre du Rivage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Théâtre du Rivage.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 234,
+      "fin_original": 244
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#01:event:90-98",
+      "id_passage": "CASE_029/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les instructions de remise utilisent deux formulations distinctes.",
+      "debut": 90,
+      "fin": 98,
+      "debut_original": 287,
+      "fin_original": 295
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#01:event:99-106",
+      "id_passage": "CASE_029/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        },
+        {
+          "valeur_originale": "deux formulations",
+          "valeur_normalisee": "deux formulations"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les instructions de remise utilisent deux formulations distinctes.",
+      "debut": 99,
+      "fin": 106,
+      "debut_original": 296,
+      "fin_original": 303
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#01:event:136-145",
+      "id_passage": "CASE_029/interview_002#01",
+      "doublon_de": null,
+      "action": "utiliser",
+      "predicat": "utilisent",
+      "participants": [
+        {
+          "valeur_originale": "les instructions",
+          "valeur_normalisee": "les instructions"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : les instructions de remise utilisent deux formulations distinctes.",
+      "debut": 136,
+      "fin": 145,
+      "debut_original": 333,
+      "fin_original": 342
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#01:event:194-202",
+      "id_passage": "CASE_029/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 194,
+      "fin": 202,
+      "debut_original": 391,
+      "fin_original": 399
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#01:event:249-260",
+      "id_passage": "CASE_029/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 249,
+      "fin": 260,
+      "debut_original": 446,
+      "fin_original": 457
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#01:event:314-316",
+      "id_passage": "CASE_029/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Salma",
+          "valeur_normalisee": "salma"
+        },
+        {
+          "valeur_originale": "El Mansouri",
+          "valeur_normalisee": "el mansouri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Salma El Mansouri au moment précis des faits.",
+      "debut": 314,
+      "fin": 316,
+      "debut_original": 511,
+      "fin_original": 513
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#03:event:55-60",
+      "id_passage": "CASE_029/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 55,
+      "fin": 60,
+      "debut_original": 680,
+      "fin_original": 685
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#07:event:17-22",
+      "id_passage": "CASE_029/interview_002#07",
+      "doublon_de": null,
+      "action": "relier",
+      "predicat": "relie",
+      "participants": [
+        {
+          "valeur_originale": "aucune preuve",
+          "valeur_normalisee": "aucune preuve"
+        },
+        {
+          "valeur_originale": "les trois expéditeurs",
+          "valeur_normalisee": "les trois expéditeurs"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "aucune preuve ne relie encore les trois expéditeurs Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 17,
+      "fin": 22,
+      "debut_original": 1244,
+      "fin_original": 1249
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#07:event:58-65",
+      "id_passage": "CASE_029/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "aucune preuve ne relie encore les trois expéditeurs Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 58,
+      "fin": 65,
+      "debut_original": 1285,
+      "fin_original": 1292
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#07:event:95-105",
+      "id_passage": "CASE_029/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "aucune preuve ne relie encore les trois expéditeurs Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 95,
+      "fin": 105,
+      "debut_original": 1322,
+      "fin_original": 1332
+    },
+    {
+      "id_evenement": "CASE_029/interview_002#07:event:109-114",
+      "id_passage": "CASE_029/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "aucune preuve ne relie encore les trois expéditeurs Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 109,
+      "fin": 114,
+      "debut_original": 1336,
+      "fin_original": 1341
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_029/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_029/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_029/interview_002#01:entity:50-67:location",
+      "valeur_cible": "Théâtre du Rivage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": 247,
+      "fin_original": 264
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:90-98:relation:2",
+      "id_evenement": "CASE_029/interview_002#01:event:90-98",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:90-98:relation:3",
+      "id_evenement": "CASE_029/interview_002#01:event:90-98",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:99-106:relation:4",
+      "id_evenement": "CASE_029/interview_002#01:event:99-106",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:99-106:relation:5",
+      "id_evenement": "CASE_029/interview_002#01:event:99-106",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "deux formulations",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:136-145:relation:6",
+      "id_evenement": "CASE_029/interview_002#01:event:136-145",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les instructions",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:194-202:relation:7",
+      "id_evenement": "CASE_029/interview_002#01:event:194-202",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:194-202:relation:8",
+      "id_evenement": "CASE_029/interview_002#01:event:194-202",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:194-202:relation:9",
+      "id_evenement": "CASE_029/interview_002#01:event:194-202",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:194-202:relation:10",
+      "id_evenement": "CASE_029/interview_002#01:event:194-202",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:249-260:relation:11",
+      "id_evenement": "CASE_029/interview_002#01:event:249-260",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:314-316:relation:12",
+      "id_evenement": "CASE_029/interview_002#01:event:314-316",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:314-316:relation:13",
+      "id_evenement": "CASE_029/interview_002#01:event:314-316",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Salma",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#01:event:314-316:relation:14",
+      "id_evenement": "CASE_029/interview_002#01:event:314-316",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "El Mansouri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#03:event:55-60:relation:15",
+      "id_evenement": "CASE_029/interview_002#03:event:55-60",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#03:event:55-60:relation:16",
+      "id_evenement": "CASE_029/interview_002#03:event:55-60",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#07:event:17-22:relation:17",
+      "id_evenement": "CASE_029/interview_002#07:event:17-22",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "aucune preuve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#07:event:17-22:relation:18",
+      "id_evenement": "CASE_029/interview_002#07:event:17-22",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "les trois expéditeurs",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#07:event:58-65:relation:19",
+      "id_evenement": "CASE_029/interview_002#07:event:58-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_029/interview_002#07:event:109-114:relation:20",
+      "id_evenement": "CASE_029/interview_002#07:event:109-114",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_029/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

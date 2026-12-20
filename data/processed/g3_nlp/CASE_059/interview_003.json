@@ -1,0 +1,506 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_059",
+  "id_entretien": "CASE_059/interview_003",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_059",
+      "titre": "Le Rendez-vous de personne",
+      "categorie": "Mystères et affaires complexes",
+      "date_faits_texte": "27 octobre 2025",
+      "date_faits": "2025-10-27",
+      "site": "Centre Atlas",
+      "voie": "rue du Belvédère",
+      "incident": "rendez-vous auquel personne ne reconnaît avoir participé",
+      "personne_centrale": "Amira Berrada",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:49.300153"
+    },
+    "entretien": {
+      "id_entretien": "CASE_059/interview_003",
+      "id_dossier": "CASE_059",
+      "id_personne": "CASE_059/P3",
+      "code_entretien": "interview_003",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:49.455313",
+      "transcription_originale": "CASE_059 — Entretien interview_003\nMaya Alaoui | voisin | Déclaration fictive\nIdentification\nNom — Maya Alaoui\nRôle — voisin\nAffaire — CASE_059 — Le Rendez-vous de personne\nDéclaration\nJe connaissais Amira Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu\nlieu à 16 h 39, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à\nla scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis voisin à Centre Atlas. Mon rôle m'a donné accès à la zone ou au\ndocument que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Amira Berrada dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 16 h 39, à proximité de Centre Atlas. Nous avons parlé d'un\nrendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le message de confirmation a été envoyé depuis un compte\ncollectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_059/interview_003.pdf",
+      "sha256": "15423f30951a03af0f315fc81708c33c42970538180eb4441729f1d68c10f40a"
+    },
+    "personne": {
+      "id_personne": "CASE_059/P3",
+      "id_dossier": "CASE_059",
+      "nom": "Maya Alaoui",
+      "role": "voisin",
+      "perimetre_connaissance": "Contexte relationnel et dernier échange; absence de vision directe de l'incident."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_059 — Entretien interview_003\nMaya Alaoui | voisin | Déclaration fictive\nIdentification\nNom — Maya Alaoui\nRôle — voisin\nAffaire — CASE_059 — Le Rendez-vous de personne\nDéclaration\nJe connaissais Amira Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu\nlieu à 16 h 39, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à\nla scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis voisin à Centre Atlas. Mon rôle m'a donné accès à la zone ou au\ndocument que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Amira Berrada dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 16 h 39, à proximité de Centre Atlas. Nous avons parlé d'un\nrendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le message de confirmation a été envoyé depuis un compte\ncollectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_059/interview_003#01",
+        "id_entretien": "CASE_059/interview_003",
+        "id_dossier": "CASE_059",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Je connaissais Amira Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 16 h 39, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 185,
+        "fin": 457,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_059/interview_003#02",
+        "id_entretien": "CASE_059/interview_003",
+        "id_dossier": "CASE_059",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 480,
+        "fin": 520,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_059/interview_003#03",
+        "id_entretien": "CASE_059/interview_003",
+        "id_dossier": "CASE_059",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis voisin à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 523,
+        "fin": 656,
+        "id_passage_question": "CASE_059/interview_003#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_059/interview_003#04",
+        "id_entretien": "CASE_059/interview_003",
+        "id_dossier": "CASE_059",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 657,
+        "fin": 696,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_059/interview_003#05",
+        "id_entretien": "CASE_059/interview_003",
+        "id_dossier": "CASE_059",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je connaissais Amira Berrada dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 16 h 39, à proximité de Centre Atlas. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 699,
+        "fin": 971,
+        "id_passage_question": "CASE_059/interview_003#04",
+        "doublon_de": "CASE_059/interview_003#01"
+      },
+      {
+        "id_passage": "CASE_059/interview_003#06",
+        "id_entretien": "CASE_059/interview_003",
+        "id_dossier": "CASE_059",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 972,
+        "fin": 1021,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_059/interview_003#07",
+        "id_entretien": "CASE_059/interview_003",
+        "id_dossier": "CASE_059",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le message de confirmation a été envoyé depuis un compte collectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1024,
+        "fin": 1168,
+        "id_passage_question": "CASE_059/interview_003#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_059/interview_003#01:entity:15-28:person",
+      "texte": "Amira Berrada",
+      "type_entite": "PERSON",
+      "valeur_originale": "Amira Berrada",
+      "valeur_normalisee": "amira berrada",
+      "statut_normalisation": "normalized",
+      "debut": 15,
+      "fin": 28,
+      "debut_original": 200,
+      "fin_original": 213,
+      "id_passage": "CASE_059/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_059/interview_003#01:entity:125-132:time",
+      "texte": "16 h 39",
+      "type_entite": "TIME",
+      "valeur_originale": "16 h 39",
+      "valeur_normalisee": "16:39",
+      "statut_normalisation": "normalized",
+      "debut": 125,
+      "fin": 132,
+      "debut_original": 310,
+      "fin_original": 317,
+      "id_passage": "CASE_059/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_059/interview_003#01:entity:149-161:person",
+      "texte": "Centre Atlas",
+      "type_entite": "PERSON",
+      "valeur_originale": "Centre Atlas",
+      "valeur_normalisee": "centre atlas",
+      "statut_normalisation": "normalized",
+      "debut": 149,
+      "fin": 161,
+      "debut_original": 334,
+      "fin_original": 346,
+      "id_passage": "CASE_059/interview_003#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_059/interview_003#01:event:113-122",
+      "id_passage": "CASE_059/interview_003#01",
+      "doublon_de": null,
+      "action": "avoir lieu",
+      "predicat": "a eu lieu",
+      "participants": [
+        {
+          "valeur_originale": "notre dernier échange vérifiable",
+          "valeur_normalisee": "notre dernier échange vérifiable"
+        },
+        {
+          "valeur_originale": "lieu",
+          "valeur_normalisee": "lieu"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "16 h 39",
+          "valeur_normalisee": "16:39",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "Avant l'événement, notre dernier échange vérifiable a eu lieu à 16 h 39, à proximité de Centre Atlas.",
+      "debut": 113,
+      "fin": 122,
+      "debut_original": 298,
+      "fin_original": 307
+    },
+    {
+      "id_evenement": "CASE_059/interview_003#01:event:174-179",
+      "id_passage": "CASE_059/interview_003#01",
+      "doublon_de": null,
+      "action": "parler",
+      "predicat": "parlé",
+      "participants": [
+        {
+          "valeur_originale": "Nous",
+          "valeur_normalisee": "nous"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 174,
+      "fin": 179,
+      "debut_original": 359,
+      "fin_original": 364
+    },
+    {
+      "id_evenement": "CASE_059/interview_003#01:event:197-202",
+      "id_passage": "CASE_059/interview_003#01",
+      "doublon_de": null,
+      "action": "prévoir",
+      "predicat": "prévu",
+      "participants": [
+        {
+          "valeur_originale": "le lendemain",
+          "valeur_normalisee": "le lendemain"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 197,
+      "fin": 202,
+      "debut_original": 382,
+      "fin_original": 387
+    },
+    {
+      "id_evenement": "CASE_059/interview_003#01:event:229-236",
+      "id_passage": "CASE_059/interview_003#01",
+      "doublon_de": null,
+      "action": "assister",
+      "predicat": "assisté",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "debut": 229,
+      "fin": 236,
+      "debut_original": 414,
+      "fin_original": 421
+    },
+    {
+      "id_evenement": "CASE_059/interview_003#03:event:44-49",
+      "id_passage": "CASE_059/interview_003#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 44,
+      "fin": 49,
+      "debut_original": 567,
+      "fin_original": 572
+    },
+    {
+      "id_evenement": "CASE_059/interview_003#07:event:33-39",
+      "id_passage": "CASE_059/interview_003#07",
+      "doublon_de": null,
+      "action": "envoyer",
+      "predicat": "envoyé",
+      "participants": [
+        {
+          "valeur_originale": "le message",
+          "valeur_normalisee": "le message"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le message de confirmation a été envoyé depuis un compte collectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 33,
+      "fin": 39,
+      "debut_original": 1057,
+      "fin_original": 1063
+    },
+    {
+      "id_evenement": "CASE_059/interview_003#07:event:73-80",
+      "id_passage": "CASE_059/interview_003#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le message de confirmation a été envoyé depuis un compte collectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 73,
+      "fin": 80,
+      "debut_original": 1097,
+      "fin_original": 1104
+    },
+    {
+      "id_evenement": "CASE_059/interview_003#07:event:110-120",
+      "id_passage": "CASE_059/interview_003#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le message de confirmation a été envoyé depuis un compte collectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 110,
+      "fin": 120,
+      "debut_original": 1134,
+      "fin_original": 1144
+    },
+    {
+      "id_evenement": "CASE_059/interview_003#07:event:124-129",
+      "id_passage": "CASE_059/interview_003#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le message de confirmation a été envoyé depuis un compte collectif Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 124,
+      "fin": 129,
+      "debut_original": 1148,
+      "fin_original": 1153
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_059/interview_003#01:event:113-122:relation:1",
+      "id_evenement": "CASE_059/interview_003#01:event:113-122",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "notre dernier échange vérifiable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_059/interview_003#01:event:113-122:relation:2",
+      "id_evenement": "CASE_059/interview_003#01:event:113-122",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "lieu",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_059/interview_003#01:event:113-122:relation:3",
+      "id_evenement": "CASE_059/interview_003#01:event:113-122",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_059/interview_003#01:entity:125-132:time",
+      "valeur_cible": "16 h 39",
+      "type_cible": "TIME",
+      "id_passage": "CASE_059/interview_003#01",
+      "debut_original": 310,
+      "fin_original": 317
+    },
+    {
+      "id_relation": "CASE_059/interview_003#01:event:174-179:relation:4",
+      "id_evenement": "CASE_059/interview_003#01:event:174-179",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Nous",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_059/interview_003#01:event:197-202:relation:5",
+      "id_evenement": "CASE_059/interview_003#01:event:197-202",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lendemain",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_059/interview_003#01:event:229-236:relation:6",
+      "id_evenement": "CASE_059/interview_003#01:event:229-236",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_059/interview_003#03:event:44-49:relation:7",
+      "id_evenement": "CASE_059/interview_003#03:event:44-49",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_059/interview_003#03:event:44-49:relation:8",
+      "id_evenement": "CASE_059/interview_003#03:event:44-49",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_059/interview_003#07:event:33-39:relation:9",
+      "id_evenement": "CASE_059/interview_003#07:event:33-39",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le message",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_059/interview_003#07:event:73-80:relation:10",
+      "id_evenement": "CASE_059/interview_003#07:event:73-80",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_059/interview_003#07:event:124-129:relation:11",
+      "id_evenement": "CASE_059/interview_003#07:event:124-129",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_059/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

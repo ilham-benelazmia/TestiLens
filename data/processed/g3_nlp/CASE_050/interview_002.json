@@ -1,0 +1,599 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_050",
+  "id_entretien": "CASE_050/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_050",
+      "titre": "Le Serveur 9",
+      "categorie": "Espionnage et fuite d'informations",
+      "date_faits_texte": "25 mars 2025",
+      "date_faits": "2025-03-25",
+      "site": "Maison des Verrières",
+      "voie": "quai des Brumes",
+      "incident": "données manquantes sur le serveur 9",
+      "personne_centrale": "Mehdi Idrissi",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:47.041315"
+    },
+    "entretien": {
+      "id_entretien": "CASE_050/interview_002",
+      "id_dossier": "CASE_050",
+      "id_personne": "CASE_050/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:47.134208",
+      "transcription_originale": "CASE_050 — Entretien interview_002\nLina Gharbi | agent d'accueil | Déclaration fictive\nIdentification\nNom — Lina Gharbi\nRôle — agent d'accueil\nAffaire — CASE_050 — Le Serveur 9\nDéclaration\nMon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : la\nsession utilisait un jeton temporaire. Cette information provient du registre ou du support de travail auquel j'avais accès,\net non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Maison des Verrières. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Maison des\nVerrières. Le document que j'ai consulté indique : la session utilisait un jeton temporaire. Cette information provient du\nregistre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — l'adresse IP est celle d'un réseau partagé Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_050/interview_002.pdf",
+      "sha256": "76fc5eb4d635b8d67df3b982a0dff054694cee3a49bbabdd9fa8416e4388fb21"
+    },
+    "personne": {
+      "id_personne": "CASE_050/P2",
+      "id_dossier": "CASE_050",
+      "nom": "Lina Gharbi",
+      "role": "agent d'accueil",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_050 — Entretien interview_002\nLina Gharbi | agent d'accueil | Déclaration fictive\nIdentification\nNom — Lina Gharbi\nRôle — agent d'accueil\nAffaire — CASE_050 — Le Serveur 9\nDéclaration\nMon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : la\nsession utilisait un jeton temporaire. Cette information provient du registre ou du support de travail auquel j'avais accès,\net non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Maison des Verrières. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Maison des\nVerrières. Le document que j'ai consulté indique : la session utilisait un jeton temporaire. Cette information provient du\nregistre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — l'adresse IP est celle d'un réseau partagé Je ne dispose pas\nd'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_050/interview_002#01",
+        "id_entretien": "CASE_050/interview_002",
+        "id_dossier": "CASE_050",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : la session utilisait un jeton temporaire. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi au moment précis des faits.",
+        "debut": 189,
+        "fin": 525,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_050/interview_002#02",
+        "id_entretien": "CASE_050/interview_002",
+        "id_dossier": "CASE_050",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 548,
+        "fin": 588,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_050/interview_002#03",
+        "id_entretien": "CASE_050/interview_002",
+        "id_dossier": "CASE_050",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis agent d'accueil à Maison des Verrières. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 591,
+        "fin": 741,
+        "id_passage_question": "CASE_050/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_050/interview_002#04",
+        "id_entretien": "CASE_050/interview_002",
+        "id_dossier": "CASE_050",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 742,
+        "fin": 781,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_050/interview_002#05",
+        "id_entretien": "CASE_050/interview_002",
+        "id_dossier": "CASE_050",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Maison des Verrières. Le document que j'ai consulté indique : la session utilisait un jeton temporaire. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Mehdi Idrissi au moment précis des faits.",
+        "debut": 784,
+        "fin": 1120,
+        "id_passage_question": "CASE_050/interview_002#04",
+        "doublon_de": "CASE_050/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_050/interview_002#06",
+        "id_entretien": "CASE_050/interview_002",
+        "id_dossier": "CASE_050",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1121,
+        "fin": 1170,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_050/interview_002#07",
+        "id_entretien": "CASE_050/interview_002",
+        "id_dossier": "CASE_050",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "l'adresse IP est celle d'un réseau partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1173,
+        "fin": 1293,
+        "id_passage_question": "CASE_050/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_050/interview_002#01:entity:50-70:location",
+      "texte": "Maison des Verrières",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Maison des Verrières",
+      "valeur_normalisee": "maison des verrières",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 70,
+      "debut_original": 239,
+      "fin_original": 259,
+      "id_passage": "CASE_050/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_050/interview_002#01:entity:295-308:location",
+      "texte": "Mehdi Idrissi",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Mehdi Idrissi",
+      "valeur_normalisee": "mehdi idrissi",
+      "statut_normalisation": "normalized",
+      "debut": 295,
+      "fin": 308,
+      "debut_original": 484,
+      "fin_original": 497,
+      "id_passage": "CASE_050/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_050/interview_002#01:event:37-47",
+      "id_passage": "CASE_050/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Maison des Verrières.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 226,
+      "fin_original": 236
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#01:event:93-101",
+      "id_passage": "CASE_050/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la session utilisait un jeton temporaire.",
+      "debut": 93,
+      "fin": 101,
+      "debut_original": 282,
+      "fin_original": 290
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#01:event:102-109",
+      "id_passage": "CASE_050/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la session utilisait un jeton temporaire.",
+      "debut": 102,
+      "fin": 109,
+      "debut_original": 291,
+      "fin_original": 298
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#01:event:123-132",
+      "id_passage": "CASE_050/interview_002#01",
+      "doublon_de": null,
+      "action": "utiliser",
+      "predicat": "utilisait",
+      "participants": [
+        {
+          "valeur_originale": "la session",
+          "valeur_normalisee": "la session"
+        },
+        {
+          "valeur_originale": "un jeton temporaire",
+          "valeur_normalisee": "un jeton temporaire"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : la session utilisait un jeton temporaire.",
+      "debut": 123,
+      "fin": 132,
+      "debut_original": 312,
+      "fin_original": 321
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#01:event:172-180",
+      "id_passage": "CASE_050/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 172,
+      "fin": 180,
+      "debut_original": 361,
+      "fin_original": 369
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#01:event:227-238",
+      "id_passage": "CASE_050/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 227,
+      "fin": 238,
+      "debut_original": 416,
+      "fin_original": 427
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#01:event:292-294",
+      "id_passage": "CASE_050/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Mehdi Idrissi",
+          "valeur_normalisee": "mehdi idrissi"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Mehdi Idrissi au moment précis des faits.",
+      "debut": 292,
+      "fin": 294,
+      "debut_original": 481,
+      "fin_original": 483
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#03:event:61-66",
+      "id_passage": "CASE_050/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 61,
+      "fin": 66,
+      "debut_original": 652,
+      "fin_original": 657
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#07:event:49-56",
+      "id_passage": "CASE_050/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'adresse IP est celle d'un réseau partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 49,
+      "fin": 56,
+      "debut_original": 1222,
+      "fin_original": 1229
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#07:event:86-96",
+      "id_passage": "CASE_050/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'adresse IP est celle d'un réseau partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 86,
+      "fin": 96,
+      "debut_original": 1259,
+      "fin_original": 1269
+    },
+    {
+      "id_evenement": "CASE_050/interview_002#07:event:100-105",
+      "id_passage": "CASE_050/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "l'adresse IP est celle d'un réseau partagé Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 100,
+      "fin": 105,
+      "debut_original": 1273,
+      "fin_original": 1278
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_050/interview_002#01:event:93-101:relation:1",
+      "id_evenement": "CASE_050/interview_002#01:event:93-101",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:93-101:relation:2",
+      "id_evenement": "CASE_050/interview_002#01:event:93-101",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:102-109:relation:3",
+      "id_evenement": "CASE_050/interview_002#01:event:102-109",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:123-132:relation:4",
+      "id_evenement": "CASE_050/interview_002#01:event:123-132",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la session",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:123-132:relation:5",
+      "id_evenement": "CASE_050/interview_002#01:event:123-132",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un jeton temporaire",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:172-180:relation:6",
+      "id_evenement": "CASE_050/interview_002#01:event:172-180",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:172-180:relation:7",
+      "id_evenement": "CASE_050/interview_002#01:event:172-180",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:172-180:relation:8",
+      "id_evenement": "CASE_050/interview_002#01:event:172-180",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:172-180:relation:9",
+      "id_evenement": "CASE_050/interview_002#01:event:172-180",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:227-238:relation:10",
+      "id_evenement": "CASE_050/interview_002#01:event:227-238",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:292-294:relation:11",
+      "id_evenement": "CASE_050/interview_002#01:event:292-294",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#01:event:292-294:relation:12",
+      "id_evenement": "CASE_050/interview_002#01:event:292-294",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mehdi Idrissi",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#03:event:61-66:relation:13",
+      "id_evenement": "CASE_050/interview_002#03:event:61-66",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#03:event:61-66:relation:14",
+      "id_evenement": "CASE_050/interview_002#03:event:61-66",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#07:event:49-56:relation:15",
+      "id_evenement": "CASE_050/interview_002#07:event:49-56",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_050/interview_002#07:event:100-105:relation:16",
+      "id_evenement": "CASE_050/interview_002#07:event:100-105",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_050/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

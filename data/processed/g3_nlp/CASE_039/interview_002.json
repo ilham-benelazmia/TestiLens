@@ -1,0 +1,597 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_039",
+  "id_entretien": "CASE_039/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_039",
+      "titre": "La Panne orchestrée",
+      "categorie": "Incendies et sabotages",
+      "date_faits_texte": "17 avril 2025",
+      "date_faits": "2025-04-17",
+      "site": "Entrepôt des Orangers",
+      "voie": "place des Tisserands",
+      "incident": "arrêt d'une usine après des défaillances",
+      "personne_centrale": "Amira Berrada",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:44.091254"
+    },
+    "entretien": {
+      "id_entretien": "CASE_039/interview_002",
+      "id_dossier": "CASE_039",
+      "id_personne": "CASE_039/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:44.199290",
+      "transcription_originale": "CASE_039 — Entretien interview_002\nSamir Ouhaddou | technicien de maintenance | Déclaration fictive\nIdentification\nNom — Samir Ouhaddou\nRôle — technicien de maintenance\nAffaire — CASE_039 — La Panne orchestrée\nDéclaration\nMon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le\nsystème de secours a été désactivé manuellement. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien de maintenance à Entrepôt des Orangers. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Entrepôt des\nOrangers. Le document que j'ai consulté indique : le système de secours a été désactivé manuellement. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Amira Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le compte utilisé appartient à une équipe de maintenance Je\nne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_039/interview_002.pdf",
+      "sha256": "4db36c93d8f8430a71a1280bf28838634ad165d5270dc03dafe85d71b8700f3a"
+    },
+    "personne": {
+      "id_personne": "CASE_039/P2",
+      "id_dossier": "CASE_039",
+      "nom": "Samir Ouhaddou",
+      "role": "technicien de maintenance",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_039 — Entretien interview_002\nSamir Ouhaddou | technicien de maintenance | Déclaration fictive\nIdentification\nNom — Samir Ouhaddou\nRôle — technicien de maintenance\nAffaire — CASE_039 — La Panne orchestrée\nDéclaration\nMon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le\nsystème de secours a été désactivé manuellement. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien de maintenance à Entrepôt des Orangers. Mon rôle m'a\ndonné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Entrepôt des\nOrangers. Le document que j'ai consulté indique : le système de secours a été désactivé manuellement. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Amira Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le compte utilisé appartient à une équipe de maintenance Je\nne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_039/interview_002#01",
+        "id_entretien": "CASE_039/interview_002",
+        "id_dossier": "CASE_039",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le système de secours a été désactivé manuellement. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits.",
+        "debut": 222,
+        "fin": 569,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_039/interview_002#02",
+        "id_entretien": "CASE_039/interview_002",
+        "id_dossier": "CASE_039",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 592,
+        "fin": 632,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_039/interview_002#03",
+        "id_entretien": "CASE_039/interview_002",
+        "id_dossier": "CASE_039",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis technicien de maintenance à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 635,
+        "fin": 796,
+        "id_passage_question": "CASE_039/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_039/interview_002#04",
+        "id_entretien": "CASE_039/interview_002",
+        "id_dossier": "CASE_039",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 797,
+        "fin": 836,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_039/interview_002#05",
+        "id_entretien": "CASE_039/interview_002",
+        "id_dossier": "CASE_039",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le système de secours a été désactivé manuellement. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Amira Berrada au moment précis des faits.",
+        "debut": 839,
+        "fin": 1186,
+        "id_passage_question": "CASE_039/interview_002#04",
+        "doublon_de": "CASE_039/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_039/interview_002#06",
+        "id_entretien": "CASE_039/interview_002",
+        "id_dossier": "CASE_039",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1187,
+        "fin": 1236,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_039/interview_002#07",
+        "id_entretien": "CASE_039/interview_002",
+        "id_dossier": "CASE_039",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le compte utilisé appartient à une équipe de maintenance Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1239,
+        "fin": 1373,
+        "id_passage_question": "CASE_039/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_039/interview_002#01:entity:50-71:location",
+      "texte": "Entrepôt des Orangers",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Entrepôt des Orangers",
+      "valeur_normalisee": "entrepôt des orangers",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 71,
+      "debut_original": 272,
+      "fin_original": 293,
+      "id_passage": "CASE_039/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_039/interview_002#01:entity:306-319:person",
+      "texte": "Amira Berrada",
+      "type_entite": "PERSON",
+      "valeur_originale": "Amira Berrada",
+      "valeur_normalisee": "amira berrada",
+      "statut_normalisation": "normalized",
+      "debut": 306,
+      "fin": 319,
+      "debut_original": 528,
+      "fin_original": 541,
+      "id_passage": "CASE_039/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_039/interview_002#01:event:37-47",
+      "id_passage": "CASE_039/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Entrepôt des Orangers"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Entrepôt des Orangers.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 259,
+      "fin_original": 269
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#01:event:94-102",
+      "id_passage": "CASE_039/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le système de secours a été désactivé manuellement.",
+      "debut": 94,
+      "fin": 102,
+      "debut_original": 316,
+      "fin_original": 324
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#01:event:103-110",
+      "id_passage": "CASE_039/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le système de secours a été désactivé manuellement.",
+      "debut": 103,
+      "fin": 110,
+      "debut_original": 325,
+      "fin_original": 332
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#01:event:183-191",
+      "id_passage": "CASE_039/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 183,
+      "fin": 191,
+      "debut_original": 405,
+      "fin_original": 413
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#01:event:238-249",
+      "id_passage": "CASE_039/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 238,
+      "fin": 249,
+      "debut_original": 460,
+      "fin_original": 471
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#01:event:303-305",
+      "id_passage": "CASE_039/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Amira Berrada",
+          "valeur_normalisee": "amira berrada"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Amira Berrada au moment précis des faits.",
+      "debut": 303,
+      "fin": 305,
+      "debut_original": 525,
+      "fin_original": 527
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#03:event:72-77",
+      "id_passage": "CASE_039/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 72,
+      "fin": 77,
+      "debut_original": 707,
+      "fin_original": 712
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#07:event:18-28",
+      "id_passage": "CASE_039/interview_002#07",
+      "doublon_de": null,
+      "action": "appartenir",
+      "predicat": "appartient",
+      "participants": [
+        {
+          "valeur_originale": "le compte",
+          "valeur_normalisee": "le compte"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le compte utilisé appartient à une équipe de maintenance Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 18,
+      "fin": 28,
+      "debut_original": 1257,
+      "fin_original": 1267
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#07:event:63-70",
+      "id_passage": "CASE_039/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le compte utilisé appartient à une équipe de maintenance Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 63,
+      "fin": 70,
+      "debut_original": 1302,
+      "fin_original": 1309
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#07:event:100-110",
+      "id_passage": "CASE_039/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le compte utilisé appartient à une équipe de maintenance Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 100,
+      "fin": 110,
+      "debut_original": 1339,
+      "fin_original": 1349
+    },
+    {
+      "id_evenement": "CASE_039/interview_002#07:event:114-119",
+      "id_passage": "CASE_039/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le compte utilisé appartient à une équipe de maintenance Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 114,
+      "fin": 119,
+      "debut_original": 1353,
+      "fin_original": 1358
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_039/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_039/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_039/interview_002#01:entity:50-71:location",
+      "valeur_cible": "Entrepôt des Orangers",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": 272,
+      "fin_original": 293
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:94-102:relation:2",
+      "id_evenement": "CASE_039/interview_002#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:94-102:relation:3",
+      "id_evenement": "CASE_039/interview_002#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:103-110:relation:4",
+      "id_evenement": "CASE_039/interview_002#01:event:103-110",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:183-191:relation:5",
+      "id_evenement": "CASE_039/interview_002#01:event:183-191",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:183-191:relation:6",
+      "id_evenement": "CASE_039/interview_002#01:event:183-191",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:183-191:relation:7",
+      "id_evenement": "CASE_039/interview_002#01:event:183-191",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:183-191:relation:8",
+      "id_evenement": "CASE_039/interview_002#01:event:183-191",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:238-249:relation:9",
+      "id_evenement": "CASE_039/interview_002#01:event:238-249",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:303-305:relation:10",
+      "id_evenement": "CASE_039/interview_002#01:event:303-305",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#01:event:303-305:relation:11",
+      "id_evenement": "CASE_039/interview_002#01:event:303-305",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_039/interview_002#01:entity:306-319:person",
+      "valeur_cible": "Amira Berrada",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#01",
+      "debut_original": 528,
+      "fin_original": 541
+    },
+    {
+      "id_relation": "CASE_039/interview_002#03:event:72-77:relation:12",
+      "id_evenement": "CASE_039/interview_002#03:event:72-77",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#03:event:72-77:relation:13",
+      "id_evenement": "CASE_039/interview_002#03:event:72-77",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#07:event:18-28:relation:14",
+      "id_evenement": "CASE_039/interview_002#07:event:18-28",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le compte",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#07:event:63-70:relation:15",
+      "id_evenement": "CASE_039/interview_002#07:event:63-70",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_039/interview_002#07:event:114-119:relation:16",
+      "id_evenement": "CASE_039/interview_002#07:event:114-119",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_039/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

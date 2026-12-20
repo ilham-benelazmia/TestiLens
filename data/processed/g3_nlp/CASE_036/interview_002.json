@@ -1,0 +1,631 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_036",
+  "id_entretien": "CASE_036/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_036",
+      "titre": "La Porte qui claque",
+      "categorie": "Agressions et incidents",
+      "date_faits_texte": "08 octobre 2025",
+      "date_faits": "2025-10-08",
+      "site": "Résidence Alizé",
+      "voie": "avenue du Parc",
+      "incident": "photographe enfermée dans une pièce",
+      "personne_centrale": "Rachid Naciri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:43.225352"
+    },
+    "entretien": {
+      "id_entretien": "CASE_036/interview_002",
+      "id_dossier": "CASE_036",
+      "id_personne": "CASE_036/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:43.316017",
+      "transcription_originale": "CASE_036 — Entretien interview_002\nInès Amrani | agent d'accueil | Déclaration fictive\nIdentification\nNom — Inès Amrani\nRôle — agent d'accueil\nAffaire — CASE_036 — La Porte qui claque\nDéclaration\nMon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : le verrou\nintérieur présente une déformation récente. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Résidence Alizé. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Résidence Alizé. Le\ndocument que j'ai consulté indique : le verrou intérieur présente une déformation récente. Cette information provient du\nregistre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le badge de la photographe a été utilisé au rez-de-chaussée\npendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_036/interview_002.pdf",
+      "sha256": "cd5951e36a5c6576f9445522360cc72fa5c1db5f9d45dbec9b54bd20ee16beed"
+    },
+    "personne": {
+      "id_personne": "CASE_036/P2",
+      "id_dossier": "CASE_036",
+      "nom": "Inès Amrani",
+      "role": "agent d'accueil",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_036 — Entretien interview_002\nInès Amrani | agent d'accueil | Déclaration fictive\nIdentification\nNom — Inès Amrani\nRôle — agent d'accueil\nAffaire — CASE_036 — La Porte qui claque\nDéclaration\nMon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : le verrou\nintérieur présente une déformation récente. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis agent d'accueil à Résidence Alizé. Mon rôle m'a donné accès à la\nzone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Résidence Alizé. Le\ndocument que j'ai consulté indique : le verrou intérieur présente une déformation récente. Cette information provient du\nregistre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri\nau moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le badge de la photographe a été utilisé au rez-de-chaussée\npendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_036/interview_002#01",
+        "id_entretien": "CASE_036/interview_002",
+        "id_dossier": "CASE_036",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : le verrou intérieur présente une déformation récente. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits.",
+        "debut": 196,
+        "fin": 539,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_002#02",
+        "id_entretien": "CASE_036/interview_002",
+        "id_dossier": "CASE_036",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 562,
+        "fin": 602,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_002#03",
+        "id_entretien": "CASE_036/interview_002",
+        "id_dossier": "CASE_036",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis agent d'accueil à Résidence Alizé. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 605,
+        "fin": 750,
+        "id_passage_question": "CASE_036/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_002#04",
+        "id_entretien": "CASE_036/interview_002",
+        "id_dossier": "CASE_036",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 751,
+        "fin": 790,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_002#05",
+        "id_entretien": "CASE_036/interview_002",
+        "id_dossier": "CASE_036",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Résidence Alizé. Le document que j'ai consulté indique : le verrou intérieur présente une déformation récente. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Rachid Naciri au moment précis des faits.",
+        "debut": 793,
+        "fin": 1136,
+        "id_passage_question": "CASE_036/interview_002#04",
+        "doublon_de": "CASE_036/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_036/interview_002#06",
+        "id_entretien": "CASE_036/interview_002",
+        "id_dossier": "CASE_036",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1137,
+        "fin": 1186,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_036/interview_002#07",
+        "id_entretien": "CASE_036/interview_002",
+        "id_dossier": "CASE_036",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1189,
+        "fin": 1345,
+        "id_passage_question": "CASE_036/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_036/interview_002#01:entity:50-65:person",
+      "texte": "Résidence Alizé",
+      "type_entite": "PERSON",
+      "valeur_originale": "Résidence Alizé",
+      "valeur_normalisee": "résidence alizé",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 65,
+      "debut_original": 246,
+      "fin_original": 261,
+      "id_passage": "CASE_036/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_036/interview_002#01:entity:302-315:person",
+      "texte": "Rachid Naciri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Rachid Naciri",
+      "valeur_normalisee": "rachid naciri",
+      "statut_normalisation": "normalized",
+      "debut": 302,
+      "fin": 315,
+      "debut_original": 498,
+      "fin_original": 511,
+      "id_passage": "CASE_036/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_036/interview_002#01:event:37-47",
+      "id_passage": "CASE_036/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Résidence Alizé.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 233,
+      "fin_original": 243
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#01:event:88-96",
+      "id_passage": "CASE_036/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le verrou intérieur présente une déformation récente.",
+      "debut": 88,
+      "fin": 96,
+      "debut_original": 284,
+      "fin_original": 292
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#01:event:97-104",
+      "id_passage": "CASE_036/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le verrou intérieur présente une déformation récente.",
+      "debut": 97,
+      "fin": 104,
+      "debut_original": 293,
+      "fin_original": 300
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#01:event:127-135",
+      "id_passage": "CASE_036/interview_002#01",
+      "doublon_de": null,
+      "action": "présente",
+      "predicat": "présente",
+      "participants": [
+        {
+          "valeur_originale": "le verrou intérieur",
+          "valeur_normalisee": "le verrou intérieur"
+        },
+        {
+          "valeur_originale": "une déformation récente",
+          "valeur_normalisee": "une déformation récente"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le verrou intérieur présente une déformation récente.",
+      "debut": 127,
+      "fin": 135,
+      "debut_original": 323,
+      "fin_original": 331
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#01:event:179-187",
+      "id_passage": "CASE_036/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 179,
+      "fin": 187,
+      "debut_original": 375,
+      "fin_original": 383
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#01:event:234-245",
+      "id_passage": "CASE_036/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 234,
+      "fin": 245,
+      "debut_original": 430,
+      "fin_original": 441
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#01:event:299-301",
+      "id_passage": "CASE_036/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Rachid Naciri",
+          "valeur_normalisee": "rachid naciri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Rachid Naciri au moment précis des faits.",
+      "debut": 299,
+      "fin": 301,
+      "debut_original": 495,
+      "fin_original": 497
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#03:event:56-61",
+      "id_passage": "CASE_036/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 56,
+      "fin": 61,
+      "debut_original": 661,
+      "fin_original": 666
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#07:event:33-40",
+      "id_passage": "CASE_036/interview_002#07",
+      "doublon_de": null,
+      "action": "utiliser",
+      "predicat": "utilisé",
+      "participants": [
+        {
+          "valeur_originale": "le badge",
+          "valeur_normalisee": "le badge"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 33,
+      "fin": 40,
+      "debut_original": 1222,
+      "fin_original": 1229
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#07:event:85-92",
+      "id_passage": "CASE_036/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 85,
+      "fin": 92,
+      "debut_original": 1274,
+      "fin_original": 1281
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#07:event:122-132",
+      "id_passage": "CASE_036/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 122,
+      "fin": 132,
+      "debut_original": 1311,
+      "fin_original": 1321
+    },
+    {
+      "id_evenement": "CASE_036/interview_002#07:event:136-141",
+      "id_passage": "CASE_036/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le badge de la photographe a été utilisé au rez-de-chaussée pendant l'incident Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 136,
+      "fin": 141,
+      "debut_original": 1325,
+      "fin_original": 1330
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_036/interview_002#01:event:88-96:relation:1",
+      "id_evenement": "CASE_036/interview_002#01:event:88-96",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:88-96:relation:2",
+      "id_evenement": "CASE_036/interview_002#01:event:88-96",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:97-104:relation:3",
+      "id_evenement": "CASE_036/interview_002#01:event:97-104",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:127-135:relation:4",
+      "id_evenement": "CASE_036/interview_002#01:event:127-135",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le verrou intérieur",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:127-135:relation:5",
+      "id_evenement": "CASE_036/interview_002#01:event:127-135",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une déformation récente",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:179-187:relation:6",
+      "id_evenement": "CASE_036/interview_002#01:event:179-187",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:179-187:relation:7",
+      "id_evenement": "CASE_036/interview_002#01:event:179-187",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:179-187:relation:8",
+      "id_evenement": "CASE_036/interview_002#01:event:179-187",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:179-187:relation:9",
+      "id_evenement": "CASE_036/interview_002#01:event:179-187",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:234-245:relation:10",
+      "id_evenement": "CASE_036/interview_002#01:event:234-245",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:299-301:relation:11",
+      "id_evenement": "CASE_036/interview_002#01:event:299-301",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#01:event:299-301:relation:12",
+      "id_evenement": "CASE_036/interview_002#01:event:299-301",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_036/interview_002#01:entity:302-315:person",
+      "valeur_cible": "Rachid Naciri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#01",
+      "debut_original": 498,
+      "fin_original": 511
+    },
+    {
+      "id_relation": "CASE_036/interview_002#03:event:56-61:relation:13",
+      "id_evenement": "CASE_036/interview_002#03:event:56-61",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#03:event:56-61:relation:14",
+      "id_evenement": "CASE_036/interview_002#03:event:56-61",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#07:event:33-40:relation:15",
+      "id_evenement": "CASE_036/interview_002#07:event:33-40",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le badge",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#07:event:85-92:relation:16",
+      "id_evenement": "CASE_036/interview_002#07:event:85-92",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_036/interview_002#07:event:136-141:relation:17",
+      "id_evenement": "CASE_036/interview_002#07:event:136-141",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_036/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_017",
+  "id_entretien": "CASE_017/interview_003",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_017",
+      "titre": "La Chambre témoin",
+      "categorie": "Vols et cambriolages",
+      "date_faits_texte": "26 mai 2025",
+      "date_faits": "2025-05-26",
+      "site": "Théâtre du Rivage",
+      "voie": "rue des Forges",
+      "incident": "montres manquantes dans une maison",
+      "personne_centrale": "Lina El Mansouri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:37.685899"
+    },
+    "entretien": {
+      "id_entretien": "CASE_017/interview_003",
+      "id_dossier": "CASE_017",
+      "id_personne": "CASE_017/P3",
+      "code_entretien": "interview_003",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:37.849047",
+      "transcription_originale": "CASE_017 — Entretien interview_003\nJade Saïdi | employée de salle | Déclaration fictive\nIdentification\nNom — Jade Saïdi\nRôle — employée de salle\nAffaire — CASE_017 — La Chambre témoin\nDéclaration\nJe connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a\neu lieu à 21 h 32, à proximité de Théâtre du Rivage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas\nassisté à la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis employée de salle à Théâtre du Rivage. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Théâtre du Rivage. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le système d'alarme n'a enregistré aucune intrusion Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_017/interview_003.pdf",
+      "sha256": "1c0077f8c92367d3afe93a759776b91d10736109d1852b7664610e77ca1e16c8"
+    },
+    "personne": {
+      "id_personne": "CASE_017/P3",
+      "id_dossier": "CASE_017",
+      "nom": "Jade Saïdi",
+      "role": "employée de salle",
+      "perimetre_connaissance": "Contexte relationnel et dernier échange; absence de vision directe de l'incident."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_017 — Entretien interview_003\nJade Saïdi | employée de salle | Déclaration fictive\nIdentification\nNom — Jade Saïdi\nRôle — employée de salle\nAffaire — CASE_017 — La Chambre témoin\nDéclaration\nJe connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a\neu lieu à 21 h 32, à proximité de Théâtre du Rivage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas\nassisté à la scène décrite dans le dossier.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis employée de salle à Théâtre du Rivage. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Je connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant\nl'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Théâtre du Rivage. Nous avons parlé\nd'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.\nQuelle information ne pouvez-vous pas confirmer ? — le système d'alarme n'a enregistré aucune intrusion Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nContexte relationnel et dernier échange; absence de vision directe de l'incident.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_017/interview_003#01",
+        "id_entretien": "CASE_017/interview_003",
+        "id_dossier": "CASE_017",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Je connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Théâtre du Rivage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 196,
+        "fin": 476,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_017/interview_003#02",
+        "id_entretien": "CASE_017/interview_003",
+        "id_dossier": "CASE_017",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 499,
+        "fin": 539,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_017/interview_003#03",
+        "id_entretien": "CASE_017/interview_003",
+        "id_dossier": "CASE_017",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis employée de salle à Théâtre du Rivage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 542,
+        "fin": 691,
+        "id_passage_question": "CASE_017/interview_003#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_017/interview_003#04",
+        "id_entretien": "CASE_017/interview_003",
+        "id_dossier": "CASE_017",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 692,
+        "fin": 731,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_017/interview_003#05",
+        "id_entretien": "CASE_017/interview_003",
+        "id_dossier": "CASE_017",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je connaissais Lina El Mansouri dans le cadre de mes fonctions. Avant l'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Théâtre du Rivage. Nous avons parlé d'un rendez-vous prévu le lendemain. Je n'ai pas assisté à la scène décrite dans le dossier.",
+        "debut": 734,
+        "fin": 1014,
+        "id_passage_question": "CASE_017/interview_003#04",
+        "doublon_de": "CASE_017/interview_003#01"
+      },
+      {
+        "id_passage": "CASE_017/interview_003#06",
+        "id_entretien": "CASE_017/interview_003",
+        "id_dossier": "CASE_017",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1015,
+        "fin": 1064,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_017/interview_003#07",
+        "id_entretien": "CASE_017/interview_003",
+        "id_dossier": "CASE_017",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le système d'alarme n'a enregistré aucune intrusion Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1067,
+        "fin": 1196,
+        "id_passage_question": "CASE_017/interview_003#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_017/interview_003#01:entity:128-135:time",
+      "texte": "21 h 32",
+      "type_entite": "TIME",
+      "valeur_originale": "21 h 32",
+      "valeur_normalisee": "21:32",
+      "statut_normalisation": "normalized",
+      "debut": 128,
+      "fin": 135,
+      "debut_original": 324,
+      "fin_original": 331,
+      "id_passage": "CASE_017/interview_003#01"
+    },
+    {
+      "id_entite": "CASE_017/interview_003#01:entity:152-169:location",
+      "texte": "Théâtre du Rivage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Théâtre du Rivage",
+      "valeur_normalisee": "théâtre du rivage",
+      "statut_normalisation": "normalized",
+      "debut": 152,
+      "fin": 169,
+      "debut_original": 348,
+      "fin_original": 365,
+      "id_passage": "CASE_017/interview_003#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_017/interview_003#01:event:3-14",
+      "id_passage": "CASE_017/interview_003#01",
+      "doublon_de": null,
+      "action": "connaître",
+      "predicat": "connaissais",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Lina",
+          "valeur_normalisee": "lina"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je connaissais Lina",
+      "debut": 3,
+      "fin": 14,
+      "debut_original": 199,
+      "fin_original": 210
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#01:event:116-125",
+      "id_passage": "CASE_017/interview_003#01",
+      "doublon_de": null,
+      "action": "avoir lieu",
+      "predicat": "a eu lieu",
+      "participants": [
+        {
+          "valeur_originale": "notre dernier échange vérifiable",
+          "valeur_normalisee": "notre dernier échange vérifiable"
+        },
+        {
+          "valeur_originale": "lieu",
+          "valeur_normalisee": "lieu"
+        }
+      ],
+      "lieux_cites": [
+        "Théâtre du Rivage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "21 h 32",
+          "valeur_normalisee": "21:32",
+          "statut_normalisation": "normalized"
+        }
+      ],
+      "phrase": "Avant l'événement, notre dernier échange vérifiable a eu lieu à 21 h 32, à proximité de Théâtre du Rivage.",
+      "debut": 116,
+      "fin": 125,
+      "debut_original": 312,
+      "fin_original": 321
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#01:event:182-187",
+      "id_passage": "CASE_017/interview_003#01",
+      "doublon_de": null,
+      "action": "parler",
+      "predicat": "parlé",
+      "participants": [
+        {
+          "valeur_originale": "Nous",
+          "valeur_normalisee": "nous"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 182,
+      "fin": 187,
+      "debut_original": 378,
+      "fin_original": 383
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#01:event:205-210",
+      "id_passage": "CASE_017/interview_003#01",
+      "doublon_de": null,
+      "action": "prévoir",
+      "predicat": "prévu",
+      "participants": [
+        {
+          "valeur_originale": "le lendemain",
+          "valeur_normalisee": "le lendemain"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Nous avons parlé d'un rendez-vous prévu le lendemain.",
+      "debut": 205,
+      "fin": 210,
+      "debut_original": 401,
+      "fin_original": 406
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#01:event:237-244",
+      "id_passage": "CASE_017/interview_003#01",
+      "doublon_de": null,
+      "action": "assister",
+      "predicat": "assisté",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas assisté à la scène décrite dans le dossier.",
+      "debut": 237,
+      "fin": 244,
+      "debut_original": 433,
+      "fin_original": 440
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#03:event:8-16",
+      "id_passage": "CASE_017/interview_003#03",
+      "doublon_de": null,
+      "action": "employer",
+      "predicat": "employée",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je suis employée de salle à Théâtre du Rivage.",
+      "debut": 8,
+      "fin": 16,
+      "debut_original": 550,
+      "fin_original": 558
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#03:event:60-65",
+      "id_passage": "CASE_017/interview_003#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 60,
+      "fin": 65,
+      "debut_original": 602,
+      "fin_original": 607
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#07:event:24-34",
+      "id_passage": "CASE_017/interview_003#07",
+      "doublon_de": null,
+      "action": "enregistrer",
+      "predicat": "enregistré",
+      "participants": [
+        {
+          "valeur_originale": "le système",
+          "valeur_normalisee": "le système"
+        },
+        {
+          "valeur_originale": "aucune intrusion",
+          "valeur_normalisee": "aucune intrusion"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le système d'alarme n'a enregistré aucune intrusion Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 24,
+      "fin": 34,
+      "debut_original": 1091,
+      "fin_original": 1101
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#07:event:58-65",
+      "id_passage": "CASE_017/interview_003#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le système d'alarme n'a enregistré aucune intrusion Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 58,
+      "fin": 65,
+      "debut_original": 1125,
+      "fin_original": 1132
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#07:event:95-105",
+      "id_passage": "CASE_017/interview_003#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le système d'alarme n'a enregistré aucune intrusion Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 95,
+      "fin": 105,
+      "debut_original": 1162,
+      "fin_original": 1172
+    },
+    {
+      "id_evenement": "CASE_017/interview_003#07:event:109-114",
+      "id_passage": "CASE_017/interview_003#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le système d'alarme n'a enregistré aucune intrusion Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 109,
+      "fin": 114,
+      "debut_original": 1176,
+      "fin_original": 1181
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_017/interview_003#01:event:3-14:relation:1",
+      "id_evenement": "CASE_017/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#01:event:3-14:relation:2",
+      "id_evenement": "CASE_017/interview_003#01:event:3-14",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Lina",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#01:event:116-125:relation:3",
+      "id_evenement": "CASE_017/interview_003#01:event:116-125",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "notre dernier échange vérifiable",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#01:event:116-125:relation:4",
+      "id_evenement": "CASE_017/interview_003#01:event:116-125",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "lieu",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#01:event:116-125:relation:5",
+      "id_evenement": "CASE_017/interview_003#01:event:116-125",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_017/interview_003#01:entity:152-169:location",
+      "valeur_cible": "Théâtre du Rivage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_017/interview_003#01",
+      "debut_original": 348,
+      "fin_original": 365
+    },
+    {
+      "id_relation": "CASE_017/interview_003#01:event:116-125:relation:6",
+      "id_evenement": "CASE_017/interview_003#01:event:116-125",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_017/interview_003#01:entity:128-135:time",
+      "valeur_cible": "21 h 32",
+      "type_cible": "TIME",
+      "id_passage": "CASE_017/interview_003#01",
+      "debut_original": 324,
+      "fin_original": 331
+    },
+    {
+      "id_relation": "CASE_017/interview_003#01:event:182-187:relation:7",
+      "id_evenement": "CASE_017/interview_003#01:event:182-187",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Nous",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#01:event:205-210:relation:8",
+      "id_evenement": "CASE_017/interview_003#01:event:205-210",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le lendemain",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#01:event:237-244:relation:9",
+      "id_evenement": "CASE_017/interview_003#01:event:237-244",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#03:event:8-16:relation:10",
+      "id_evenement": "CASE_017/interview_003#03:event:8-16",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#03:event:60-65:relation:11",
+      "id_evenement": "CASE_017/interview_003#03:event:60-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#03:event:60-65:relation:12",
+      "id_evenement": "CASE_017/interview_003#03:event:60-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#07:event:24-34:relation:13",
+      "id_evenement": "CASE_017/interview_003#07:event:24-34",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le système",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#07:event:24-34:relation:14",
+      "id_evenement": "CASE_017/interview_003#07:event:24-34",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "aucune intrusion",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#07:event:58-65:relation:15",
+      "id_evenement": "CASE_017/interview_003#07:event:58-65",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_017/interview_003#07:event:109-114:relation:16",
+      "id_evenement": "CASE_017/interview_003#07:event:109-114",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_017/interview_003#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

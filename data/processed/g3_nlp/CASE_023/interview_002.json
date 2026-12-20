@@ -1,0 +1,650 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_023",
+  "id_entretien": "CASE_023/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_023",
+      "titre": "L'Héritage en cascade",
+      "categorie": "Fraudes financières",
+      "date_faits_texte": "19 octobre 2025",
+      "date_faits": "2025-10-19",
+      "site": "Centre Atlas",
+      "voie": "place des Tisserands",
+      "incident": "transferts successifs d'un héritage",
+      "personne_centrale": "Inès Berrada",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:39.324944"
+    },
+    "entretien": {
+      "id_entretien": "CASE_023/interview_002",
+      "id_dossier": "CASE_023",
+      "id_personne": "CASE_023/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:39.433759",
+      "transcription_originale": "CASE_023 — Entretien interview_002\nMehdi Ouhaddou | assistante administrative | Déclaration fictive\nIdentification\nNom — Mehdi Ouhaddou\nRôle — assistante administrative\nAffaire — CASE_023 — L'Héritage en cascade\nDéclaration\nMon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le premier ordre\nporte une référence de dossier incomplète. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis assistante administrative à Centre Atlas. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Centre Atlas. Le\ndocument que j'ai consulté indique : le premier ordre porte une référence de dossier incomplète. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nInès Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le notaire affirme n'avoir transmis qu'une seule instruction Je\nne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_023/interview_002.pdf",
+      "sha256": "69e7e0ed7323fa24114cd8f52954778547d271d28336d76b44f90ee4c3432fd6"
+    },
+    "personne": {
+      "id_personne": "CASE_023/P2",
+      "id_dossier": "CASE_023",
+      "nom": "Mehdi Ouhaddou",
+      "role": "assistante administrative",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_023 — Entretien interview_002\nMehdi Ouhaddou | assistante administrative | Déclaration fictive\nIdentification\nNom — Mehdi Ouhaddou\nRôle — assistante administrative\nAffaire — CASE_023 — L'Héritage en cascade\nDéclaration\nMon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le premier ordre\nporte une référence de dossier incomplète. Cette information provient du registre ou du support de travail auquel j'avais\naccès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis assistante administrative à Centre Atlas. Mon rôle m'a donné accès à\nla zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Centre Atlas. Le\ndocument que j'ai consulté indique : le premier ordre porte une référence de dossier incomplète. Cette information\nprovient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu\nInès Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le notaire affirme n'avoir transmis qu'une seule instruction Je\nne dispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_023/interview_002#01",
+        "id_entretien": "CASE_023/interview_002",
+        "id_dossier": "CASE_023",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le premier ordre porte une référence de dossier incomplète. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.",
+        "debut": 224,
+        "fin": 569,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_023/interview_002#02",
+        "id_entretien": "CASE_023/interview_002",
+        "id_dossier": "CASE_023",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 592,
+        "fin": 632,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_023/interview_002#03",
+        "id_entretien": "CASE_023/interview_002",
+        "id_dossier": "CASE_023",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis assistante administrative à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 635,
+        "fin": 787,
+        "id_passage_question": "CASE_023/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_023/interview_002#04",
+        "id_entretien": "CASE_023/interview_002",
+        "id_dossier": "CASE_023",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 788,
+        "fin": 827,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_023/interview_002#05",
+        "id_entretien": "CASE_023/interview_002",
+        "id_dossier": "CASE_023",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le premier ordre porte une référence de dossier incomplète. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Inès Berrada au moment précis des faits.",
+        "debut": 830,
+        "fin": 1175,
+        "id_passage_question": "CASE_023/interview_002#04",
+        "doublon_de": "CASE_023/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_023/interview_002#06",
+        "id_entretien": "CASE_023/interview_002",
+        "id_dossier": "CASE_023",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1176,
+        "fin": 1225,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_023/interview_002#07",
+        "id_entretien": "CASE_023/interview_002",
+        "id_dossier": "CASE_023",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le notaire affirme n'avoir transmis qu'une seule instruction Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1228,
+        "fin": 1366,
+        "id_passage_question": "CASE_023/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_023/interview_002#01:entity:305-317:person",
+      "texte": "Inès Berrada",
+      "type_entite": "PERSON",
+      "valeur_originale": "Inès Berrada",
+      "valeur_normalisee": "inès berrada",
+      "statut_normalisation": "normalized",
+      "debut": 305,
+      "fin": 317,
+      "debut_original": 529,
+      "fin_original": 541,
+      "id_passage": "CASE_023/interview_002#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_023/interview_002#01:event:37-47",
+      "id_passage": "CASE_023/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Centre Atlas.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 261,
+      "fin_original": 271
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#01:event:85-93",
+      "id_passage": "CASE_023/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "que",
+          "valeur_normalisee": "que"
+        },
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le premier ordre porte une référence de dossier incomplète.",
+      "debut": 85,
+      "fin": 93,
+      "debut_original": 309,
+      "fin_original": 317
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#01:event:94-101",
+      "id_passage": "CASE_023/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [
+        {
+          "valeur_originale": "Le document",
+          "valeur_normalisee": "le document"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le premier ordre porte une référence de dossier incomplète.",
+      "debut": 94,
+      "fin": 101,
+      "debut_original": 318,
+      "fin_original": 325
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#01:event:121-126",
+      "id_passage": "CASE_023/interview_002#01",
+      "doublon_de": null,
+      "action": "porte",
+      "predicat": "porte",
+      "participants": [
+        {
+          "valeur_originale": "le premier ordre",
+          "valeur_normalisee": "le premier ordre"
+        },
+        {
+          "valeur_originale": "une référence",
+          "valeur_normalisee": "une référence"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le premier ordre porte une référence de dossier incomplète.",
+      "debut": 121,
+      "fin": 126,
+      "debut_original": 345,
+      "fin_original": 350
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#01:event:182-190",
+      "id_passage": "CASE_023/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [
+        {
+          "valeur_originale": "Cette information",
+          "valeur_normalisee": "cette information"
+        },
+        {
+          "valeur_originale": "registre",
+          "valeur_normalisee": "registre"
+        },
+        {
+          "valeur_originale": "support de travail auquel",
+          "valeur_normalisee": "support de travail auquel"
+        },
+        {
+          "valeur_originale": "une observation",
+          "valeur_normalisee": "une observation"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 182,
+      "fin": 190,
+      "debut_original": 406,
+      "fin_original": 414
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#01:event:237-248",
+      "id_passage": "CASE_023/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 237,
+      "fin": 248,
+      "debut_original": 461,
+      "fin_original": 472
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#01:event:302-304",
+      "id_passage": "CASE_023/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Inès Berrada",
+          "valeur_normalisee": "inès berrada"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Inès Berrada au moment précis des faits.",
+      "debut": 302,
+      "fin": 304,
+      "debut_original": 526,
+      "fin_original": 528
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#03:event:63-68",
+      "id_passage": "CASE_023/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 63,
+      "fin": 68,
+      "debut_original": 698,
+      "fin_original": 703
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#07:event:11-18",
+      "id_passage": "CASE_023/interview_002#07",
+      "doublon_de": null,
+      "action": "affirmer",
+      "predicat": "affirme",
+      "participants": [
+        {
+          "valeur_originale": "le notaire",
+          "valeur_normalisee": "le notaire"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le notaire affirme n'avoir transmis qu'une seule instruction Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 11,
+      "fin": 18,
+      "debut_original": 1239,
+      "fin_original": 1246
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#07:event:27-35",
+      "id_passage": "CASE_023/interview_002#07",
+      "doublon_de": null,
+      "action": "transmettre",
+      "predicat": "transmis",
+      "participants": [
+        {
+          "valeur_originale": "une seule instruction",
+          "valeur_normalisee": "une seule instruction"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le notaire affirme n'avoir transmis qu'une seule instruction Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 27,
+      "fin": 35,
+      "debut_original": 1255,
+      "fin_original": 1263
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#07:event:67-74",
+      "id_passage": "CASE_023/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le notaire affirme n'avoir transmis qu'une seule instruction Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 67,
+      "fin": 74,
+      "debut_original": 1295,
+      "fin_original": 1302
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#07:event:104-114",
+      "id_passage": "CASE_023/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le notaire affirme n'avoir transmis qu'une seule instruction Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 104,
+      "fin": 114,
+      "debut_original": 1332,
+      "fin_original": 1342
+    },
+    {
+      "id_evenement": "CASE_023/interview_002#07:event:118-123",
+      "id_passage": "CASE_023/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le notaire affirme n'avoir transmis qu'une seule instruction Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 118,
+      "fin": 123,
+      "debut_original": 1346,
+      "fin_original": 1351
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_023/interview_002#01:event:85-93:relation:1",
+      "id_evenement": "CASE_023/interview_002#01:event:85-93",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "que",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:85-93:relation:2",
+      "id_evenement": "CASE_023/interview_002#01:event:85-93",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:94-101:relation:3",
+      "id_evenement": "CASE_023/interview_002#01:event:94-101",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Le document",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:121-126:relation:4",
+      "id_evenement": "CASE_023/interview_002#01:event:121-126",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le premier ordre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:121-126:relation:5",
+      "id_evenement": "CASE_023/interview_002#01:event:121-126",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une référence",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:182-190:relation:6",
+      "id_evenement": "CASE_023/interview_002#01:event:182-190",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Cette information",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:182-190:relation:7",
+      "id_evenement": "CASE_023/interview_002#01:event:182-190",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "registre",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:182-190:relation:8",
+      "id_evenement": "CASE_023/interview_002#01:event:182-190",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "support de travail auquel",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:182-190:relation:9",
+      "id_evenement": "CASE_023/interview_002#01:event:182-190",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une observation",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:237-248:relation:10",
+      "id_evenement": "CASE_023/interview_002#01:event:237-248",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:302-304:relation:11",
+      "id_evenement": "CASE_023/interview_002#01:event:302-304",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#01:event:302-304:relation:12",
+      "id_evenement": "CASE_023/interview_002#01:event:302-304",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_023/interview_002#01:entity:305-317:person",
+      "valeur_cible": "Inès Berrada",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#01",
+      "debut_original": 529,
+      "fin_original": 541
+    },
+    {
+      "id_relation": "CASE_023/interview_002#03:event:63-68:relation:13",
+      "id_evenement": "CASE_023/interview_002#03:event:63-68",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#03:event:63-68:relation:14",
+      "id_evenement": "CASE_023/interview_002#03:event:63-68",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#07:event:11-18:relation:15",
+      "id_evenement": "CASE_023/interview_002#07:event:11-18",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le notaire",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#07:event:27-35:relation:16",
+      "id_evenement": "CASE_023/interview_002#07:event:27-35",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "une seule instruction",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#07:event:67-74:relation:17",
+      "id_evenement": "CASE_023/interview_002#07:event:67-74",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_023/interview_002#07:event:118-123:relation:18",
+      "id_evenement": "CASE_023/interview_002#07:event:118-123",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_023/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

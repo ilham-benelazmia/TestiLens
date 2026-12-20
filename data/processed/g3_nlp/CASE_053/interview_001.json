@@ -1,0 +1,812 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_053",
+  "id_entretien": "CASE_053/interview_001",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_053",
+      "titre": "La Carte des absents",
+      "categorie": "Espionnage et fuite d'informations",
+      "date_faits_texte": "09 mai 2025",
+      "date_faits": "2025-05-09",
+      "site": "Théâtre du Rivage",
+      "voie": "boulevard des Écoles",
+      "incident": "plan de sécurité retrouvé hors site",
+      "personne_centrale": "Jade El Mansouri",
+      "fictif": true,
+      "cree_le": "2026-12-04T22:48:47.866669"
+    },
+    "entretien": {
+      "id_entretien": "CASE_053/interview_001",
+      "id_dossier": "CASE_053",
+      "id_personne": "CASE_053/P1",
+      "code_entretien": "interview_001",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-04T22:48:47.914222",
+      "transcription_originale": "CASE_053 — Entretien interview_001\nSofia Chraïbi | administratrice réseau | Déclaration fictive\nIdentification\nNom — Sofia Chraïbi\nRôle — administratrice réseau\nAffaire — CASE_053 — La Carte des absents\nDéclaration\nLe 09 mai 2025, j'étais à Théâtre du Rivage, côté boulevard des Écoles. À 19 h 12, j'ai personnellement constaté un\nélément lié à l'affaire : le plan porte la mention de révision du 3 septembre. Je peux situer cet événement parce que j'ai\nconsulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui\nl'a placé là.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis administratrice réseau à Théâtre du Rivage. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Le 09 mai 2025, j'étais à Théâtre du Rivage, côté boulevard des Écoles.\nÀ 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : le plan porte la mention de révision du 3 septembre. Je\npeux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge\nmagnétique bleu. Je ne peux pas affirmer qui l'a placé là.\nQuelle information ne pouvez-vous pas confirmer ? — le fichier original a été consulté par six comptes Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nObservation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "01_SCENARIOS_ET_ENTRETIENS/CASE_053/interview_001.pdf",
+      "sha256": "6cd0968b7c60c1f074eeb37d43b10fc439a73f2ab5d67e82c84834721b4c78f1"
+    },
+    "personne": {
+      "id_personne": "CASE_053/P1",
+      "id_dossier": "CASE_053",
+      "nom": "Sofia Chraïbi",
+      "role": "administratrice réseau",
+      "perimetre_connaissance": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_053 — Entretien interview_001\nSofia Chraïbi | administratrice réseau | Déclaration fictive\nIdentification\nNom — Sofia Chraïbi\nRôle — administratrice réseau\nAffaire — CASE_053 — La Carte des absents\nDéclaration\nLe 09 mai 2025, j'étais à Théâtre du Rivage, côté boulevard des Écoles. À 19 h 12, j'ai personnellement constaté un\nélément lié à l'affaire : le plan porte la mention de révision du 3 septembre. Je peux situer cet événement parce que j'ai\nconsulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui\nl'a placé là.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis administratrice réseau à Théâtre du Rivage. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Le 09 mai 2025, j'étais à Théâtre du Rivage, côté boulevard des Écoles.\nÀ 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : le plan porte la mention de révision du 3 septembre. Je\npeux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge\nmagnétique bleu. Je ne peux pas affirmer qui l'a placé là.\nQuelle information ne pouvez-vous pas confirmer ? — le fichier original a été consulté par six comptes Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nObservation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_053/interview_001#01",
+        "id_entretien": "CASE_053/interview_001",
+        "id_dossier": "CASE_053",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Le 09 mai 2025, j'étais à Théâtre du Rivage, côté boulevard des Écoles. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : le plan porte la mention de révision du 3 septembre. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+        "debut": 215,
+        "fin": 586,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_053/interview_001#02",
+        "id_entretien": "CASE_053/interview_001",
+        "id_dossier": "CASE_053",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 609,
+        "fin": 649,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_053/interview_001#03",
+        "id_entretien": "CASE_053/interview_001",
+        "id_dossier": "CASE_053",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis administratrice réseau à Théâtre du Rivage. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 652,
+        "fin": 806,
+        "id_passage_question": "CASE_053/interview_001#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_053/interview_001#04",
+        "id_entretien": "CASE_053/interview_001",
+        "id_dossier": "CASE_053",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 807,
+        "fin": 846,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_053/interview_001#05",
+        "id_entretien": "CASE_053/interview_001",
+        "id_dossier": "CASE_053",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Le 09 mai 2025, j'étais à Théâtre du Rivage, côté boulevard des Écoles. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : le plan porte la mention de révision du 3 septembre. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+        "debut": 849,
+        "fin": 1220,
+        "id_passage_question": "CASE_053/interview_001#04",
+        "doublon_de": "CASE_053/interview_001#01"
+      },
+      {
+        "id_passage": "CASE_053/interview_001#06",
+        "id_entretien": "CASE_053/interview_001",
+        "id_dossier": "CASE_053",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1221,
+        "fin": 1270,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_053/interview_001#07",
+        "id_entretien": "CASE_053/interview_001",
+        "id_dossier": "CASE_053",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le fichier original a été consulté par six comptes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1273,
+        "fin": 1401,
+        "id_passage_question": "CASE_053/interview_001#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_053/interview_001#01:entity:3-14:date",
+      "texte": "09 mai 2025",
+      "type_entite": "DATE",
+      "valeur_originale": "09 mai 2025",
+      "valeur_normalisee": "2025-05-09",
+      "statut_normalisation": "normalized",
+      "debut": 3,
+      "fin": 14,
+      "debut_original": 218,
+      "fin_original": 229,
+      "id_passage": "CASE_053/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_053/interview_001#01:entity:26-43:location",
+      "texte": "Théâtre du Rivage",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Théâtre du Rivage",
+      "valeur_normalisee": "théâtre du rivage",
+      "statut_normalisation": "normalized",
+      "debut": 26,
+      "fin": 43,
+      "debut_original": 241,
+      "fin_original": 258,
+      "id_passage": "CASE_053/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_053/interview_001#01:entity:50-70:location",
+      "texte": "boulevard des Écoles",
+      "type_entite": "LOCATION",
+      "valeur_originale": "boulevard des Écoles",
+      "valeur_normalisee": "boulevard des écoles",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 70,
+      "debut_original": 265,
+      "fin_original": 285,
+      "id_passage": "CASE_053/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_053/interview_001#01:entity:74-81:time",
+      "texte": "19 h 12",
+      "type_entite": "TIME",
+      "valeur_originale": "19 h 12",
+      "valeur_normalisee": "19:12",
+      "statut_normalisation": "normalized",
+      "debut": 74,
+      "fin": 81,
+      "debut_original": 289,
+      "fin_original": 296,
+      "id_passage": "CASE_053/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_053/interview_001#01:entity:182-193:date",
+      "texte": "3 septembre",
+      "type_entite": "DATE",
+      "valeur_originale": "3 septembre",
+      "valeur_normalisee": "--09-03",
+      "statut_normalisation": "partial",
+      "debut": 182,
+      "fin": 193,
+      "debut_original": 397,
+      "fin_original": 408,
+      "id_passage": "CASE_053/interview_001#01"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:18-23",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "être",
+      "predicat": "étais",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [
+        "Théâtre du Rivage"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le 09 mai 2025, j'étais à Théâtre du Rivage, côté boulevard des Écoles.",
+      "debut": 18,
+      "fin": 23,
+      "debut_original": 233,
+      "fin_original": 238
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:50-59",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "boulevard",
+      "predicat": "boulevard",
+      "participants": [
+        {
+          "valeur_originale": "côté",
+          "valeur_normalisee": "côté"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le 09 mai 2025, j'étais à Théâtre du Rivage, côté boulevard des Écoles.",
+      "debut": 50,
+      "fin": 59,
+      "debut_original": 265,
+      "fin_original": 274
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:104-112",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "un élément",
+          "valeur_normalisee": "un élément"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : le plan porte la mention de révision du 3 septembre.",
+      "debut": 104,
+      "fin": 112,
+      "debut_original": 319,
+      "fin_original": 327
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:124-127",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "lier",
+      "predicat": "lié",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : le plan porte la mention de révision du 3 septembre.",
+      "debut": 124,
+      "fin": 127,
+      "debut_original": 339,
+      "fin_original": 342
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:150-155",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "porte",
+      "predicat": "porte",
+      "participants": [
+        {
+          "valeur_originale": "le plan",
+          "valeur_normalisee": "le plan"
+        },
+        {
+          "valeur_originale": "la mention",
+          "valeur_normalisee": "la mention"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [
+        {
+          "valeur_originale": "3 septembre",
+          "valeur_normalisee": "--09-03",
+          "statut_normalisation": "partial"
+        }
+      ],
+      "heures_citees": [],
+      "phrase": "À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : le plan porte la mention de révision du 3 septembre.",
+      "debut": 150,
+      "fin": 155,
+      "debut_original": 365,
+      "fin_original": 370
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:203-209",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "situer",
+      "predicat": "situer",
+      "participants": [
+        {
+          "valeur_originale": "cet événement",
+          "valeur_normalisee": "cet événement"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après.",
+      "debut": 203,
+      "fin": 209,
+      "debut_original": 418,
+      "fin_original": 424
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:239-247",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "l'horloge",
+          "valeur_normalisee": "l'horloge"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après.",
+      "debut": 239,
+      "fin": 247,
+      "debut_original": 454,
+      "fin_original": 462
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:295-303",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "remarquer",
+      "predicat": "remarqué",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        },
+        {
+          "valeur_originale": "un badge magnétique",
+          "valeur_normalisee": "un badge magnétique"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai ensuite remarqué un badge magnétique bleu.",
+      "debut": 295,
+      "fin": 303,
+      "debut_original": 510,
+      "fin_original": 518
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:345-353",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "affirmer",
+      "predicat": "affirmer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne peux pas affirmer qui l'a placé là.",
+      "debut": 345,
+      "fin": 353,
+      "debut_original": 560,
+      "fin_original": 568
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#01:event:362-367",
+      "id_passage": "CASE_053/interview_001#01",
+      "doublon_de": null,
+      "action": "placer",
+      "predicat": "placé",
+      "participants": [
+        {
+          "valeur_originale": "qui",
+          "valeur_normalisee": "qui"
+        },
+        {
+          "valeur_originale": "l'",
+          "valeur_normalisee": "l'"
+        },
+        {
+          "valeur_originale": "là",
+          "valeur_normalisee": "là"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne peux pas affirmer qui l'a placé là.",
+      "debut": 362,
+      "fin": 367,
+      "debut_original": 577,
+      "fin_original": 582
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#03:event:8-23",
+      "id_passage": "CASE_053/interview_001#03",
+      "doublon_de": null,
+      "action": "administrateur",
+      "predicat": "administratrice",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je suis administratrice réseau à Théâtre du Rivage.",
+      "debut": 8,
+      "fin": 23,
+      "debut_original": 660,
+      "fin_original": 675
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#03:event:65-70",
+      "id_passage": "CASE_053/interview_001#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [
+        {
+          "valeur_originale": "Mon rôle",
+          "valeur_normalisee": "mon rôle"
+        },
+        {
+          "valeur_originale": "m'",
+          "valeur_normalisee": "m'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 65,
+      "fin": 70,
+      "debut_original": 717,
+      "fin_original": 722
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#07:event:26-34",
+      "id_passage": "CASE_053/interview_001#07",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "le fichier original",
+          "valeur_normalisee": "le fichier original"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le fichier original a été consulté par six comptes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 26,
+      "fin": 34,
+      "debut_original": 1299,
+      "fin_original": 1307
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#07:event:57-64",
+      "id_passage": "CASE_053/interview_001#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le fichier original a été consulté par six comptes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 57,
+      "fin": 64,
+      "debut_original": 1330,
+      "fin_original": 1337
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#07:event:94-104",
+      "id_passage": "CASE_053/interview_001#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le fichier original a été consulté par six comptes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 94,
+      "fin": 104,
+      "debut_original": 1367,
+      "fin_original": 1377
+    },
+    {
+      "id_evenement": "CASE_053/interview_001#07:event:108-113",
+      "id_passage": "CASE_053/interview_001#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [
+        {
+          "valeur_originale": "cette réserve",
+          "valeur_normalisee": "cette réserve"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le fichier original a été consulté par six comptes Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 108,
+      "fin": 113,
+      "debut_original": 1381,
+      "fin_original": 1386
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_053/interview_001#01:event:18-23:relation:1",
+      "id_evenement": "CASE_053/interview_001#01:event:18-23",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:18-23:relation:2",
+      "id_evenement": "CASE_053/interview_001#01:event:18-23",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_053/interview_001#01:entity:26-43:location",
+      "valeur_cible": "Théâtre du Rivage",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": 241,
+      "fin_original": 258
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:50-59:relation:3",
+      "id_evenement": "CASE_053/interview_001#01:event:50-59",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "côté",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:104-112:relation:4",
+      "id_evenement": "CASE_053/interview_001#01:event:104-112",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:104-112:relation:5",
+      "id_evenement": "CASE_053/interview_001#01:event:104-112",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un élément",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:150-155:relation:6",
+      "id_evenement": "CASE_053/interview_001#01:event:150-155",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le plan",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:150-155:relation:7",
+      "id_evenement": "CASE_053/interview_001#01:event:150-155",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la mention",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:150-155:relation:8",
+      "id_evenement": "CASE_053/interview_001#01:event:150-155",
+      "type_relation": "OCCURS_ON",
+      "id_entite": "CASE_053/interview_001#01:entity:182-193:date",
+      "valeur_cible": "3 septembre",
+      "type_cible": "DATE",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": 397,
+      "fin_original": 408
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:203-209:relation:9",
+      "id_evenement": "CASE_053/interview_001#01:event:203-209",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cet événement",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:239-247:relation:10",
+      "id_evenement": "CASE_053/interview_001#01:event:239-247",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:239-247:relation:11",
+      "id_evenement": "CASE_053/interview_001#01:event:239-247",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'horloge",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:295-303:relation:12",
+      "id_evenement": "CASE_053/interview_001#01:event:295-303",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:295-303:relation:13",
+      "id_evenement": "CASE_053/interview_001#01:event:295-303",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "un badge magnétique",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:362-367:relation:14",
+      "id_evenement": "CASE_053/interview_001#01:event:362-367",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "qui",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:362-367:relation:15",
+      "id_evenement": "CASE_053/interview_001#01:event:362-367",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "l'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#01:event:362-367:relation:16",
+      "id_evenement": "CASE_053/interview_001#01:event:362-367",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "là",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#03:event:8-23:relation:17",
+      "id_evenement": "CASE_053/interview_001#03:event:8-23",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#03:event:65-70:relation:18",
+      "id_evenement": "CASE_053/interview_001#03:event:65-70",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Mon rôle",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#03:event:65-70:relation:19",
+      "id_evenement": "CASE_053/interview_001#03:event:65-70",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "m'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#03",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#07:event:26-34:relation:20",
+      "id_evenement": "CASE_053/interview_001#07:event:26-34",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "le fichier original",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#07:event:57-64:relation:21",
+      "id_evenement": "CASE_053/interview_001#07:event:57-64",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_053/interview_001#07:event:108-113:relation:22",
+      "id_evenement": "CASE_053/interview_001#07:event:108-113",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "cette réserve",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_053/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

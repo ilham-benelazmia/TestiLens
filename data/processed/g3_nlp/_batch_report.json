@@ -1,0 +1,28 @@
+{
+  "total": 3,
+  "exported": [
+    {
+      "id_entretien": "CASE_025/interview_001",
+      "path": "data/processed/g3_nlp/CASE_025/interview_001.json",
+      "entites": 5,
+      "evenements": 15,
+      "relations": 21
+    },
+    {
+      "id_entretien": "CASE_025/interview_002",
+      "path": "data/processed/g3_nlp/CASE_025/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 20
+    },
+    {
+      "id_entretien": "CASE_025/interview_003",
+      "path": "data/processed/g3_nlp/CASE_025/interview_003.json",
+      "entites": 3,
+      "evenements": 10,
+      "relations": 16
+    }
+  ],
+  "skipped": [],
+  "failures": []
+}
