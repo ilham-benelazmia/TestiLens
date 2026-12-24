@@ -11,6 +11,9 @@ fr-core-news-sm @ https://github.com/explosion/spacy-models/releases/download/fr
 # ---- G4 : RAG -----------------------------------------------------------------
 numpy>=1.26               # vector store (src/rag/indexing/vector_store.py); also installed by spaCy
 
+# ---- G5 : graphe temporel -------------------------------------------------------
+neo4j>=5.20,<7            # driver officiel (src/graph/connection.py) ; le serveur Neo4j s'installe à part
+
 # ---- Tests --------------------------------------------------------------------
 pytest>=8.0
 
