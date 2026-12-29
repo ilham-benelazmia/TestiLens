@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_047",
+  "id_entretien": "CASE_047/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_047",
+      "titre": "La Chambre 204",
+      "categorie": "Usurpations et secrets d'identité",
+      "date_faits_texte": "16 octobre 2025",
+      "date_faits": "2025-10-16",
+      "site": "Centre Atlas",
+      "voie": "place des Tisserands",
+      "incident": null,
+      "personne_centrale": null,
+      "fictif": true,
+      "cree_le": "2026-12-08T20:10:22.635515"
+    },
+    "entretien": {
+      "id_entretien": "CASE_047/interview_002",
+      "id_dossier": "CASE_047",
+      "id_personne": "CASE_047/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-08T20:10:23.069134",
+      "transcription_originale": "CASE_047 — Entretien interview_002\nAnas Ouhaddou | collègue | Déclaration fictive\nIdentification\nNom — Anas Ouhaddou\nRôle — collègue\nAffaire — CASE_047 — La Chambre 204\nDéclaration\nMon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le bracelet\ncomporte un numéro valide mais une date de naissance incohérente. Cette information provient du registre ou du\nsupport de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au\nmoment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue à Centre Atlas. Mon rôle m'a donné accès à la zone ou au\ndocument que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Centre Atlas. Le\ndocument que j'ai consulté indique : le bracelet comporte un numéro valide mais une date de naissance incohérente.\nCette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.\nJe n'ai pas vu Yasmine Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la personne n'a pas présenté de pièce originale Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "C:/Projects/TestiLens/data/raw/INVESTIGATION_DATASET/01_SCENARIOS_ET_ENTRETIENS/CASE_047/interview_002.pdf",
+      "sha256": "cfe4a6374e095a1da4cdaf569d603e52add2bc86b30e7d49c8167fe820c62103"
+    },
+    "personne": {
+      "id_personne": "CASE_047/P2",
+      "id_dossier": "CASE_047",
+      "nom": "Anas Ouhaddou",
+      "role": "collègue",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_047 — Entretien interview_002\nAnas Ouhaddou | collègue | Déclaration fictive\nIdentification\nNom — Anas Ouhaddou\nRôle — collègue\nAffaire — CASE_047 — La Chambre 204\nDéclaration\nMon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le bracelet\ncomporte un numéro valide mais une date de naissance incohérente. Cette information provient du registre ou du\nsupport de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au\nmoment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis collègue à Centre Atlas. Mon rôle m'a donné accès à la zone ou au\ndocument que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Centre Atlas. Le\ndocument que j'ai consulté indique : le bracelet comporte un numéro valide mais une date de naissance incohérente.\nCette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.\nJe n'ai pas vu Yasmine Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la personne n'a pas présenté de pièce originale Je ne dispose\npas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_047/interview_002#01",
+        "id_entretien": "CASE_047/interview_002",
+        "id_dossier": "CASE_047",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le bracelet comporte un numéro valide mais une date de naissance incohérente. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au moment précis des faits.",
+        "debut": 181,
+        "fin": 547,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_047/interview_002#02",
+        "id_entretien": "CASE_047/interview_002",
+        "id_dossier": "CASE_047",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 570,
+        "fin": 610,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_047/interview_002#03",
+        "id_entretien": "CASE_047/interview_002",
+        "id_dossier": "CASE_047",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis collègue à Centre Atlas. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 613,
+        "fin": 748,
+        "id_passage_question": "CASE_047/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_047/interview_002#04",
+        "id_entretien": "CASE_047/interview_002",
+        "id_dossier": "CASE_047",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 749,
+        "fin": 788,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_047/interview_002#05",
+        "id_entretien": "CASE_047/interview_002",
+        "id_dossier": "CASE_047",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Centre Atlas. Le document que j'ai consulté indique : le bracelet comporte un numéro valide mais une date de naissance incohérente. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Yasmine Berrada au moment précis des faits.",
+        "debut": 791,
+        "fin": 1157,
+        "id_passage_question": "CASE_047/interview_002#04",
+        "doublon_de": "CASE_047/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_047/interview_002#06",
+        "id_entretien": "CASE_047/interview_002",
+        "id_dossier": "CASE_047",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1158,
+        "fin": 1207,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_047/interview_002#07",
+        "id_entretien": "CASE_047/interview_002",
+        "id_dossier": "CASE_047",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "la personne n'a pas présenté de pièce originale Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1210,
+        "fin": 1335,
+        "id_passage_question": "CASE_047/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_047/interview_002#01:entity:50-62:location",
+      "texte": "Centre Atlas",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Centre Atlas",
+      "valeur_normalisee": "centre atlas",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 62,
+      "debut_original": 231,
+      "fin_original": 243,
+      "id_passage": "CASE_047/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_047/interview_002#01:entity:323-338:person",
+      "texte": "Yasmine Berrada",
+      "type_entite": "PERSON",
+      "valeur_originale": "Yasmine Berrada",
+      "valeur_normalisee": "yasmine berrada",
+      "statut_normalisation": "normalized",
+      "debut": 323,
+      "fin": 338,
+      "debut_original": 504,
+      "fin_original": 519,
+      "id_passage": "CASE_047/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_047/interview_002#03:entity:19-31:location",
+      "texte": "Centre Atlas",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Centre Atlas",
+      "valeur_normalisee": "centre atlas",
+      "statut_normalisation": "normalized",
+      "debut": 19,
+      "fin": 31,
+      "debut_original": 632,
+      "fin_original": 644,
+      "id_passage": "CASE_047/interview_002#03"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_047/interview_002#01:event:37-47",
+      "id_passage": "CASE_047/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Centre Atlas"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Centre Atlas.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 218,
+      "fin_original": 228
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#01:event:85-93",
+      "id_passage": "CASE_047/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le bracelet comporte un numéro valide mais une date de naissance incohérente.",
+      "debut": 85,
+      "fin": 93,
+      "debut_original": 266,
+      "fin_original": 274
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#01:event:94-101",
+      "id_passage": "CASE_047/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le bracelet comporte un numéro valide mais une date de naissance incohérente.",
+      "debut": 94,
+      "fin": 101,
+      "debut_original": 275,
+      "fin_original": 282
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#01:event:116-124",
+      "id_passage": "CASE_047/interview_002#01",
+      "doublon_de": null,
+      "action": "comporte",
+      "predicat": "comporte",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le bracelet comporte un numéro valide mais une date de naissance incohérente.",
+      "debut": 116,
+      "fin": 124,
+      "debut_original": 297,
+      "fin_original": 305
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#01:event:200-208",
+      "id_passage": "CASE_047/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 200,
+      "fin": 208,
+      "debut_original": 381,
+      "fin_original": 389
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#01:event:255-266",
+      "id_passage": "CASE_047/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 255,
+      "fin": 266,
+      "debut_original": 436,
+      "fin_original": 447
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#01:event:320-322",
+      "id_passage": "CASE_047/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Yasmine Berrada",
+          "valeur_normalisee": "yasmine berrada"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Yasmine Berrada au moment précis des faits.",
+      "debut": 320,
+      "fin": 322,
+      "debut_original": 501,
+      "fin_original": 503
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#03:event:46-51",
+      "id_passage": "CASE_047/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 46,
+      "fin": 51,
+      "debut_original": 659,
+      "fin_original": 664
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#07:event:20-28",
+      "id_passage": "CASE_047/interview_002#07",
+      "doublon_de": null,
+      "action": "présenter",
+      "predicat": "présenté",
+      "participants": [
+        {
+          "valeur_originale": "la personne",
+          "valeur_normalisee": "la personne"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "la personne n'a pas présenté de pièce originale",
+      "debut": 20,
+      "fin": 28,
+      "debut_original": 1230,
+      "fin_original": 1238
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#07:event:54-61",
+      "id_passage": "CASE_047/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 54,
+      "fin": 61,
+      "debut_original": 1264,
+      "fin_original": 1271
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#07:event:91-101",
+      "id_passage": "CASE_047/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 91,
+      "fin": 101,
+      "debut_original": 1301,
+      "fin_original": 1311
+    },
+    {
+      "id_evenement": "CASE_047/interview_002#07:event:105-110",
+      "id_passage": "CASE_047/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 105,
+      "fin": 110,
+      "debut_original": 1315,
+      "fin_original": 1320
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_047/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_047/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_047/interview_002#01:entity:50-62:location",
+      "valeur_cible": "Centre Atlas",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_047/interview_002#01",
+      "debut_original": 231,
+      "fin_original": 243
+    },
+    {
+      "id_relation": "CASE_047/interview_002#01:event:85-93:relation:2",
+      "id_evenement": "CASE_047/interview_002#01:event:85-93",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_047/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_047/interview_002#01:event:255-266:relation:3",
+      "id_evenement": "CASE_047/interview_002#01:event:255-266",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_047/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_047/interview_002#01:event:320-322:relation:4",
+      "id_evenement": "CASE_047/interview_002#01:event:320-322",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_047/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_047/interview_002#01:event:320-322:relation:5",
+      "id_evenement": "CASE_047/interview_002#01:event:320-322",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_047/interview_002#01:entity:323-338:person",
+      "valeur_cible": "Yasmine Berrada",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_047/interview_002#01",
+      "debut_original": 504,
+      "fin_original": 519
+    },
+    {
+      "id_relation": "CASE_047/interview_002#07:event:20-28:relation:6",
+      "id_evenement": "CASE_047/interview_002#07:event:20-28",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "la personne",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_047/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_047/interview_002#07:event:54-61:relation:7",
+      "id_evenement": "CASE_047/interview_002#07:event:54-61",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_047/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

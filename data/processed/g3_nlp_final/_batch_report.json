@@ -1,0 +1,1512 @@
+{
+  "total": 215,
+  "exported": [
+    {
+      "id_entretien": "CASE_001/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_001/interview_001.json",
+      "entites": 7,
+      "evenements": 13,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_001/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_001/interview_002.json",
+      "entites": 4,
+      "evenements": 13,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_001/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_001/interview_003.json",
+      "entites": 6,
+      "evenements": 9,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_002/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_002/interview_001.json",
+      "entites": 5,
+      "evenements": 15,
+      "relations": 9
+    },
+    {
+      "id_entretien": "CASE_002/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_002/interview_002.json",
+      "entites": 5,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_002/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_002/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_002/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_002/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_003/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_003/interview_001.json",
+      "entites": 6,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_003/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_003/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_004/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_004/interview_001.json",
+      "entites": 6,
+      "evenements": 15,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_004/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_004/interview_002.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_004/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_004/interview_003.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_004/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_004/interview_004.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_004/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_004/interview_005.json",
+      "entites": 2,
+      "evenements": 14,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_005/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_005/interview_001.json",
+      "entites": 6,
+      "evenements": 13,
+      "relations": 9
+    },
+    {
+      "id_entretien": "CASE_005/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_005/interview_002.json",
+      "entites": 3,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_005/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_005/interview_003.json",
+      "entites": 5,
+      "evenements": 9,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_006/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_006/interview_001.json",
+      "entites": 7,
+      "evenements": 14,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_006/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_006/interview_002.json",
+      "entites": 4,
+      "evenements": 13,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_006/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_006/interview_003.json",
+      "entites": 6,
+      "evenements": 10,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_006/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_006/interview_004.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_007/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_007/interview_001.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_007/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_007/interview_002.json",
+      "entites": 2,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_008/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_008/interview_001.json",
+      "entites": 7,
+      "evenements": 16,
+      "relations": 10
+    },
+    {
+      "id_entretien": "CASE_008/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_008/interview_002.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_008/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_008/interview_003.json",
+      "entites": 6,
+      "evenements": 12,
+      "relations": 9
+    },
+    {
+      "id_entretien": "CASE_008/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_008/interview_004.json",
+      "entites": 4,
+      "evenements": 13,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_008/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_008/interview_005.json",
+      "entites": 4,
+      "evenements": 14,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_009/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_009/interview_001.json",
+      "entites": 6,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_009/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_009/interview_002.json",
+      "entites": 4,
+      "evenements": 11,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_009/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_009/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_010/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_010/interview_001.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_010/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_010/interview_002.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_010/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_010/interview_003.json",
+      "entites": 4,
+      "evenements": 10,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_010/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_010/interview_004.json",
+      "entites": 3,
+      "evenements": 11,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_011/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_011/interview_001.json",
+      "entites": 5,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_011/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_011/interview_002.json",
+      "entites": 4,
+      "evenements": 10,
+      "relations": 4
+    },
+    {
+      "id_entretien": "CASE_011/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_011/interview_003.json",
+      "entites": 5,
+      "evenements": 9,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_012/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_012/interview_001.json",
+      "entites": 7,
+      "evenements": 14,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_012/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_012/interview_002.json",
+      "entites": 5,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_012/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_012/interview_003.json",
+      "entites": 6,
+      "evenements": 11,
+      "relations": 9
+    },
+    {
+      "id_entretien": "CASE_012/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_012/interview_004.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_012/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_012/interview_005.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_013/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_013/interview_001.json",
+      "entites": 8,
+      "evenements": 14,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_013/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_013/interview_002.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_013/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_013/interview_003.json",
+      "entites": 6,
+      "evenements": 11,
+      "relations": 9
+    },
+    {
+      "id_entretien": "CASE_014/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_014/interview_001.json",
+      "entites": 6,
+      "evenements": 14,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_014/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_014/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_014/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_014/interview_003.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 9
+    },
+    {
+      "id_entretien": "CASE_014/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_014/interview_004.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_015/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_015/interview_001.json",
+      "entites": 7,
+      "evenements": 13,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_015/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_015/interview_002.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_016/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_016/interview_001.json",
+      "entites": 6,
+      "evenements": 15,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_016/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_016/interview_002.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_016/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_016/interview_003.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 9
+    },
+    {
+      "id_entretien": "CASE_016/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_016/interview_004.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_016/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_016/interview_005.json",
+      "entites": 2,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_017/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_017/interview_001.json",
+      "entites": 5,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_017/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_017/interview_002.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_017/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_017/interview_003.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 9
+    },
+    {
+      "id_entretien": "CASE_018/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_018/interview_001.json",
+      "entites": 5,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_018/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_018/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_018/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_018/interview_003.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 9
+    },
+    {
+      "id_entretien": "CASE_018/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_018/interview_004.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_019/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_019/interview_001.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_019/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_019/interview_002.json",
+      "entites": 1,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_020/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_020/interview_001.json",
+      "entites": 5,
+      "evenements": 16,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_020/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_020/interview_002.json",
+      "entites": 3,
+      "evenements": 14,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_020/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_020/interview_003.json",
+      "entites": 5,
+      "evenements": 12,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_020/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_020/interview_004.json",
+      "entites": 3,
+      "evenements": 14,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_020/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_020/interview_005.json",
+      "entites": 2,
+      "evenements": 16,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_021/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_021/interview_001.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_021/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_021/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_021/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_021/interview_003.json",
+      "entites": 5,
+      "evenements": 9,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_022/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_022/interview_001.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_022/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_022/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_022/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_022/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_022/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_022/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_023/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_023/interview_001.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_023/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_023/interview_002.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_023/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_023/interview_003.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_024/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_024/interview_001.json",
+      "entites": 5,
+      "evenements": 17,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_024/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_024/interview_002.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_024/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_024/interview_003.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_024/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_024/interview_004.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_024/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_024/interview_005.json",
+      "entites": 2,
+      "evenements": 14,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_025/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_025/interview_001.json",
+      "entites": 6,
+      "evenements": 14,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_025/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_025/interview_002.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_025/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_025/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_026/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_026/interview_001.json",
+      "entites": 5,
+      "evenements": 16,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_026/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_026/interview_002.json",
+      "entites": 4,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_026/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_026/interview_003.json",
+      "entites": 6,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_026/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_026/interview_004.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_027/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_027/interview_001.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_027/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_027/interview_002.json",
+      "entites": 3,
+      "evenements": 11,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_028/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_028/interview_001.json",
+      "entites": 6,
+      "evenements": 16,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_028/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_028/interview_002.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_028/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_028/interview_003.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_028/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_028/interview_004.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_028/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_028/interview_005.json",
+      "entites": 2,
+      "evenements": 14,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_029/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_029/interview_001.json",
+      "entites": 5,
+      "evenements": 15,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_029/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_029/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_029/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_029/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_030/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_030/interview_001.json",
+      "entites": 6,
+      "evenements": 17,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_030/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_030/interview_002.json",
+      "entites": 3,
+      "evenements": 11,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_030/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_030/interview_003.json",
+      "entites": 4,
+      "evenements": 10,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_030/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_030/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_031/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_031/interview_001.json",
+      "entites": 5,
+      "evenements": 13,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_031/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_031/interview_002.json",
+      "entites": 1,
+      "evenements": 11,
+      "relations": 3
+    },
+    {
+      "id_entretien": "CASE_032/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_032/interview_001.json",
+      "entites": 6,
+      "evenements": 16,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_032/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_032/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_032/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_032/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_032/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_032/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_032/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_032/interview_005.json",
+      "entites": 2,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_033/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_033/interview_001.json",
+      "entites": 7,
+      "evenements": 13,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_033/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_033/interview_002.json",
+      "entites": 3,
+      "evenements": 11,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_033/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_033/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_034/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_034/interview_001.json",
+      "entites": 6,
+      "evenements": 15,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_034/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_034/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_034/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_034/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_034/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_034/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_035/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_035/interview_001.json",
+      "entites": 7,
+      "evenements": 15,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_035/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_035/interview_002.json",
+      "entites": 4,
+      "evenements": 14,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_035/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_035/interview_003.json",
+      "entites": 5,
+      "evenements": 11,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_036/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_036/interview_001.json",
+      "entites": 7,
+      "evenements": 14,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_036/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_036/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_036/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_036/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_036/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_036/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_036/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_036/interview_005.json",
+      "entites": 2,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_037/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_037/interview_001.json",
+      "entites": 6,
+      "evenements": 14,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_037/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_037/interview_002.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_037/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_037/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_038/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_038/interview_001.json",
+      "entites": 6,
+      "evenements": 14,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_038/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_038/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_038/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_038/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_038/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_038/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_039/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_039/interview_001.json",
+      "entites": 7,
+      "evenements": 14,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_039/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_039/interview_002.json",
+      "entites": 3,
+      "evenements": 11,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_040/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_040/interview_001.json",
+      "entites": 6,
+      "evenements": 14,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_040/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_040/interview_002.json",
+      "entites": 4,
+      "evenements": 11,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_040/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_040/interview_003.json",
+      "entites": 5,
+      "evenements": 9,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_040/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_040/interview_004.json",
+      "entites": 3,
+      "evenements": 11,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_040/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_040/interview_005.json",
+      "entites": 2,
+      "evenements": 11,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_041/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_041/interview_001.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_041/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_041/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_041/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_041/interview_003.json",
+      "entites": 5,
+      "evenements": 9,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_042/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_042/interview_001.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_042/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_042/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_042/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_042/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_042/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_042/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_043/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_043/interview_001.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_043/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_043/interview_002.json",
+      "entites": 1,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_044/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_044/interview_001.json",
+      "entites": 6,
+      "evenements": 14,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_044/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_044/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_044/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_044/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_044/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_044/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_044/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_044/interview_005.json",
+      "entites": 2,
+      "evenements": 13,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_045/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_045/interview_001.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_045/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_045/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_045/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_045/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_046/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_046/interview_001.json",
+      "entites": 5,
+      "evenements": 14,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_046/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_046/interview_002.json",
+      "entites": 3,
+      "evenements": 11,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_046/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_046/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_046/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_046/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_047/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_047/interview_001.json",
+      "entites": 5,
+      "evenements": 13,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_047/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_047/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_047/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_047/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_048/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_048/interview_001.json",
+      "entites": 5,
+      "evenements": 15,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_048/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_048/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_048/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_048/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_048/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_048/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_048/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_048/interview_005.json",
+      "entites": 2,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_049/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_049/interview_001.json",
+      "entites": 6,
+      "evenements": 14,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_049/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_049/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_049/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_049/interview_003.json",
+      "entites": 5,
+      "evenements": 9,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_050/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_050/interview_001.json",
+      "entites": 5,
+      "evenements": 15,
+      "relations": 10
+    },
+    {
+      "id_entretien": "CASE_050/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_050/interview_002.json",
+      "entites": 3,
+      "evenements": 11,
+      "relations": 4
+    },
+    {
+      "id_entretien": "CASE_050/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_050/interview_003.json",
+      "entites": 4,
+      "evenements": 9,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_050/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_050/interview_004.json",
+      "entites": 3,
+      "evenements": 11,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_051/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_051/interview_001.json",
+      "entites": 6,
+      "evenements": 15,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_051/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_051/interview_002.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_052/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_052/interview_001.json",
+      "entites": 6,
+      "evenements": 15,
+      "relations": 8
+    },
+    {
+      "id_entretien": "CASE_052/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_052/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_052/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_052/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_052/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_052/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_052/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_052/interview_005.json",
+      "entites": 2,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_053/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_053/interview_001.json",
+      "entites": 6,
+      "evenements": 15,
+      "relations": 10
+    },
+    {
+      "id_entretien": "CASE_053/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_053/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_053/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_053/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_054/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_054/interview_001.json",
+      "entites": 5,
+      "evenements": 15,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_054/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_054/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_054/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_054/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_054/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_054/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_055/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_055/interview_001.json",
+      "entites": 3,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_055/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_055/interview_002.json",
+      "entites": 1,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_056/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_056/interview_001.json",
+      "entites": 5,
+      "evenements": 15,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_056/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_056/interview_002.json",
+      "entites": 4,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_056/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_056/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_056/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_056/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_056/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_056/interview_005.json",
+      "entites": 2,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_057/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_057/interview_001.json",
+      "entites": 5,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_057/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_057/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_057/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_057/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_058/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_058/interview_001.json",
+      "entites": 4,
+      "evenements": 15,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_058/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_058/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_058/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_058/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_058/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_058/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_059/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_059/interview_001.json",
+      "entites": 6,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_059/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_059/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 6
+    },
+    {
+      "id_entretien": "CASE_059/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_059/interview_003.json",
+      "entites": 5,
+      "evenements": 9,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_060/interview_001",
+      "path": "data/processed/g3_nlp_final/CASE_060/interview_001.json",
+      "entites": 5,
+      "evenements": 13,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_060/interview_002",
+      "path": "data/processed/g3_nlp_final/CASE_060/interview_002.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_060/interview_003",
+      "path": "data/processed/g3_nlp_final/CASE_060/interview_003.json",
+      "entites": 5,
+      "evenements": 10,
+      "relations": 7
+    },
+    {
+      "id_entretien": "CASE_060/interview_004",
+      "path": "data/processed/g3_nlp_final/CASE_060/interview_004.json",
+      "entites": 3,
+      "evenements": 12,
+      "relations": 5
+    },
+    {
+      "id_entretien": "CASE_060/interview_005",
+      "path": "data/processed/g3_nlp_final/CASE_060/interview_005.json",
+      "entites": 2,
+      "evenements": 12,
+      "relations": 5
+    }
+  ],
+  "skipped": [],
+  "failures": []
+}

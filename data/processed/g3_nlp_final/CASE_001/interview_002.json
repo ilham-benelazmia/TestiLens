@@ -1,0 +1,534 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_001",
+  "id_entretien": "CASE_001/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_001",
+      "titre": "La Chambre aux rideaux bleus",
+      "categorie": "Homicides et décès suspects",
+      "date_faits_texte": "03 mars 2025",
+      "date_faits": "2025-03-03",
+      "site": "Hôtel des Arcades",
+      "voie": "rue des Forges",
+      "incident": null,
+      "personne_centrale": null,
+      "fictif": true,
+      "cree_le": "2026-12-08T20:09:59.748741"
+    },
+    "entretien": {
+      "id_entretien": "CASE_001/interview_002",
+      "id_dossier": "CASE_001",
+      "id_personne": "CASE_001/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-08T20:09:59.866729",
+      "transcription_originale": "CASE_001 — Entretien interview_002\nYanis Kettani | serveuse de la réception | Déclaration fictive\nIdentification\nNom — Yanis Kettani\nRôle — serveuse de la réception\nAffaire — CASE_001 — La Chambre aux rideaux bleus\nDéclaration\nMon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : un verre\nportant une empreinte partielle a été isolé sur une desserte. Cette information provient du registre ou du support de\ntravail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis\ndes faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis serveuse de la réception à Hôtel des Arcades. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Hôtel des Arcades.\nLe document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Nadia El Mansouri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le registre du personnel mentionne une sortie à 21 h 32 Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "C:/Projects/TestiLens/data/raw/INVESTIGATION_DATASET/01_SCENARIOS_ET_ENTRETIENS/CASE_001/interview_002.pdf",
+      "sha256": "057bac5122feb4e7046b890d23f154aa2fdf0c9b5a2bc9c0c970a1421d5d89f9"
+    },
+    "personne": {
+      "id_personne": "CASE_001/P2",
+      "id_dossier": "CASE_001",
+      "nom": "Yanis Kettani",
+      "role": "serveuse de la réception",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_001 — Entretien interview_002\nYanis Kettani | serveuse de la réception | Déclaration fictive\nIdentification\nNom — Yanis Kettani\nRôle — serveuse de la réception\nAffaire — CASE_001 — La Chambre aux rideaux bleus\nDéclaration\nMon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : un verre\nportant une empreinte partielle a été isolé sur une desserte. Cette information provient du registre ou du support de\ntravail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis\ndes faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis serveuse de la réception à Hôtel des Arcades. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Hôtel des Arcades.\nLe document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Nadia El Mansouri au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — le registre du personnel mentionne une sortie à 21 h 32 Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_001/interview_002#01",
+        "id_entretien": "CASE_001/interview_002",
+        "id_dossier": "CASE_001",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis des faits.",
+        "debut": 227,
+        "fin": 593,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_001/interview_002#02",
+        "id_entretien": "CASE_001/interview_002",
+        "id_dossier": "CASE_001",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 616,
+        "fin": 656,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_001/interview_002#03",
+        "id_entretien": "CASE_001/interview_002",
+        "id_dossier": "CASE_001",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis serveuse de la réception à Hôtel des Arcades. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 659,
+        "fin": 815,
+        "id_passage_question": "CASE_001/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_001/interview_002#04",
+        "id_entretien": "CASE_001/interview_002",
+        "id_dossier": "CASE_001",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 816,
+        "fin": 855,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_001/interview_002#05",
+        "id_entretien": "CASE_001/interview_002",
+        "id_dossier": "CASE_001",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Hôtel des Arcades. Le document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Nadia El Mansouri au moment précis des faits.",
+        "debut": 858,
+        "fin": 1224,
+        "id_passage_question": "CASE_001/interview_002#04",
+        "doublon_de": "CASE_001/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_001/interview_002#06",
+        "id_entretien": "CASE_001/interview_002",
+        "id_dossier": "CASE_001",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1225,
+        "fin": 1274,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_001/interview_002#07",
+        "id_entretien": "CASE_001/interview_002",
+        "id_dossier": "CASE_001",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le registre du personnel mentionne une sortie à 21 h 32 Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1277,
+        "fin": 1410,
+        "id_passage_question": "CASE_001/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_001/interview_002#01:entity:50-67:location",
+      "texte": "Hôtel des Arcades",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Hôtel des Arcades",
+      "valeur_normalisee": "hôtel des arcades",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 67,
+      "debut_original": 277,
+      "fin_original": 294,
+      "id_passage": "CASE_001/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_001/interview_002#01:entity:321-338:person",
+      "texte": "Nadia El Mansouri",
+      "type_entite": "PERSON",
+      "valeur_originale": "Nadia El Mansouri",
+      "valeur_normalisee": "nadia el mansouri",
+      "statut_normalisation": "normalized",
+      "debut": 321,
+      "fin": 338,
+      "debut_original": 548,
+      "fin_original": 565,
+      "id_passage": "CASE_001/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_001/interview_002#03:entity:35-52:location",
+      "texte": "Hôtel des Arcades",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Hôtel des Arcades",
+      "valeur_normalisee": "hôtel des arcades",
+      "statut_normalisation": "normalized",
+      "debut": 35,
+      "fin": 52,
+      "debut_original": 694,
+      "fin_original": 711,
+      "id_passage": "CASE_001/interview_002#03"
+    },
+    {
+      "id_entite": "CASE_001/interview_002#07:entity:48-55:time",
+      "texte": "21 h 32",
+      "type_entite": "TIME",
+      "valeur_originale": "21 h 32",
+      "valeur_normalisee": "21:32",
+      "statut_normalisation": "normalized",
+      "approximative": false,
+      "debut": 48,
+      "fin": 55,
+      "debut_original": 1325,
+      "fin_original": 1332,
+      "id_passage": "CASE_001/interview_002#07"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_001/interview_002#01:event:37-47",
+      "id_passage": "CASE_001/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Hôtel des Arcades"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Hôtel des Arcades.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 264,
+      "fin_original": 274
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#01:event:90-98",
+      "id_passage": "CASE_001/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte.",
+      "debut": 90,
+      "fin": 98,
+      "debut_original": 317,
+      "fin_original": 325
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#01:event:99-106",
+      "id_passage": "CASE_001/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte.",
+      "debut": 99,
+      "fin": 106,
+      "debut_original": 326,
+      "fin_original": 333
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#01:event:118-125",
+      "id_passage": "CASE_001/interview_002#01",
+      "doublon_de": null,
+      "action": "porter",
+      "predicat": "portant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte.",
+      "debut": 118,
+      "fin": 125,
+      "debut_original": 345,
+      "fin_original": 352
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#01:event:156-161",
+      "id_passage": "CASE_001/interview_002#01",
+      "doublon_de": null,
+      "action": "isoler",
+      "predicat": "isolé",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : un verre portant une empreinte partielle a été isolé sur une desserte.",
+      "debut": 156,
+      "fin": 161,
+      "debut_original": 383,
+      "fin_original": 388
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#01:event:198-206",
+      "id_passage": "CASE_001/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 198,
+      "fin": 206,
+      "debut_original": 425,
+      "fin_original": 433
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#01:event:253-264",
+      "id_passage": "CASE_001/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 253,
+      "fin": 264,
+      "debut_original": 480,
+      "fin_original": 491
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#01:event:318-320",
+      "id_passage": "CASE_001/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Nadia",
+          "valeur_normalisee": "nadia"
+        },
+        {
+          "valeur_originale": "El Mansouri",
+          "valeur_normalisee": "el mansouri"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Nadia El Mansouri au moment précis des faits.",
+      "debut": 318,
+      "fin": 320,
+      "debut_original": 545,
+      "fin_original": 547
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#03:event:67-72",
+      "id_passage": "CASE_001/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 67,
+      "fin": 72,
+      "debut_original": 726,
+      "fin_original": 731
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#07:event:25-34",
+      "id_passage": "CASE_001/interview_002#07",
+      "doublon_de": null,
+      "action": "mentionner",
+      "predicat": "mentionne",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "21 h 32",
+          "valeur_normalisee": "21:32",
+          "statut_normalisation": "normalized",
+          "approximative": false
+        }
+      ],
+      "phrase": "le registre du personnel mentionne une sortie à 21 h 32",
+      "debut": 25,
+      "fin": 34,
+      "debut_original": 1302,
+      "fin_original": 1311
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#07:event:62-69",
+      "id_passage": "CASE_001/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 62,
+      "fin": 69,
+      "debut_original": 1339,
+      "fin_original": 1346
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#07:event:99-109",
+      "id_passage": "CASE_001/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 99,
+      "fin": 109,
+      "debut_original": 1376,
+      "fin_original": 1386
+    },
+    {
+      "id_evenement": "CASE_001/interview_002#07:event:113-118",
+      "id_passage": "CASE_001/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 113,
+      "fin": 118,
+      "debut_original": 1390,
+      "fin_original": 1395
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_001/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_001/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_001/interview_002#01:entity:50-67:location",
+      "valeur_cible": "Hôtel des Arcades",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_001/interview_002#01",
+      "debut_original": 277,
+      "fin_original": 294
+    },
+    {
+      "id_relation": "CASE_001/interview_002#01:event:90-98:relation:2",
+      "id_evenement": "CASE_001/interview_002#01:event:90-98",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_001/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_001/interview_002#01:event:253-264:relation:3",
+      "id_evenement": "CASE_001/interview_002#01:event:253-264",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_001/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_001/interview_002#01:event:318-320:relation:4",
+      "id_evenement": "CASE_001/interview_002#01:event:318-320",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_001/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_001/interview_002#01:event:318-320:relation:5",
+      "id_evenement": "CASE_001/interview_002#01:event:318-320",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Nadia",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_001/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_001/interview_002#01:event:318-320:relation:6",
+      "id_evenement": "CASE_001/interview_002#01:event:318-320",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "El Mansouri",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_001/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_001/interview_002#07:event:25-34:relation:7",
+      "id_evenement": "CASE_001/interview_002#07:event:25-34",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_001/interview_002#07:entity:48-55:time",
+      "valeur_cible": "21 h 32",
+      "type_cible": "TIME",
+      "id_passage": "CASE_001/interview_002#07",
+      "debut_original": 1325,
+      "fin_original": 1332
+    },
+    {
+      "id_relation": "CASE_001/interview_002#07:event:62-69:relation:8",
+      "id_evenement": "CASE_001/interview_002#07:event:62-69",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_001/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

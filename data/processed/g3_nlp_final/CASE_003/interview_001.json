@@ -1,0 +1,518 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_003",
+  "id_entretien": "CASE_003/interview_001",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_003",
+      "titre": "La Note au dos du miroir",
+      "categorie": "Homicides et décès suspects",
+      "date_faits_texte": "09 avril 2025",
+      "date_faits": "2025-04-09",
+      "site": "Entrepôt des Orangers",
+      "voie": "rue du Belvédère",
+      "incident": null,
+      "personne_centrale": null,
+      "fictif": true,
+      "cree_le": "2026-12-08T20:10:00.369452"
+    },
+    "entretien": {
+      "id_entretien": "CASE_003/interview_001",
+      "id_dossier": "CASE_003",
+      "id_personne": "CASE_003/P1",
+      "code_entretien": "interview_001",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-08T20:10:00.432734",
+      "transcription_originale": "CASE_003 — Entretien interview_001\nNadia Zerouali | voisin de palier | Déclaration fictive\nIdentification\nNom — Nadia Zerouali\nRôle — voisin de palier\nAffaire — CASE_003 — La Note au dos du miroir\nDéclaration\nLe 09 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un\nélément lié à l'affaire : la dernière activité informatique attribuée à la victime date de 19 h 47. Je peux situer cet\névénement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je\nne peux pas affirmer qui l'a placé là.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis voisin de palier à Entrepôt des Orangers. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Le 09 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère.\nÀ 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : la dernière activité informatique attribuée à la victime\ndate de 19 h 47. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite\nremarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.\nQuelle information ne pouvez-vous pas confirmer ? — le double de la clé n'a pas été retrouvé dans l'armoire Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nObservation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "C:/Projects/TestiLens/data/raw/INVESTIGATION_DATASET/01_SCENARIOS_ET_ENTRETIENS/CASE_003/interview_001.pdf",
+      "sha256": "716d03236acb6c07814b4e0e0f8cf623f3437f3240d67795fa1600ebf82d7e4d"
+    },
+    "personne": {
+      "id_personne": "CASE_003/P1",
+      "id_dossier": "CASE_003",
+      "nom": "Nadia Zerouali",
+      "role": "voisin de palier",
+      "perimetre_connaissance": "Observation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_003 — Entretien interview_001\nNadia Zerouali | voisin de palier | Déclaration fictive\nIdentification\nNom — Nadia Zerouali\nRôle — voisin de palier\nAffaire — CASE_003 — La Note au dos du miroir\nDéclaration\nLe 09 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un\nélément lié à l'affaire : la dernière activité informatique attribuée à la victime date de 19 h 47. Je peux situer cet\névénement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je\nne peux pas affirmer qui l'a placé là.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis voisin de palier à Entrepôt des Orangers. Mon rôle m'a donné accès\nà la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Le 09 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère.\nÀ 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : la dernière activité informatique attribuée à la victime\ndate de 19 h 47. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite\nremarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.\nQuelle information ne pouvez-vous pas confirmer ? — le double de la clé n'a pas été retrouvé dans l'armoire Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nObservation directe de la séquence initiale et de l'objet; aucune identification certaine de son auteur.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_003/interview_001#01",
+        "id_entretien": "CASE_003/interview_001",
+        "id_dossier": "CASE_003",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Le 09 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : la dernière activité informatique attribuée à la victime date de 19 h 47. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+        "debut": 209,
+        "fin": 603,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_001#02",
+        "id_entretien": "CASE_003/interview_001",
+        "id_dossier": "CASE_003",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 626,
+        "fin": 666,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_001#03",
+        "id_entretien": "CASE_003/interview_001",
+        "id_dossier": "CASE_003",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis voisin de palier à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 669,
+        "fin": 821,
+        "id_passage_question": "CASE_003/interview_001#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_001#04",
+        "id_entretien": "CASE_003/interview_001",
+        "id_dossier": "CASE_003",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 822,
+        "fin": 861,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_001#05",
+        "id_entretien": "CASE_003/interview_001",
+        "id_dossier": "CASE_003",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Le 09 avril 2025, j'étais à Entrepôt des Orangers, côté rue du Belvédère. À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : la dernière activité informatique attribuée à la victime date de 19 h 47. Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après. J'ai ensuite remarqué un badge magnétique bleu. Je ne peux pas affirmer qui l'a placé là.",
+        "debut": 864,
+        "fin": 1258,
+        "id_passage_question": "CASE_003/interview_001#04",
+        "doublon_de": "CASE_003/interview_001#01"
+      },
+      {
+        "id_passage": "CASE_003/interview_001#06",
+        "id_entretien": "CASE_003/interview_001",
+        "id_dossier": "CASE_003",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1259,
+        "fin": 1308,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_003/interview_001#07",
+        "id_entretien": "CASE_003/interview_001",
+        "id_dossier": "CASE_003",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1311,
+        "fin": 1444,
+        "id_passage_question": "CASE_003/interview_001#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_003/interview_001#01:entity:3-16:date",
+      "texte": "09 avril 2025",
+      "type_entite": "DATE",
+      "valeur_originale": "09 avril 2025",
+      "valeur_normalisee": "2025-04-09",
+      "statut_normalisation": "normalized",
+      "debut": 3,
+      "fin": 16,
+      "debut_original": 212,
+      "fin_original": 225,
+      "id_passage": "CASE_003/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_003/interview_001#01:entity:28-49:location",
+      "texte": "Entrepôt des Orangers",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Entrepôt des Orangers",
+      "valeur_normalisee": "entrepôt des orangers",
+      "statut_normalisation": "normalized",
+      "debut": 28,
+      "fin": 49,
+      "debut_original": 237,
+      "fin_original": 258,
+      "id_passage": "CASE_003/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_003/interview_001#01:entity:63-72:location",
+      "texte": "Belvédère",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Belvédère",
+      "valeur_normalisee": "belvédère",
+      "statut_normalisation": "normalized",
+      "debut": 63,
+      "fin": 72,
+      "debut_original": 272,
+      "fin_original": 281,
+      "id_passage": "CASE_003/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_003/interview_001#01:entity:76-83:time",
+      "texte": "19 h 12",
+      "type_entite": "TIME",
+      "valeur_originale": "19 h 12",
+      "valeur_normalisee": "19:12",
+      "statut_normalisation": "normalized",
+      "approximative": false,
+      "debut": 76,
+      "fin": 83,
+      "debut_original": 285,
+      "fin_original": 292,
+      "id_passage": "CASE_003/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_003/interview_001#01:entity:209-216:time",
+      "texte": "19 h 47",
+      "type_entite": "TIME",
+      "valeur_originale": "19 h 47",
+      "valeur_normalisee": "19:47",
+      "statut_normalisation": "normalized",
+      "approximative": false,
+      "debut": 209,
+      "fin": 216,
+      "debut_original": 418,
+      "fin_original": 425,
+      "id_passage": "CASE_003/interview_001#01"
+    },
+    {
+      "id_entite": "CASE_003/interview_001#03:entity:27-48:location",
+      "texte": "Entrepôt des Orangers",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Entrepôt des Orangers",
+      "valeur_normalisee": "entrepôt des orangers",
+      "statut_normalisation": "normalized",
+      "debut": 27,
+      "fin": 48,
+      "debut_original": 696,
+      "fin_original": 717,
+      "id_passage": "CASE_003/interview_001#03"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_003/interview_001#01:event:106-114",
+      "id_passage": "CASE_003/interview_001#01",
+      "doublon_de": null,
+      "action": "constater",
+      "predicat": "constaté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "19 h 12",
+          "valeur_normalisee": "19:12",
+          "statut_normalisation": "normalized",
+          "approximative": false
+        }
+      ],
+      "phrase": "À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : la dernière activité informatique attribuée à la victime date de 19 h 47.",
+      "debut": 106,
+      "fin": 114,
+      "debut_original": 315,
+      "fin_original": 323
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#01:event:126-129",
+      "id_passage": "CASE_003/interview_001#01",
+      "doublon_de": null,
+      "action": "lier",
+      "predicat": "lié",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : la dernière activité informatique attribuée à la victime date de 19 h 47.",
+      "debut": 126,
+      "fin": 129,
+      "debut_original": 335,
+      "fin_original": 338
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#01:event:201-205",
+      "id_passage": "CASE_003/interview_001#01",
+      "doublon_de": null,
+      "action": "dater",
+      "predicat": "date",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "À 19 h 12, j'ai personnellement constaté un élément lié à l'affaire : la dernière activité informatique attribuée à la victime date de 19 h 47.",
+      "debut": 201,
+      "fin": 205,
+      "debut_original": 410,
+      "fin_original": 414
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#01:event:226-232",
+      "id_passage": "CASE_003/interview_001#01",
+      "doublon_de": null,
+      "action": "situer",
+      "predicat": "situer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après.",
+      "debut": 226,
+      "fin": 232,
+      "debut_original": 435,
+      "fin_original": 441
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#01:event:262-270",
+      "id_passage": "CASE_003/interview_001#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je peux situer cet événement parce que j'ai consulté l'horloge de service juste après.",
+      "debut": 262,
+      "fin": 270,
+      "debut_original": 471,
+      "fin_original": 479
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#01:event:318-326",
+      "id_passage": "CASE_003/interview_001#01",
+      "doublon_de": null,
+      "action": "remarquer",
+      "predicat": "remarqué",
+      "participants": [
+        {
+          "valeur_originale": "J'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "J'ai ensuite remarqué un badge magnétique bleu.",
+      "debut": 318,
+      "fin": 326,
+      "debut_original": 527,
+      "fin_original": 535
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#01:event:368-376",
+      "id_passage": "CASE_003/interview_001#01",
+      "doublon_de": null,
+      "action": "affirmer",
+      "predicat": "affirmer",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne peux pas affirmer qui l'a placé là.",
+      "debut": 368,
+      "fin": 376,
+      "debut_original": 577,
+      "fin_original": 585
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#01:event:385-390",
+      "id_passage": "CASE_003/interview_001#01",
+      "doublon_de": null,
+      "action": "placer",
+      "predicat": "placé",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne peux pas affirmer qui l'a placé là.",
+      "debut": 385,
+      "fin": 390,
+      "debut_original": 594,
+      "fin_original": 599
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#03:event:63-68",
+      "id_passage": "CASE_003/interview_001#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 63,
+      "fin": 68,
+      "debut_original": 732,
+      "fin_original": 737
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#07:event:32-40",
+      "id_passage": "CASE_003/interview_001#07",
+      "doublon_de": null,
+      "action": "retrouver",
+      "predicat": "retrouvé",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 32,
+      "fin": 40,
+      "debut_original": 1343,
+      "fin_original": 1351
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#07:event:62-69",
+      "id_passage": "CASE_003/interview_001#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 62,
+      "fin": 69,
+      "debut_original": 1373,
+      "fin_original": 1380
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#07:event:99-109",
+      "id_passage": "CASE_003/interview_001#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 99,
+      "fin": 109,
+      "debut_original": 1410,
+      "fin_original": 1420
+    },
+    {
+      "id_evenement": "CASE_003/interview_001#07:event:113-118",
+      "id_passage": "CASE_003/interview_001#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "le double de la clé n'a pas été retrouvé dans l'armoire Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 113,
+      "fin": 118,
+      "debut_original": 1424,
+      "fin_original": 1429
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_003/interview_001#01:event:106-114:relation:1",
+      "id_evenement": "CASE_003/interview_001#01:event:106-114",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_001#01:event:106-114:relation:2",
+      "id_evenement": "CASE_003/interview_001#01:event:106-114",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_003/interview_001#01:entity:76-83:time",
+      "valeur_cible": "19 h 12",
+      "type_cible": "TIME",
+      "id_passage": "CASE_003/interview_001#01",
+      "debut_original": 285,
+      "fin_original": 292
+    },
+    {
+      "id_relation": "CASE_003/interview_001#01:event:262-270:relation:3",
+      "id_evenement": "CASE_003/interview_001#01:event:262-270",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_001#01:event:318-326:relation:4",
+      "id_evenement": "CASE_003/interview_001#01:event:318-326",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "J'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_001#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_003/interview_001#07:event:62-69:relation:5",
+      "id_evenement": "CASE_003/interview_001#07:event:62-69",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_003/interview_001#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}

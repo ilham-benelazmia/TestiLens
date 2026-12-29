@@ -1,0 +1,503 @@
+{
+  "schema_version": "1.0",
+  "groupe": "G3",
+  "id_dossier": "CASE_015",
+  "id_entretien": "CASE_015/interview_002",
+  "metadonnees": {
+    "dossier": {
+      "id_dossier": "CASE_015",
+      "titre": "La Clé du musée",
+      "categorie": "Vols et cambriolages",
+      "date_faits_texte": "20 avril 2025",
+      "date_faits": "2025-04-20",
+      "site": "Entrepôt des Orangers",
+      "voie": "place des Tisserands",
+      "incident": null,
+      "personne_centrale": null,
+      "fictif": true,
+      "cree_le": "2026-12-08T20:10:04.000167"
+    },
+    "entretien": {
+      "id_entretien": "CASE_015/interview_002",
+      "id_dossier": "CASE_015",
+      "id_personne": "CASE_015/P2",
+      "code_entretien": "interview_002",
+      "numero_session": 1,
+      "date_entretien": null,
+      "date_entretien_source": null,
+      "ingere_le": "2026-12-08T20:10:04.123554",
+      "transcription_originale": "CASE_015 — Entretien interview_002\nKarim Ouhaddou | technicien d'alarme | Déclaration fictive\nIdentification\nNom — Karim Ouhaddou\nRôle — technicien d'alarme\nAffaire — CASE_015 — La Clé du musée\nDéclaration\nMon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le\nregistre papier ne porte aucune signature de retour. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien d'alarme à Entrepôt des Orangers. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Entrepôt des\nOrangers. Le document que j'ai consulté indique : le registre papier ne porte aucune signature de retour. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Maya Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la caméra du couloir montre un chariot vide à 11 h 37 Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+      "chemin_fichier": "C:/Projects/TestiLens/data/raw/INVESTIGATION_DATASET/01_SCENARIOS_ET_ENTRETIENS/CASE_015/interview_002.pdf",
+      "sha256": "6732228adc61462e1cf0b9046a4192e1498a922f73ef0a900c8f04503aebf740"
+    },
+    "personne": {
+      "id_personne": "CASE_015/P2",
+      "id_dossier": "CASE_015",
+      "nom": "Karim Ouhaddou",
+      "role": "technicien d'alarme",
+      "perimetre_connaissance": "Connaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu."
+    }
+  },
+  "source": {
+    "transcription_originale": "CASE_015 — Entretien interview_002\nKarim Ouhaddou | technicien d'alarme | Déclaration fictive\nIdentification\nNom — Karim Ouhaddou\nRôle — technicien d'alarme\nAffaire — CASE_015 — La Clé du musée\nDéclaration\nMon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le\nregistre papier ne porte aucune signature de retour. Cette information provient du registre ou du support de travail auquel\nj'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.\nQuestions et réponses\nQuel est votre lien avec cette affaire ? — Je suis technicien d'alarme à Entrepôt des Orangers. Mon rôle m'a donné\naccès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.\nQu'avez-vous constaté personnellement ? — Mon intervention concerne les traces conservées à Entrepôt des\nOrangers. Le document que j'ai consulté indique : le registre papier ne porte aucune signature de retour. Cette\ninformation provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je\nn'ai pas vu Maya Berrada au moment précis des faits.\nQuelle information ne pouvez-vous pas confirmer ? — la caméra du couloir montre un chariot vide à 11 h 37 Je ne\ndispose pas d'un élément indépendant permettant de lever cette réserve.\nPérimètre de connaissance\nConnaissance documentaire; le témoin distingue les registres consultés de ce qu'il a vu.\nLe témoin distingue ce qu'il a personnellement constaté des informations provenant d'un registre, d'un tiers ou d'une\ndéduction.\nFin de l'entretien\nDéclaration fictive rédigée pour le corpus. Toute information doit être confrontée à sa source documentaire avant d'être\nconsidérée comme établie.",
+    "passages": [
+      {
+        "id_passage": "CASE_015/interview_002#01",
+        "id_entretien": "CASE_015/interview_002",
+        "id_dossier": "CASE_015",
+        "ordre": 1,
+        "section": "declaration",
+        "type_passage": "declaration",
+        "texte": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le registre papier ne porte aucune signature de retour. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.",
+        "debut": 206,
+        "fin": 556,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_015/interview_002#02",
+        "id_entretien": "CASE_015/interview_002",
+        "id_dossier": "CASE_015",
+        "ordre": 2,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quel est votre lien avec cette affaire ?",
+        "debut": 579,
+        "fin": 619,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_015/interview_002#03",
+        "id_entretien": "CASE_015/interview_002",
+        "id_dossier": "CASE_015",
+        "ordre": 3,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Je suis technicien d'alarme à Entrepôt des Orangers. Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+        "debut": 622,
+        "fin": 777,
+        "id_passage_question": "CASE_015/interview_002#02",
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_015/interview_002#04",
+        "id_entretien": "CASE_015/interview_002",
+        "id_dossier": "CASE_015",
+        "ordre": 4,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Qu'avez-vous constaté personnellement ?",
+        "debut": 778,
+        "fin": 817,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_015/interview_002#05",
+        "id_entretien": "CASE_015/interview_002",
+        "id_dossier": "CASE_015",
+        "ordre": 5,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "Mon intervention concerne les traces conservées à Entrepôt des Orangers. Le document que j'ai consulté indique : le registre papier ne porte aucune signature de retour. Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident. Je n'ai pas vu Maya Berrada au moment précis des faits.",
+        "debut": 820,
+        "fin": 1170,
+        "id_passage_question": "CASE_015/interview_002#04",
+        "doublon_de": "CASE_015/interview_002#01"
+      },
+      {
+        "id_passage": "CASE_015/interview_002#06",
+        "id_entretien": "CASE_015/interview_002",
+        "id_dossier": "CASE_015",
+        "ordre": 6,
+        "section": "questions_reponses",
+        "type_passage": "question",
+        "texte": "Quelle information ne pouvez-vous pas confirmer ?",
+        "debut": 1171,
+        "fin": 1220,
+        "id_passage_question": null,
+        "doublon_de": null
+      },
+      {
+        "id_passage": "CASE_015/interview_002#07",
+        "id_entretien": "CASE_015/interview_002",
+        "id_dossier": "CASE_015",
+        "ordre": 7,
+        "section": "questions_reponses",
+        "type_passage": "reponse",
+        "texte": "la caméra du couloir montre un chariot vide à 11 h 37 Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+        "debut": 1223,
+        "fin": 1354,
+        "id_passage_question": "CASE_015/interview_002#06",
+        "doublon_de": null
+      }
+    ]
+  },
+  "entites": [
+    {
+      "id_entite": "CASE_015/interview_002#01:entity:50-71:location",
+      "texte": "Entrepôt des Orangers",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Entrepôt des Orangers",
+      "valeur_normalisee": "entrepôt des orangers",
+      "statut_normalisation": "normalized",
+      "debut": 50,
+      "fin": 71,
+      "debut_original": 256,
+      "fin_original": 277,
+      "id_passage": "CASE_015/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_015/interview_002#01:entity:310-322:person",
+      "texte": "Maya Berrada",
+      "type_entite": "PERSON",
+      "valeur_originale": "Maya Berrada",
+      "valeur_normalisee": "maya berrada",
+      "statut_normalisation": "normalized",
+      "debut": 310,
+      "fin": 322,
+      "debut_original": 516,
+      "fin_original": 528,
+      "id_passage": "CASE_015/interview_002#01"
+    },
+    {
+      "id_entite": "CASE_015/interview_002#03:entity:30-51:location",
+      "texte": "Entrepôt des Orangers",
+      "type_entite": "LOCATION",
+      "valeur_originale": "Entrepôt des Orangers",
+      "valeur_normalisee": "entrepôt des orangers",
+      "statut_normalisation": "normalized",
+      "debut": 30,
+      "fin": 51,
+      "debut_original": 652,
+      "fin_original": 673,
+      "id_passage": "CASE_015/interview_002#03"
+    },
+    {
+      "id_entite": "CASE_015/interview_002#07:entity:46-53:time",
+      "texte": "11 h 37",
+      "type_entite": "TIME",
+      "valeur_originale": "11 h 37",
+      "valeur_normalisee": null,
+      "statut_normalisation": "unresolved",
+      "approximative": false,
+      "debut": 46,
+      "fin": 53,
+      "debut_original": 1269,
+      "fin_original": 1276,
+      "id_passage": "CASE_015/interview_002#07"
+    }
+  ],
+  "evenements": [
+    {
+      "id_evenement": "CASE_015/interview_002#01:event:37-47",
+      "id_passage": "CASE_015/interview_002#01",
+      "doublon_de": null,
+      "action": "conserver",
+      "predicat": "conservées",
+      "participants": [],
+      "lieux_cites": [
+        "Entrepôt des Orangers"
+      ],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon intervention concerne les traces conservées à Entrepôt des Orangers.",
+      "debut": 37,
+      "fin": 47,
+      "debut_original": 243,
+      "fin_original": 253
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#01:event:94-102",
+      "id_passage": "CASE_015/interview_002#01",
+      "doublon_de": null,
+      "action": "consulter",
+      "predicat": "consulté",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le registre papier ne porte aucune signature de retour.",
+      "debut": 94,
+      "fin": 102,
+      "debut_original": 300,
+      "fin_original": 308
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#01:event:103-110",
+      "id_passage": "CASE_015/interview_002#01",
+      "doublon_de": null,
+      "action": "indique",
+      "predicat": "indique",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le registre papier ne porte aucune signature de retour.",
+      "debut": 103,
+      "fin": 110,
+      "debut_original": 309,
+      "fin_original": 316
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#01:event:135-140",
+      "id_passage": "CASE_015/interview_002#01",
+      "doublon_de": null,
+      "action": "porte",
+      "predicat": "porte",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Le document que j'ai consulté indique : le registre papier ne porte aucune signature de retour.",
+      "debut": 135,
+      "fin": 140,
+      "debut_original": 341,
+      "fin_original": 346
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#01:event:187-195",
+      "id_passage": "CASE_015/interview_002#01",
+      "doublon_de": null,
+      "action": "provenir",
+      "predicat": "provient",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 187,
+      "fin": 195,
+      "debut_original": 393,
+      "fin_original": 401
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#01:event:242-253",
+      "id_passage": "CASE_015/interview_002#01",
+      "doublon_de": null,
+      "action": "avoir accè",
+      "predicat": "avais accès",
+      "participants": [
+        {
+          "valeur_originale": "j'",
+          "valeur_normalisee": "j'"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Cette information provient du registre ou du support de travail auquel j'avais accès, et non d'une observation de l'incident.",
+      "debut": 242,
+      "fin": 253,
+      "debut_original": 448,
+      "fin_original": 459
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#01:event:307-309",
+      "id_passage": "CASE_015/interview_002#01",
+      "doublon_de": null,
+      "action": "voir",
+      "predicat": "vu",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        },
+        {
+          "valeur_originale": "Maya Berrada",
+          "valeur_normalisee": "maya berrada"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je n'ai pas vu Maya Berrada au moment précis des faits.",
+      "debut": 307,
+      "fin": 309,
+      "debut_original": 513,
+      "fin_original": 515
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#03:event:66-71",
+      "id_passage": "CASE_015/interview_002#03",
+      "doublon_de": null,
+      "action": "donner",
+      "predicat": "donné",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Mon rôle m'a donné accès à la zone ou au document que je viens de décrire, pas à l'ensemble des faits.",
+      "debut": 66,
+      "fin": 71,
+      "debut_original": 688,
+      "fin_original": 693
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#07:event:39-43",
+      "id_passage": "CASE_015/interview_002#07",
+      "doublon_de": null,
+      "action": "vide",
+      "predicat": "vide",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [
+        {
+          "valeur_originale": "11 h 37",
+          "valeur_normalisee": null,
+          "statut_normalisation": "unresolved",
+          "approximative": false
+        }
+      ],
+      "phrase": "la caméra du couloir montre un chariot vide à 11 h 37",
+      "debut": 39,
+      "fin": 43,
+      "debut_original": 1262,
+      "fin_original": 1266
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#07:event:60-67",
+      "id_passage": "CASE_015/interview_002#07",
+      "doublon_de": null,
+      "action": "disposer",
+      "predicat": "dispose",
+      "participants": [
+        {
+          "valeur_originale": "Je",
+          "valeur_normalisee": "je"
+        }
+      ],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 60,
+      "fin": 67,
+      "debut_original": 1283,
+      "fin_original": 1290
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#07:event:97-107",
+      "id_passage": "CASE_015/interview_002#07",
+      "doublon_de": null,
+      "action": "permettre",
+      "predicat": "permettant",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 97,
+      "fin": 107,
+      "debut_original": 1320,
+      "fin_original": 1330
+    },
+    {
+      "id_evenement": "CASE_015/interview_002#07:event:111-116",
+      "id_passage": "CASE_015/interview_002#07",
+      "doublon_de": null,
+      "action": "lever",
+      "predicat": "lever",
+      "participants": [],
+      "lieux_cites": [],
+      "dates_citees": [],
+      "heures_citees": [],
+      "phrase": "Je ne dispose pas d'un élément indépendant permettant de lever cette réserve.",
+      "debut": 111,
+      "fin": 116,
+      "debut_original": 1334,
+      "fin_original": 1339
+    }
+  ],
+  "relations": [
+    {
+      "id_relation": "CASE_015/interview_002#01:event:37-47:relation:1",
+      "id_evenement": "CASE_015/interview_002#01:event:37-47",
+      "type_relation": "OCCURS_AT",
+      "id_entite": "CASE_015/interview_002#01:entity:50-71:location",
+      "valeur_cible": "Entrepôt des Orangers",
+      "type_cible": "LOCATION",
+      "id_passage": "CASE_015/interview_002#01",
+      "debut_original": 256,
+      "fin_original": 277
+    },
+    {
+      "id_relation": "CASE_015/interview_002#01:event:94-102:relation:2",
+      "id_evenement": "CASE_015/interview_002#01:event:94-102",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_015/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_015/interview_002#01:event:242-253:relation:3",
+      "id_evenement": "CASE_015/interview_002#01:event:242-253",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "j'",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_015/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_015/interview_002#01:event:307-309:relation:4",
+      "id_evenement": "CASE_015/interview_002#01:event:307-309",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_015/interview_002#01",
+      "debut_original": null,
+      "fin_original": null
+    },
+    {
+      "id_relation": "CASE_015/interview_002#01:event:307-309:relation:5",
+      "id_evenement": "CASE_015/interview_002#01:event:307-309",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": "CASE_015/interview_002#01:entity:310-322:person",
+      "valeur_cible": "Maya Berrada",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_015/interview_002#01",
+      "debut_original": 516,
+      "fin_original": 528
+    },
+    {
+      "id_relation": "CASE_015/interview_002#07:event:39-43:relation:6",
+      "id_evenement": "CASE_015/interview_002#07:event:39-43",
+      "type_relation": "OCCURS_AT_TIME",
+      "id_entite": "CASE_015/interview_002#07:entity:46-53:time",
+      "valeur_cible": "11 h 37",
+      "type_cible": "TIME",
+      "id_passage": "CASE_015/interview_002#07",
+      "debut_original": 1269,
+      "fin_original": 1276
+    },
+    {
+      "id_relation": "CASE_015/interview_002#07:event:60-67:relation:7",
+      "id_evenement": "CASE_015/interview_002#07:event:60-67",
+      "type_relation": "PARTICIPANT_IN",
+      "id_entite": null,
+      "valeur_cible": "Je",
+      "type_cible": "PERSON",
+      "id_passage": "CASE_015/interview_002#07",
+      "debut_original": null,
+      "fin_original": null
+    }
+  ],
+  "validation": {
+    "statut": "valide",
+    "nombre_erreurs": 0,
+    "traceabilite_verifiee": true
+  }
+}
