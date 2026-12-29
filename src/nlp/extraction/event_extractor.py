@@ -1,4 +1,5 @@
 
+
 """Extraction d'événements à partir des prédicats et dépendances spaCy."""
 from __future__ import annotations
 
@@ -13,6 +14,7 @@ from src.nlp.preprocessing.text_preprocessor import ProcessedInterview
 
 _SUBJECT_DEPS = {
     "nsubj",
+    "expl:subj",
     "nsubj:pass",
     "nsubjpass",
     "csubj",
@@ -34,6 +36,26 @@ _EVENT_DEPENDENCIES = {
 
 _COMPOUND_NOUNS = {"accès", "lieu"}
 _COPULAR_EVENT_COMPLEMENTS = {"conforme"}
+
+_HUMAN_NOUNS = {
+    "personne", "individu", "homme", "femme", "enfant",
+    "victime", "témoin", "temoin", "suspect", "suspecte",
+    "accusé", "accuse", "accusée", "accusee",
+    "prévenu", "prevenu", "prévenue", "prevenue",
+    "agent", "policier", "policière", "policiere",
+    "voisin", "voisine", "collègue", "collegue",
+    "employé", "employe", "employée", "employee",
+    "médecin", "medecin", "conducteur", "conductrice",
+    "propriétaire", "proprietaire", "gardien", "gardienne",
+    "serveur", "serveuse", "client", "cliente",
+    "passager", "passagère", "passagere",
+    "auteur", "autrice", "responsable",
+}
+
+_PERSON_PRONOUNS = {
+    "je", "j'", "j", "moi", "tu", "toi", "il", "elle",
+    "nous", "vous", "ils", "elles", "lui", "eux",
+}
 
 _PARTICIPIAL_COMPLEMENT_DEPS = {
     "obj",
@@ -130,7 +152,13 @@ def extract_events(
             ) in enumerate(predicates):
 
                 locations, dates, times = assignments[predicate_index]
-                participants = _participants(token, sentence, doc)
+
+                participants = _participants(
+                    token,
+                    sentence,
+                    doc,
+                    sentence_entities,
+                )
 
                 if _has_access_complement(token):
                     participants = tuple(
@@ -236,6 +264,18 @@ def _predicate_spans(
                 )
             )
 
+        elif _is_misparsed_enfuir_predicate(token):
+            override = (
+                "enfuir"
+                if token.lemma_.lower() in {"enfuie", "enfui", "enfuir"}
+                else token.lemma_.lower()
+            )
+            candidates.append(
+                _verb_predicate_span(
+                    token, sentence, action_override=override
+                )
+            )
+
         elif (
             token.pos_ == "NOUN"
             and token.lemma_.lower() in _COMPOUND_NOUNS
@@ -272,10 +312,18 @@ def _predicate_spans(
 
 
 def _is_event_verb(token: Token) -> bool:
+    # Le verbe copulatif être ne constitue pas un événement autonome.
+    # Les participes passifs comme « vue » restent traités séparément.
+    if token.lemma_.lower() in {"être", "palier"}:
+        return False
+
     if (
         _is_modal_support(token)
         or _is_topic_frame(token)
         or _is_copular_identity(token)
+        or _is_non_event_reflexive(token)
+        or _is_attributive_state_participle(token)
+        or _is_abstract_or_state_movement(token)
         or _is_object_oriented_participial_modifier(token)
     ):
         return False
@@ -334,6 +382,14 @@ def _is_topic_frame(token: Token) -> bool:
 
 
 def _is_copular_identity(token: Token) -> bool:
+    movement_verbs = {
+        "aller", "sortir", "rentrer", "revenir", "arriver",
+        "partir", "rester", "entrer", "monter", "descendre",
+        "retourner", "repartir", "fuir", "enfuir", "éloigner",
+        "diriger", "rendre", "déplacer", "précipiter", "réfugier",
+    }
+    if token.lemma_.lower() in movement_verbs:
+        return False
     if (
         token.dep_ != "ROOT"
         or token.morph.get("VerbForm") != ["Part"]
@@ -373,6 +429,78 @@ def _is_copular_identity(token: Token) -> bool:
         and has_pronominal_subject
         and not has_passive_agent
     )
+
+
+def _is_non_event_reflexive(token: Token) -> bool:
+    return (
+        token.lemma_.lower() in {"souvenir", "sentir"}
+        and any(
+            child.dep_ == "expl:comp"
+            and child.lemma_.lower() == "se"
+            for child in token.children
+        )
+    )
+
+
+def _is_attributive_state_participle(token: Token) -> bool:
+    """Rejette les attributs adjectivaux/participiaux et verbes copulatifs d'état."""
+    lemma = token.lemma_.lower()
+    has_obj = any(child.dep_ == "obj" for child in token.children)
+    if has_obj:
+        return False
+
+    if lemma in {"sembler", "paraître"} and any(
+        child.dep_ == "xcomp" for child in token.children
+    ):
+        return True
+
+    if token.morph.get("VerbForm") == ["Part"]:
+        if token.dep_ == "xcomp" and token.head.lemma_.lower() in {
+            "sentir", "sembler", "paraître", "rester", "devenir", "être",
+        }:
+            return True
+        if any(
+            child.dep_ == "aux:tense"
+            and child.lemma_.lower() in {"sembler", "paraître"}
+            for child in token.children
+        ):
+            return True
+
+    return False
+
+
+def _is_abstract_or_state_movement(token: Token) -> bool:
+    """Distingue les déplacements physiques des états, changements scalaires et emplois figurés."""
+    lemma = token.lemma_.lower()
+    if lemma == "rester" and any(
+        child.dep_ == "xcomp"
+        for child in token.children
+    ):
+        return True
+
+    if lemma in {"monter", "descendre"}:
+        has_noun_subject = any(
+            child.dep_ in _SUBJECT_DEPS and child.pos_ == "NOUN"
+            for child in token.children
+        )
+        has_spatial_obl = any(
+            child.dep_.startswith("obl")
+            for child in token.children
+        )
+        if has_noun_subject and not has_spatial_obl:
+            return True
+
+    if lemma == "entrer":
+        abstract_states = {
+            "colère", "panique", "fureur", "transe", "détail", "vigueur", "jeu",
+        }
+        if any(
+            child.dep_.startswith("obl") and child.lemma_.lower() in abstract_states
+            for child in token.children
+        ):
+            return True
+
+    return False
 
 
 def _is_object_oriented_participial_modifier(
@@ -480,6 +608,32 @@ def _is_misparsed_montre(
             for candidate in following[index + 1:index + 5]
         )
         for index, item in enumerate(following)
+    )
+
+
+def _is_misparsed_enfuir_predicate(token: Token) -> bool:
+    return (
+        (
+            token.pos_ in {"NOUN", "ADJ", "ADV"}
+            and token.lemma_.lower() in {"enfuie", "enfui", "enfuir"}
+            and any(
+                child.dep_ == "aux:tense"
+                and child.lemma_.lower() == "être"
+                for child in token.children
+            )
+        )
+        or (
+            token.pos_ == "ADJ"
+            and token.lemma_.lower() in {
+                "entrer", "monter", "descendre", "repartir",
+                "retourner", "sortir", "rentrer", "revenir", "arriver", "partir",
+            }
+            and any(
+                child.dep_ in {"aux:tense", "aux:pass"}
+                and child.lemma_.lower() == "être"
+                for child in token.children
+            )
+        )
     )
 
 
@@ -767,16 +921,31 @@ def _assign_contexts(
             "TIME": 2,
         }.get(entity.type_entite)
 
-        if (
-            type_index is None
-            or not _has_context_marker(sentence, entity)
-        ):
+        if type_index is None:
             continue
 
-        if (
-            len(predicates) > 1
-            and entity.debut < predicate_start
-        ):
+        preposed = entity.debut < predicate_start
+
+        if preposed:
+            # Regle prudente G3.6 : contexte prepose (avant le premier
+            # predicat) rattache au premier evenement, uniquement s'il n'y
+            # a pas de contexte concurrent du meme type prepose.
+            if len(predicates) > 1:
+                same_type_preposed = [
+                    other
+                    for other in entities
+                    if other is not entity
+                    and other.type_entite == entity.type_entite
+                    and other.debut < predicate_start
+                ]
+                if same_type_preposed:
+                    continue
+            target = assignments[0][type_index]
+            if entity.texte not in target:
+                target.append(entity.texte)
+            continue
+
+        if not _has_context_marker(sentence, entity):
             continue
 
         entity_span = sentence.doc.char_span(
@@ -832,8 +1001,7 @@ def _has_context_marker(
         max(0, relative_start - 32):relative_start
     ]
 
-    # Retirer les articles uniquement pour les lieux.
-    # Pour une date, "le" est un marqueur valide.
+
     if entity.type_entite == "LOCATION":
         prefix = re.sub(
             r"\b(?:le|la|les|l['’])\s+$",
@@ -845,18 +1013,69 @@ def _has_context_marker(
     return marker.search(prefix) is not None
 
 
+def _is_person_argument(
+    token: Token,
+    mention: str,
+    entities: list[Entity],
+) -> bool:
+    """Identifie les arguments humains sans confondre les objets et lieux."""
+
+    start = token.idx
+    end = token.idx + len(token.text)
+
+    overlapping_entities = [
+        entity
+        for entity in entities
+        if start < entity.fin and entity.debut < end
+    ]
+
+    # Une entité PERSON est une indication explicite.
+    if any(
+        entity.type_entite == "PERSON"
+        for entity in overlapping_entities
+    ):
+        return True
+
+    # Ne pas transformer un lieu, une date ou une autre entité
+    # explicitement identifiée en personne.
+    if overlapping_entities:
+        return False
+
+    if token.pos_ == "PRON" and token.lower_ in _PERSON_PRONOUNS:
+        return True
+
+    if token.pos_ in {"NOUN", "PROPN"}:
+        if token.lemma_.casefold() in _HUMAN_NOUNS:
+            return True
+
+    # Les noms propres non reconnus par le NER restent des
+    # candidats personnes lorsqu'ils occupent un rôle argumental.
+    if token.pos_ == "PROPN":
+        return True
+
+    normalized = " ".join(mention.casefold().split())
+
+    return any(
+        entity.type_entite == "PERSON"
+        and normalized == " ".join(entity.texte.casefold().split())
+        for entity in entities
+    )
+
 def _participants(
     token: Token,
     sentence: Span,
     doc: Doc,
+    entities: list[Entity],
 ) -> tuple[str, ...]:
-    """Extrait les participants liés au prédicat et à leurs coordinations."""
+    """Extrait les participants humains liés au prédicat."""
+
     if not doc.has_annotation("DEP"):
         return ()
 
     arguments: list[Token] = []
 
     # 1. Sujets et objets directs ou indirects.
+    # Le filtrage humain sera effectué après leur récupération.
     arguments.extend(
         child
         for child in token.children
@@ -895,7 +1114,7 @@ def _participants(
             )
 
     # 5. Certains modèles rattachent un objet à xcomp.
-    # On ne le retient que s'il s'agit d'un nom ou pronom.
+
     arguments.extend(
         child
         for child in token.children
@@ -917,17 +1136,53 @@ def _participants(
     participants: list[str] = []
     seen_tokens: set[int] = set()
 
+    movement_verb = token.lemma_.lower() in {
+        "aller", "sortir", "rentrer", "revenir", "arriver",
+        "partir", "rester", "entrer", "monter", "descendre",
+        "retourner", "repartir", "fuir", "enfuir", "éloigner",
+        "diriger", "rendre", "déplacer", "précipiter", "réfugier",
+    }
+
+    subject_persons = {
+        tuple(child.morph.get("Person"))
+        for child in token.children
+        if child.dep_ in _SUBJECT_DEPS and child.morph.get("Person")
+    }
+
+    reflexive_lemmas = {
+        "me", "te", "se", "nous", "vous", "m'", "t'", "s'"
+    }
+
     for argument in expanded:
         if argument.i in seen_tokens:
             continue
 
         seen_tokens.add(argument.i)
 
-        mention = _participant_text(
-            argument, sentence, doc
-        )
+        # Écarter les pronoms réfléchis qui ne représentent
+        # pas un participant distinct.
+        if (
+            argument.dep_ in {"expl:comp", "obj", "iobj"}
+            and argument.lemma_.lower() in reflexive_lemmas
+            and (
+                argument.morph.get("Reflex") == ["Yes"]
+                or tuple(argument.morph.get("Person")) in subject_persons
+            )
+        ):
+            continue
 
-        if mention and mention not in participants:
+        mention = _participant_text(argument, sentence, doc)
+
+        if not mention:
+            continue
+
+        if movement_verb and mention.casefold() in {"en", "y"}:
+            continue
+
+        if not _is_person_argument(argument, mention, entities):
+            continue
+
+        if mention not in participants:
             participants.append(mention)
 
     return tuple(participants)
@@ -939,6 +1194,7 @@ def _participant_text(
     doc: Doc,
 ) -> str:
     """Récupère le groupe nominal associé à un participant."""
+
     phrase_deps = {
         "det",
         "amod",
