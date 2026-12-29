@@ -5,7 +5,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from src.nlp.extraction.event_extractor import Event
+from src.nlp.extraction.event_extractor import Event, _HUMAN_NOUNS, _PERSON_PRONOUNS
 from src.nlp.extraction.ner_extractor import Entity
 
 
@@ -27,10 +27,26 @@ def _normalize_key(value: str) -> str:
     return " ".join(value.casefold().split())
 
 
+def _is_human_mention(name: str) -> bool:
+    """Ne garde qu'une mention humaine non résolue : pronom, nom humain ou nom propre."""
+    words = [word for word in name.split() if word]
+    if not words:
+        return False
+    stripped = [word.casefold().strip(".,;:!?«»\"'’") for word in words]
+    if any(word in _PERSON_PRONOUNS for word in stripped):
+        return True
+    if any(word in _HUMAN_NOUNS for word in stripped):
+        return True
+    if all(word[0].isupper() and word.isalpha() for word in words):
+        return True
+    return False
+
+
 def _find_entity(
     value: str,
     expected_type: str,
     entities: list[Entity],
+    id_passage: str | None = None,
 ) -> Entity | None:
     """Recherche une entité correspondant exactement à une mention."""
     key = _normalize_key(value)
@@ -39,6 +55,28 @@ def _find_entity(
         if (
             entity.type_entite == expected_type
             and _normalize_key(entity.texte) == key
+            and (
+                id_passage is None
+                or getattr(entity, "id_passage", None) == id_passage
+            )
+        ):
+            return entity
+
+    return None
+
+
+def _find_entity_any_type(
+    value: str,
+    entities: list[Entity],
+    id_passage: str,
+) -> Entity | None:
+    """Recherche une entité de n'importe quel type dans le même passage."""
+    key = _normalize_key(value)
+
+    for entity in entities:
+        if (
+            _normalize_key(entity.texte) == key
+            and getattr(entity, "id_passage", None) == id_passage
         ):
             return entity
 
@@ -59,28 +97,54 @@ def extract_relations(
     seen: set[tuple] = set()
 
     for event in events:
-        targets = [
-            (name, "PERSON", "PARTICIPANT_IN")
-            for name in event.participants
-        ]
+        targets = []
 
+        # Participants : ne pas classer une entité connue non humaine
+        # comme participant. Une mention non résolue n'est conservée
+        # que si elle désigne un humain (pronom ou nom humain).
+        for name in event.participants:
+            entity = _find_entity_any_type(
+                name,
+                entities,
+                event.id_passage,
+            )
+
+            if entity is not None:
+                if entity.type_entite != "PERSON":
+                    continue
+                targets.append((name, entity.type_entite, "PARTICIPANT_IN"))
+                continue
+
+            if not _is_human_mention(name):
+                continue
+
+            targets.append((name, "PERSON", "PARTICIPANT_IN"))
+
+        # Lieux cités dans l'événement.
         targets.extend(
             (name, "LOCATION", "OCCURS_AT")
             for name in event.lieux_cites
         )
 
+        # Dates citées dans l'événement.
         targets.extend(
             (name, "DATE", "OCCURS_ON")
             for name in event.dates_citees
         )
 
+        # Heures citées dans l'événement.
         targets.extend(
             (name, "TIME", "OCCURS_AT_TIME")
             for name in event.heures_citees
         )
 
         for value, entity_type, relation_type in targets:
-            entity = _find_entity(value, entity_type, entities)
+            entity = _find_entity(
+                value,
+                entity_type,
+                entities,
+                event.id_passage,
+            )
 
             key = (
                 event.id_evenement,

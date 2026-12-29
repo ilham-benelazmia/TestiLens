@@ -4,13 +4,14 @@ from types import SimpleNamespace
 from src.nlp.extraction.relation_extractor import extract_relations
 
 
-def make_entity(entity_id, text, entity_type):
+def make_entity(entity_id, text, entity_type, id_passage="PASS_001"):
     return SimpleNamespace(
         id_entite=entity_id,
         texte=text,
         type_entite=entity_type,
         debut_original=0,
         fin_original=len(text),
+        id_passage=id_passage,
     )
 
 
@@ -66,22 +67,57 @@ def test_extract_relations_keeps_unresolved_target():
         assert relation.id_passage == "PASS_001"
 
 
-def test_extract_relations_does_not_duplicate_same_target():
+def test_extract_relations_rejects_entity_from_another_passage():
     entities = [
-        make_entity("ENT_001", "Jean", "PERSON"),
+        make_entity("ENT_001", "Jean", "PERSON", id_passage="PASS_002"),
     ]
+    events = [make_event()]
 
-    event = make_event()
-    event.participants = ["Jean", "Jean"]
-
-    relations = extract_relations(entities, [event])
+    relations = extract_relations(entities, events)
 
     participant_relations = [
         relation
         for relation in relations
         if relation.type_relation == "PARTICIPANT_IN"
     ]
-
     assert len(participant_relations) == 1
-    assert participant_relations[0].valeur_cible == "Jean"
+    assert participant_relations[0].id_entite is None
+
+
+def test_extract_relations_rejects_entity_without_passage():
+    entity = SimpleNamespace(
+        id_entite="ENT_001",
+        texte="Jean",
+        type_entite="PERSON",
+        debut_original=0,
+        fin_original=4,
+    )
+    events = [make_event()]
+
+    relations = extract_relations([entity], events)
+
+    participant_relations = [
+        relation
+        for relation in relations
+        if relation.type_relation == "PARTICIPANT_IN"
+    ]
+    assert len(participant_relations) == 1
+    assert participant_relations[0].id_entite is None
+
+
+def test_extract_relations_links_entity_present_in_same_passage():
+    entities = [
+        make_entity("ENT_001", "Jean", "PERSON", id_passage="PASS_001"),
+    ]
+    events = [make_event()]
+
+    relations = extract_relations(entities, events)
+
+    participant_relations = [
+        relation
+        for relation in relations
+        if relation.type_relation == "PARTICIPANT_IN"
+    ]
+    assert len(participant_relations) == 1
+    assert participant_relations[0].id_entite == "ENT_001"
 

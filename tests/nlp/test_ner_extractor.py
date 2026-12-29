@@ -153,7 +153,7 @@ def test_ner_does_not_add_org_as_a_supported_category(
     assert entities == []
 
 
-def test_ner_includes_declarations_and_questions_but_excludes_all_answers(
+def test_ner_includes_declarations_questions_and_answers_without_duplicates(
     processed_interview_factory,
 ):
     processed = processed_interview_factory(
@@ -199,6 +199,7 @@ def test_ner_includes_declarations_and_questions_but_excludes_all_answers(
     ] == [
         ("Alice", passages[0].source.id_passage),
         ("Bruno", passages[1].source.id_passage),
+        ("Chloé", passages[2].source.id_passage),
     ]
 
 
@@ -634,3 +635,285 @@ def test_ner_extracts_unseen_establishment_names(
         entity.texte == expected and entity.type_entite == "LOCATION"
         for entity in entities
     )
+
+
+def _set_passage_type(processed, passage_type: str, *, duplicate_of=None):
+    passage = processed.passages[0]
+    source = replace(
+        passage.source,
+        type_passage=passage_type,
+        doublon_de=duplicate_of,
+    )
+    return replace(
+        processed,
+        passages=(replace(passage, source=source),),
+    )
+
+
+def _model_with_forced_location(*names: str):
+    nlp = spacy.load("fr_core_news_sm")
+    ruler = nlp.add_pipe("entity_ruler", config={"overwrite_ents": True})
+    ruler.add_patterns(
+        [
+            {
+                "label": "LOCATION",
+                "pattern": [{"LOWER": token.casefold()} for token in name.split()],
+            }
+            for name in names
+        ]
+    )
+    return nlp
+
+
+def test_ner_uses_syntax_to_correct_person_location_confusion_in_answer(
+    processed_interview_factory,
+):
+    text = "Je n'ai pas vu Leïla El Mansouri au moment précis des faits."
+    processed = _set_passage_type(
+        processed_interview_factory([text]), "reponse"
+    )
+    nlp = _model_with_forced_location("Leïla El Mansouri", "Je")
+
+    entities = extract_entities(processed, nlp)
+
+    people = [entity for entity in entities if entity.type_entite == "PERSON"]
+    assert [(entity.texte, entity.id_passage) for entity in people] == [
+        ("Leïla El Mansouri", processed.passages[0].source.id_passage)
+    ]
+    assert all(entity.texte != "Je" for entity in entities)
+    person = people[0]
+    assert processed.passages[0].texte[person.debut:person.fin] == person.texte
+    assert processed.transcription_originale[
+        person.debut_original:person.fin_original
+    ] == person.texte
+
+
+def test_ner_preserves_explicit_hotel_and_street_locations_near_person(
+    processed_interview_factory,
+):
+    text = (
+        "Je n'ai pas vu Leïla El Mansouri près de l'Hôtel des Arcades, "
+        "rue des Forges."
+    )
+    processed = processed_interview_factory([text])
+    nlp = _model_with_forced_location("Leïla El Mansouri")
+
+    entities = extract_entities(processed, nlp)
+
+    assert ("Leïla El Mansouri", "PERSON") in {
+        (entity.texte, entity.type_entite) for entity in entities
+    }
+    assert ("Hôtel des Arcades", "LOCATION") in {
+        (entity.texte, entity.type_entite) for entity in entities
+    }
+    assert ("rue des Forges", "LOCATION") in {
+        (entity.texte, entity.type_entite) for entity in entities
+    }
+
+
+def test_ner_extracts_person_location_date_and_time_from_answer(
+    processed_interview_factory,
+):
+    text = (
+        "Je connais Leïla El Mansouri au Café du Port le 12 octobre 2025 "
+        "à 20 h 30."
+    )
+    processed = _set_passage_type(
+        processed_interview_factory([text]), "reponse"
+    )
+    nlp = _model_with_forced_location("Leïla El Mansouri", "Je")
+
+    entities = extract_entities(processed, nlp)
+    by_type = {(entity.texte, entity.type_entite) for entity in entities}
+
+    assert ("Leïla El Mansouri", "PERSON") in by_type
+    assert ("Café du Port", "LOCATION") in by_type
+    assert ("12 octobre 2025", "DATE") in by_type
+    assert ("20 h 30", "TIME") in by_type
+    assert all(entity.id_passage == processed.passages[0].source.id_passage for entity in entities)
+
+
+def test_ner_keeps_partial_duplicate_answer_and_skips_exact_duplicate(
+    processed_interview_factory,
+):
+    texts = [
+        "Je connais Leïla El Mansouri.",
+        "Je connais Leïla El Mansouri.",
+        "Je confirme que je connais Leïla El Mansouri.",
+    ]
+    processed = processed_interview_factory(texts)
+    passages = list(processed.passages)
+    passages[0] = replace(
+        passages[0],
+        source=replace(passages[0].source, type_passage="declaration"),
+    )
+    passages[1] = replace(
+        passages[1],
+        source=replace(
+            passages[1].source,
+            type_passage="reponse",
+            doublon_de=passages[0].source.id_passage,
+        ),
+    )
+    passages[2] = replace(
+        passages[2],
+        source=replace(passages[2].source, type_passage="reponse"),
+    )
+    processed = replace(processed, passages=tuple(passages))
+    nlp = _model_with_forced_location("Leïla El Mansouri")
+
+    entities = extract_entities(processed, nlp)
+    people = [entity for entity in entities if entity.type_entite == "PERSON"]
+
+    assert [entity.id_passage for entity in people] == [
+        passages[0].source.id_passage,
+        passages[2].source.id_passage,
+    ]
+    assert len({entity.id_entite for entity in people}) == 2
+    assert all(entity.texte == "Leïla El Mansouri" for entity in people)
+
+
+def test_ner_does_not_emit_personal_pronouns_as_person_entities(
+    processed_interview_factory,
+):
+    text = "Je te vois, elle nous appelle et ils arrivent."
+    processed = processed_interview_factory([text])
+    nlp = spacy.load("fr_core_news_sm")
+    ruler = nlp.add_pipe("entity_ruler", config={"overwrite_ents": True})
+    ruler.add_patterns(
+        [
+            {"label": "PERSON", "pattern": [{"LOWER": word}]}
+            for word in ("je", "tu", "elle", "nous", "ils", "vous")
+        ]
+    )
+
+    entities = extract_entities(processed, nlp)
+
+    assert not any(
+        entity.type_entite == "PERSON"
+        and entity.texte.casefold() in {"je", "tu", "elle", "nous", "ils", "vous"}
+        for entity in entities
+    )
+
+
+
+def test_ner_recovers_person_after_human_selecting_verb(
+    processed_interview_factory,
+):
+    text = "Je connaissais Nadia El Mansouri dans le cadre de mes fonctions."
+    processed = processed_interview_factory([text])
+    nlp = _model_with_forced_location("Nadia El Mansouri")
+
+    entities = extract_entities(processed, nlp)
+
+    assert ("Nadia El Mansouri", "PERSON") in {
+        (entity.texte, entity.type_entite) for entity in entities
+    }
+
+
+
+def test_ner_recovers_name_when_spacy_tags_first_token_as_noun(
+    processed_interview_factory,
+):
+    text = "Je connaissais Jade El Mansouri dans le cadre de mes fonctions."
+    processed = processed_interview_factory([text])
+    nlp = _model_with_forced_location("Jade El Mansouri")
+
+    entities = extract_entities(processed, nlp)
+
+    assert ("Jade El Mansouri", "PERSON") in {
+        (entity.texte, entity.type_entite) for entity in entities
+    }
+
+
+
+def test_ner_expands_partial_jade_candidate_to_full_person_name(
+    processed_interview_factory,
+):
+    text = (
+        "Je n'ai pas vu Jade El Mansouri près de l'Hôtel des Arcades, "
+        "rue des Forges."
+    )
+    processed = _set_passage_type(
+        processed_interview_factory([text]), "reponse"
+    )
+    nlp = _model_with_forced_location("Jade")
+
+    entities = extract_entities(processed, nlp)
+    by_type = {(entity.texte, entity.type_entite) for entity in entities}
+
+    assert ("Jade El Mansouri", "PERSON") in by_type
+    assert ("Jade", "PERSON") not in by_type
+    assert ("Hôtel des Arcades", "LOCATION") in by_type
+    assert ("rue des Forges", "LOCATION") in by_type
+    person = next(
+        entity for entity in entities
+        if entity.texte == "Jade El Mansouri"
+    )
+    assert processed.passages[0].texte[person.debut:person.fin] == person.texte
+    assert processed.transcription_originale[
+        person.debut_original:person.fin_original
+    ] == person.texte
+    assert person.id_passage == processed.passages[0].source.id_passage
+
+
+def test_ner_keeps_multiple_people_and_following_location_separate(
+    processed_interview_factory,
+):
+    text = (
+        "Jade El Mansouri a appelé Leïla El Mansouri près de "
+        "l'Hôtel des Arcades."
+    )
+    processed = processed_interview_factory([text])
+    nlp = _model_with_forced_location(
+        "Jade El Mansouri", "Leïla El Mansouri"
+    )
+
+    entities = extract_entities(processed, nlp)
+    by_type = {(entity.texte, entity.type_entite) for entity in entities}
+
+    assert ("Jade El Mansouri", "PERSON") in by_type
+    assert ("Leïla El Mansouri", "PERSON") in by_type
+    assert ("Hôtel des Arcades", "LOCATION") in by_type
+
+
+def test_ner_does_not_expand_a_first_name_without_a_compound_source(
+    processed_interview_factory,
+):
+    processed = processed_interview_factory(["Jade est arrivée."])
+    nlp = spacy.blank("fr")
+    ruler = nlp.add_pipe("entity_ruler")
+    ruler.add_patterns(
+        [{"label": "PERSON", "pattern": [{"LOWER": "jade"}]}]
+    )
+
+    entities = extract_entities(processed, nlp)
+
+    assert [(entity.texte, entity.type_entite) for entity in entities] == [
+        ("Jade", "PERSON")
+    ]
+
+
+def test_ner_filters_personal_pronouns_even_when_model_calls_them_locations(
+    processed_interview_factory,
+):
+    text = "Je te vois, elle nous appelle et ils arrivent."
+    processed = processed_interview_factory([text])
+    nlp = spacy.blank("fr")
+    ruler = nlp.add_pipe("entity_ruler")
+    ruler.add_patterns(
+        [
+            {"label": label, "pattern": [{"LOWER": word}]}
+            for word, label in (
+                ("je", "PERSON"),
+                ("tu", "LOCATION"),
+                ("elle", "PERSON"),
+                ("nous", "LOCATION"),
+                ("ils", "PERSON"),
+            )
+        ]
+    )
+
+    entities = extract_entities(processed, nlp)
+
+    assert entities == []
