@@ -85,9 +85,9 @@ def test_document_chunk_is_frozen():
 def test_retrieval_request_creation():
     request = RetrievalRequest(
         query="Que sait-on de Jean ?",
+        id_dossier="CASE_001",
         top_k=5,
         min_similarity=0.7,
-        id_dossier="CASE_001",
     )
 
     assert request.top_k == 5
@@ -97,18 +97,62 @@ def test_retrieval_request_creation():
 
 def test_retrieval_request_rejects_empty_query():
     with pytest.raises(ValueError):
-        RetrievalRequest(query="   ")
+        RetrievalRequest(
+            query="   ",
+            id_dossier="CASE_001",
+        )
 
 
 def test_retrieval_request_rejects_invalid_top_k():
     with pytest.raises(ValueError):
-        RetrievalRequest(query="Jean", top_k=0)
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            top_k=0,
+        )
 
 
-@pytest.mark.parametrize("score", [-0.1, 1.1, float("nan"), float("inf"), True])
+@pytest.mark.parametrize(
+    "score",
+    [-0.1, 1.1, float("nan"), float("inf"), True],
+)
 def test_retrieval_request_rejects_invalid_similarity(score):
     with pytest.raises(ValueError):
-        RetrievalRequest(query="Jean", min_similarity=score)
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            min_similarity=score,
+        )
+
+
+@pytest.mark.parametrize(
+    "dossier",
+    [None, "", "   ", 123],
+)
+def test_retrieval_request_rejects_invalid_dossier(dossier):
+    with pytest.raises(ValueError):
+        RetrievalRequest(
+            query="Jean",
+            id_dossier=dossier,
+        )
+
+
+def test_retrieval_request_rejects_invalid_interview():
+    with pytest.raises(ValueError):
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            id_entretien="   ",
+        )
+
+
+def test_retrieval_request_allows_optional_interview():
+    request = RetrievalRequest(
+        query="Jean",
+        id_dossier="CASE_001",
+    )
+
+    assert request.id_entretien is None
 
 
 # -------------------- VectorSearchHit --------------------
@@ -121,12 +165,21 @@ def test_vector_search_hit_creation():
     assert hit.similarity == 0.92
 
 
-@pytest.mark.parametrize("score", [-0.1, 1.1, float("nan"), float("inf"), True])
+@pytest.mark.parametrize(
+    "score",
+    [-0.1, 1.1, float("nan"), float("inf"), True],
+)
 def test_vector_search_hit_rejects_invalid_similarity(score):
     with pytest.raises(ValueError):
-        VectorSearchHit(chunk=make_chunk(), similarity=score)
+        VectorSearchHit(
+            chunk=make_chunk(),
+            similarity=score,
+        )
 
 
 def test_vector_search_hit_requires_document_chunk():
     with pytest.raises(TypeError):
-        VectorSearchHit(chunk="invalid", similarity=0.9)
+        VectorSearchHit(
+            chunk="invalid",
+            similarity=0.9,
+        )

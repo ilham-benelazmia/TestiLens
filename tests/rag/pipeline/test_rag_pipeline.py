@@ -1,3 +1,4 @@
+
 from src.rag.generation.response_generator import (
     ResponseGenerator,
 )
@@ -11,7 +12,6 @@ from src.rag.schemas import (
 from src.rag.memory.memory_manager import MemoryManager
 from src.rag.context.context_manager import (
     ContextManager,
-    ContextResult,
 )
 from src.rag.pipeline.rag_pipeline import (
     RAGPipeline,
@@ -77,6 +77,7 @@ def test_pipeline_retrieves_and_builds_context():
 
     request = RetrievalRequest(
         query="Where was the suspect seen?",
+        id_dossier="CASE_001",
         top_k=5,
     )
 
@@ -114,10 +115,12 @@ def test_pipeline_reuses_session_memory():
 
     first_request = RetrievalRequest(
         query="Where was the suspect seen?",
+        id_dossier="CASE_001",
     )
 
     second_request = RetrievalRequest(
         query="Tell me more.",
+        id_dossier="CASE_001",
     )
 
     first_result = pipeline.run(
@@ -153,6 +156,7 @@ def test_pipeline_isolates_sessions():
 
     request = RetrievalRequest(
         query="Find the evidence.",
+        id_dossier="CASE_001",
     )
 
     first = pipeline.run(
@@ -180,6 +184,7 @@ def test_pipeline_handles_empty_retrieval():
 
     request = RetrievalRequest(
         query="Unknown information",
+        id_dossier="CASE_001",
     )
 
     result = pipeline.run(
@@ -200,6 +205,7 @@ def test_pipeline_rejects_empty_session():
 
     request = RetrievalRequest(
         query="Test query",
+        id_dossier="CASE_001",
     )
 
     with pytest.raises(ValueError):
@@ -233,6 +239,7 @@ def test_pipeline_wraps_retrieval_errors():
 
     request = RetrievalRequest(
         query="Test query",
+        id_dossier="CASE_001",
     )
 
     with pytest.raises(
@@ -250,6 +257,7 @@ def test_pipeline_rejects_invalid_retriever_results():
 
     request = RetrievalRequest(
         query="Test query",
+        id_dossier="CASE_001",
     )
 
     with pytest.raises(
@@ -257,6 +265,7 @@ def test_pipeline_rejects_invalid_retriever_results():
         match="invalid search hit",
     ):
         pipeline.run("session_001", request)
+
 
 class FakeLLM:
     """Fake LLM to test integration without Ollama."""
@@ -297,6 +306,7 @@ def test_pipeline_integrates_retrieval_context_and_generation():
 
     request = RetrievalRequest(
         query="Where was the suspect seen?",
+        id_dossier="CASE_001",
         top_k=5,
     )
 
@@ -348,6 +358,7 @@ def test_pipeline_does_not_call_llm_without_evidence():
 
     request = RetrievalRequest(
         query="What happened?",
+        id_dossier="CASE_001",
     )
 
     result = pipeline.run_and_generate(
@@ -372,6 +383,7 @@ def test_pipeline_requires_generator_for_generation():
 
     request = RetrievalRequest(
         query="Test query",
+        id_dossier="CASE_001",
     )
 
     with pytest.raises(
@@ -382,4 +394,3 @@ def test_pipeline_requires_generator_for_generation():
             session_id="session_001",
             request=request,
         )
-

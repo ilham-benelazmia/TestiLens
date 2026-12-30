@@ -37,22 +37,22 @@ def _matches_request(
     hit: VectorSearchHit,
     request: RetrievalRequest,
 ) -> bool:
-    """Apply dossier, interview and similarity filters."""
+    """Apply mandatory dossier, optional interview and similarity filters."""
 
     chunk = hit.chunk
 
-    if (
-        request.id_dossier is not None
-        and chunk.id_dossier != request.id_dossier
-    ):
+    # Mandatory security boundary: never return another dossier.
+    if chunk.id_dossier != request.id_dossier:
         return False
 
+    # Optional interview restriction.
     if (
         request.id_entretien is not None
         and chunk.id_entretien != request.id_entretien
     ):
         return False
 
+    # Minimum similarity threshold.
     if hit.similarity < request.min_similarity:
         return False
 
@@ -71,11 +71,10 @@ def _deduplicate_hits(
 
     best_hits: dict[
         tuple[str, str, str, str],
-        VectorSearchHit
+        VectorSearchHit,
     ] = {}
 
     for hit in hits:
-
         if not isinstance(hit, VectorSearchHit):
             raise TypeError(
                 "Every result must be a VectorSearchHit."
@@ -112,11 +111,12 @@ def rank_hits(
     Ranking pipeline:
     1. Validate the request and configuration.
     2. Validate and deduplicate search results.
-    3. Apply dossier and interview filters.
-    4. Apply the minimum similarity threshold.
-    5. Sort results by descending similarity.
-    6. Optionally limit chunks per source passage.
-    7. Return at most top_k results.
+    3. Enforce mandatory dossier isolation.
+    4. Apply optional interview filtering.
+    5. Apply the minimum similarity threshold.
+    6. Sort results by descending similarity.
+    7. Optionally limit chunks per source passage.
+    8. Return at most top_k results.
 
     Similarity scores remain unchanged.
     """
@@ -138,7 +138,7 @@ def rank_hits(
     # This also supports generators and other iterables.
     unique_hits = _deduplicate_hits(hits)
 
-    # Apply request filters.
+    # Apply mandatory dossier isolation and request filters.
     candidates = [
         hit
         for hit in unique_hits
@@ -161,11 +161,11 @@ def rank_hits(
     selected: list[VectorSearchHit] = []
 
     passage_counts: dict[
-        tuple[str, str, str], int
+        tuple[str, str, str],
+        int,
     ] = defaultdict(int)
 
     for hit in candidates:
-
         chunk = hit.chunk
 
         passage_key = (
@@ -186,7 +186,6 @@ def rank_hits(
         selected.append(hit)
         passage_counts[passage_key] += 1
 
-        # Stop when the requested number of results is reached.
         if len(selected) >= request.top_k:
             break
 

@@ -55,13 +55,11 @@ class FakeEmbeddingService:
     """Simulates the embedding service without a real model."""
 
     def __init__(self, embedding=None, error=None):
-        # Important: preserve an explicitly provided empty list.
         self.embedding = (
             [0.1, 0.2, 0.3]
             if embedding is None
             else embedding
         )
-
         self.error = error
         self.queries = []
 
@@ -102,9 +100,7 @@ class FakeVectorStore:
         if self.error is not None:
             raise self.error
 
-        return (
-            hit for hit in self.hits[:top_k]
-        )
+        return iter(self.hits[:top_k])
 
 
 # ---------------------------------------------------------
@@ -148,6 +144,7 @@ def test_retriever_returns_ranked_results():
 
     request = RetrievalRequest(
         query="Que sait-on de Jean ?",
+        id_dossier="CASE_001",
         top_k=2,
     )
 
@@ -184,13 +181,15 @@ def test_retriever_forwards_interview_filter():
 
     request = RetrievalRequest(
         query="Jean",
+        id_dossier="CASE_001",
         id_entretien="CASE_001/interview_001",
     )
 
     retriever.retrieve(request)
 
     assert store.calls[0]["filters"] == {
-        "id_entretien": "CASE_001/interview_001"
+        "id_dossier": "CASE_001",
+        "id_entretien": "CASE_001/interview_001",
     }
 
 
@@ -250,6 +249,7 @@ def test_retriever_applies_similarity_threshold():
     results = retriever.retrieve(
         RetrievalRequest(
             query="Jean",
+            id_dossier="CASE_001",
             min_similarity=0.70,
         )
     )
@@ -263,11 +263,258 @@ def test_retriever_returns_empty_results():
 
     results = retriever.retrieve(
         RetrievalRequest(
-            query="Personne inconnue"
+            query="Personne inconnue",
+            id_dossier="CASE_001",
         )
     )
 
     assert results == []
+
+
+# ---------------------------------------------------------
+# Adaptive entity retrieval tests
+# ---------------------------------------------------------
+
+def test_retriever_uses_entity_search(monkeypatch):
+    hits = [
+        make_hit("C1", 0.95, passage="PASS_001"),
+        make_hit("C2", 0.80, passage="PASS_002"),
+    ]
+
+    retriever, _, _ = make_retriever(hits)
+
+    request = RetrievalRequest(
+        query="Que sait-on de Jean ?",
+        id_dossier="CASE_001",
+        top_k=5,
+    )
+
+    calls = {}
+
+    def fake_entity_search(
+        semantic_hits,
+        received_request,
+        entities,
+    ):
+        calls["hits"] = semantic_hits
+        calls["request"] = received_request
+        calls["entities"] = entities
+        return semantic_hits
+
+    monkeypatch.setattr(
+        "src.rag.retrieval.retriever.search_by_entities",
+        fake_entity_search,
+    )
+
+    results = retriever.retrieve(
+        request,
+        entities=["Jean"],
+    )
+
+    assert calls["request"] == request
+    assert calls["entities"] == ("Jean",)
+
+    assert {
+        hit.chunk.chunk_id for hit in calls["hits"]
+    } == {"C1", "C2"}
+
+    assert {
+        hit.chunk.chunk_id for hit in results
+    } == {"C1", "C2"}
+
+
+# ---------------------------------------------------------
+# Adaptive temporal retrieval tests
+# ---------------------------------------------------------
+
+def test_retriever_uses_temporal_search(monkeypatch):
+    hits = [
+        make_hit("C1", 0.95, passage="PASS_001"),
+        make_hit("C2", 0.80, passage="PASS_002"),
+    ]
+
+    retriever, _, _ = make_retriever(hits)
+
+    request = RetrievalRequest(
+        query="Que s'est-il passé en janvier ?",
+        id_dossier="CASE_001",
+        top_k=5,
+    )
+
+    calls = {}
+
+    def fake_temporal_search(
+        semantic_hits,
+        received_request,
+        temporal_query,
+    ):
+        calls["hits"] = semantic_hits
+        calls["request"] = received_request
+        calls["temporal_query"] = temporal_query
+        return semantic_hits
+
+    monkeypatch.setattr(
+        "src.rag.retrieval.retriever.search_by_time",
+        fake_temporal_search,
+    )
+
+    results = retriever.retrieve(
+        request,
+        temporal_query="janvier 2025",
+    )
+
+    assert calls["request"] == request
+    assert calls["temporal_query"] == "janvier 2025"
+
+    assert {
+        hit.chunk.chunk_id for hit in calls["hits"]
+    } == {"C1", "C2"}
+
+    assert {
+        hit.chunk.chunk_id for hit in results
+    } == {"C1", "C2"}
+
+
+# ---------------------------------------------------------
+# Adaptive graph retrieval tests
+# ---------------------------------------------------------
+
+def test_retriever_uses_graph_search(monkeypatch):
+    hits = [
+        make_hit("C1", 0.95, passage="PASS_001"),
+        make_hit("C2", 0.80, passage="PASS_002"),
+    ]
+
+    retriever, _, _ = make_retriever(hits)
+
+    request = RetrievalRequest(
+        query="Quels événements sont liés ?",
+        id_dossier="CASE_001",
+        top_k=5,
+    )
+
+    graph_data = {
+        "entities": ["Jean"],
+        "relations": [],
+    }
+
+    calls = {}
+
+    def fake_graph_search(
+        semantic_hits,
+        received_request,
+        received_graph_data,
+    ):
+        calls["hits"] = semantic_hits
+        calls["request"] = received_request
+        calls["graph_data"] = received_graph_data
+        return semantic_hits
+
+    monkeypatch.setattr(
+        "src.rag.retrieval.retriever.search_by_graph",
+        fake_graph_search,
+    )
+
+    results = retriever.retrieve(
+        request,
+        graph_data=graph_data,
+    )
+
+    assert calls["request"] == request
+    assert calls["graph_data"] == graph_data
+
+    assert {
+        hit.chunk.chunk_id for hit in calls["hits"]
+    } == {"C1", "C2"}
+
+    assert {
+        hit.chunk.chunk_id for hit in results
+    } == {"C1", "C2"}
+
+
+# ---------------------------------------------------------
+# Adaptive hybrid fusion tests
+# ---------------------------------------------------------
+
+def test_retriever_uses_hybrid_fusion(monkeypatch):
+    hits = [
+        make_hit("C1", 0.95, passage="PASS_001"),
+        make_hit("C2", 0.80, passage="PASS_002"),
+    ]
+
+    retriever, _, _ = make_retriever(hits)
+
+    request = RetrievalRequest(
+        query="Informations sur Jean en janvier",
+        id_dossier="CASE_001",
+        top_k=5,
+    )
+
+    calls = {}
+
+    def fake_entity_search(
+        semantic_hits,
+        received_request,
+        entities,
+    ):
+        return semantic_hits
+
+    def fake_fusion(
+        received_request,
+        *,
+        semantic_hits,
+        entity_hits,
+        temporal_hits,
+        graph_hits,
+        rrf_k=60,
+        weights=None,
+    ):
+        calls["request"] = received_request
+        calls["semantic_hits"] = semantic_hits
+        calls["entity_hits"] = entity_hits
+        calls["temporal_hits"] = temporal_hits
+        calls["graph_hits"] = graph_hits
+        calls["rrf_k"] = rrf_k
+        calls["weights"] = weights
+
+        return semantic_hits
+
+    monkeypatch.setattr(
+        "src.rag.retrieval.retriever.search_by_entities",
+        fake_entity_search,
+    )
+
+    monkeypatch.setattr(
+        "src.rag.retrieval.retriever.fuse_results",
+        fake_fusion,
+    )
+
+    results = retriever.retrieve(
+        request,
+        entities=["Jean"],
+        rrf_k=40,
+        weights={
+            "semantic": 0.7,
+            "entity": 0.3,
+        },
+    )
+
+    assert calls["request"] == request
+    assert calls["rrf_k"] == 40
+
+    assert calls["weights"] == {
+        "semantic": 0.7,
+        "entity": 0.3,
+    }
+
+    assert calls["semantic_hits"]
+    assert calls["entity_hits"] == calls["semantic_hits"]
+    assert calls["temporal_hits"] == []
+    assert calls["graph_hits"] == []
+
+    assert {
+        hit.chunk.chunk_id for hit in results
+    } == {"C1", "C2"}
 
 
 # ---------------------------------------------------------
@@ -281,7 +528,10 @@ def test_retriever_rejects_empty_embedding():
 
     with pytest.raises(RetrievalError):
         retriever.retrieve(
-            RetrievalRequest(query="Jean")
+            RetrievalRequest(
+                query="Jean",
+                id_dossier="CASE_001",
+            )
         )
 
 
@@ -301,7 +551,10 @@ def test_retriever_rejects_invalid_embedding(embedding):
 
     with pytest.raises(RetrievalError):
         retriever.retrieve(
-            RetrievalRequest(query="Jean")
+            RetrievalRequest(
+                query="Jean",
+                id_dossier="CASE_001",
+            )
         )
 
 
@@ -319,7 +572,10 @@ def test_retriever_wraps_embedding_errors():
 
     with pytest.raises(RetrievalError):
         retriever.retrieve(
-            RetrievalRequest(query="Jean")
+            RetrievalRequest(
+                query="Jean",
+                id_dossier="CASE_001",
+            )
         )
 
 
@@ -343,7 +599,10 @@ def test_retriever_wraps_vector_store_errors():
 
     with pytest.raises(RetrievalError):
         retriever.retrieve(
-            RetrievalRequest(query="Jean")
+            RetrievalRequest(
+                query="Jean",
+                id_dossier="CASE_001",
+            )
         )
 
 
@@ -361,7 +620,10 @@ def test_retriever_rejects_invalid_vector_results():
 
     with pytest.raises(TypeError):
         retriever.retrieve(
-            RetrievalRequest(query="Jean")
+            RetrievalRequest(
+                query="Jean",
+                id_dossier="CASE_001",
+            )
         )
 
 
@@ -392,6 +654,7 @@ def test_candidate_count_respects_maximum():
     results = retriever.retrieve(
         RetrievalRequest(
             query="Jean",
+            id_dossier="CASE_001",
             top_k=2,
         )
     )
@@ -413,6 +676,7 @@ def test_candidate_count_never_below_top_k():
     retriever.retrieve(
         RetrievalRequest(
             query="Jean",
+            id_dossier="CASE_001",
             top_k=5,
         )
     )

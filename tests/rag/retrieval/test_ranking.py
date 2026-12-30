@@ -46,7 +46,11 @@ def test_rank_by_similarity_descending():
 
     result = rank_hits(
         hits,
-        RetrievalRequest(query="Jean", top_k=3),
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            top_k=3,
+        ),
     )
 
     assert [hit.similarity for hit in result] == [
@@ -62,18 +66,77 @@ def test_apply_minimum_similarity():
 
     result = rank_hits(
         hits,
-        RetrievalRequest(query="Jean", min_similarity=0.70),
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            min_similarity=0.70,
+        ),
     )
 
     assert len(result) == 1
     assert result[0].chunk.chunk_id == "C1"
 
 
+def test_reject_hit_below_similarity_threshold():
+    hits = [
+        make_hit("C1", 0.64),
+    ]
+
+    result = rank_hits(
+        hits,
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            min_similarity=0.65,
+        ),
+    )
+
+    assert result == []
+
+
+def test_accept_hit_equal_to_similarity_threshold():
+    hits = [
+        make_hit("C1", 0.65),
+    ]
+
+    result = rank_hits(
+        hits,
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            min_similarity=0.65,
+        ),
+    )
+
+    assert len(result) == 1
+    assert result[0].chunk.chunk_id == "C1"
+
+
+def test_return_empty_when_all_hits_are_below_threshold():
+    hits = [
+        make_hit("C1", 0.40),
+        make_hit("C2", 0.55, passage="PASS_002"),
+        make_hit("C3", 0.64, passage="PASS_003"),
+    ]
+
+    result = rank_hits(
+        hits,
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            min_similarity=0.65,
+        ),
+    )
+
+    assert result == []
+
+
 def test_filter_by_dossier():
     hits = [
         make_hit("C1", 0.95, dossier="CASE_001"),
         make_hit(
-            "C2", 0.90,
+            "C2",
+            0.99,
             dossier="CASE_002",
             interview="CASE_002/interview_001",
         ),
@@ -81,7 +144,10 @@ def test_filter_by_dossier():
 
     result = rank_hits(
         hits,
-        RetrievalRequest(query="Jean", id_dossier="CASE_001"),
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+        ),
     )
 
     assert len(result) == 1
@@ -91,13 +157,18 @@ def test_filter_by_dossier():
 def test_filter_by_interview():
     hits = [
         make_hit("C1", 0.95),
-        make_hit("C2", 0.90, interview="CASE_001/interview_002"),
+        make_hit(
+            "C2",
+            0.90,
+            interview="CASE_001/interview_002",
+        ),
     ]
 
     result = rank_hits(
         hits,
         RetrievalRequest(
             query="Jean",
+            id_dossier="CASE_001",
             id_entretien="CASE_001/interview_001",
         ),
     )
@@ -116,7 +187,11 @@ def test_limit_results_with_top_k():
 
     result = rank_hits(
         hits,
-        RetrievalRequest(query="Jean", top_k=3),
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            top_k=3,
+        ),
     )
 
     assert len(result) == 3
@@ -131,7 +206,11 @@ def test_remove_duplicate_chunks():
 
     result = rank_hits(
         hits,
-        RetrievalRequest(query="Jean", top_k=5),
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            top_k=5,
+        ),
     )
 
     assert len(result) == 2
@@ -147,7 +226,11 @@ def test_limit_chunks_per_passage():
 
     result = rank_hits(
         hits,
-        RetrievalRequest(query="Jean", top_k=3),
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            top_k=3,
+        ),
         RankingConfig(max_chunks_per_passage=1),
     )
 
@@ -164,7 +247,11 @@ def test_no_passage_limit_by_default():
 
     result = rank_hits(
         hits,
-        RetrievalRequest(query="Jean", top_k=3),
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            top_k=3,
+        ),
     )
 
     assert len(result) == 2
@@ -173,7 +260,10 @@ def test_no_passage_limit_by_default():
 def test_empty_results_return_empty_list():
     result = rank_hits(
         [],
-        RetrievalRequest(query="Personne inconnue"),
+        RetrievalRequest(
+            query="Personne inconnue",
+            id_dossier="CASE_001",
+        ),
     )
 
     assert result == []
@@ -183,7 +273,10 @@ def test_invalid_hit_raises_type_error():
     with pytest.raises(TypeError):
         rank_hits(
             ["invalid"],
-            RetrievalRequest(query="Jean"),
+            RetrievalRequest(
+                query="Jean",
+                id_dossier="CASE_001",
+            ),
         )
 
 
@@ -191,6 +284,8 @@ def test_invalid_hit_raises_type_error():
 def test_invalid_diversity_limit(limit):
     with pytest.raises(ValueError):
         RankingConfig(max_chunks_per_passage=limit)
+
+
 def test_rank_hits_supports_generators():
     hits = (
         hit
@@ -203,9 +298,44 @@ def test_rank_hits_supports_generators():
 
     result = rank_hits(
         hits,
-        RetrievalRequest(query="Jean", top_k=2),
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+            top_k=2,
+        ),
     )
 
     assert len(result) == 2
     assert result[0].similarity == 0.95
     assert result[1].similarity == 0.85
+
+
+def test_dossier_isolation_even_when_other_dossier_has_higher_score():
+    hits = [
+        make_hit(
+            "C1",
+            0.99,
+            dossier="CASE_002",
+            interview="CASE_002/interview_001",
+        ),
+        make_hit(
+            "C2",
+            0.75,
+            dossier="CASE_001",
+        ),
+    ]
+
+    result = rank_hits(
+        hits,
+        RetrievalRequest(
+            query="Jean",
+            id_dossier="CASE_001",
+        ),
+    )
+
+    assert len(result) == 1
+    assert result[0].chunk.chunk_id == "C2"
+    assert all(
+        hit.chunk.id_dossier == "CASE_001"
+        for hit in result
+    )

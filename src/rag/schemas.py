@@ -79,16 +79,19 @@ class RetrievalRequest:
     """Parameters defining a retrieval request."""
 
     query: str
+    id_dossier: str
     top_k: int = 5
     min_similarity: float = 0.0
-
-    id_dossier: str | None = None
     id_entretien: str | None = None
 
     def __post_init__(self) -> None:
+        """Validate the retrieval request."""
 
         if not isinstance(self.query, str) or not self.query.strip():
             raise ValueError("query cannot be empty.")
+
+        if not isinstance(self.id_dossier, str) or not self.id_dossier.strip():
+            raise ValueError("id_dossier must be a non-empty string.")
 
         if type(self.top_k) is not int or self.top_k <= 0:
             raise ValueError("top_k must be a positive integer.")
@@ -101,14 +104,11 @@ class RetrievalRequest:
         ):
             raise ValueError("min_similarity must be between 0 and 1.")
 
-        for name, value in (
-            ("id_dossier", self.id_dossier),
-            ("id_entretien", self.id_entretien),
+        if self.id_entretien is not None and (
+            not isinstance(self.id_entretien, str)
+            or not self.id_entretien.strip()
         ):
-            if value is not None and (
-                not isinstance(value, str) or not value.strip()
-            ):
-                raise ValueError(f"{name} must be a non-empty string.")
+            raise ValueError("id_entretien must be a non-empty string.")
 
 
 @dataclass(frozen=True, slots=True)
@@ -125,6 +125,7 @@ class VectorSearchHit:
     similarity: float
 
     def __post_init__(self) -> None:
+        """Validate the vector search result."""
 
         if not isinstance(self.chunk, DocumentChunk):
             raise TypeError("chunk must be a DocumentChunk.")
