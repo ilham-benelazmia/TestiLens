@@ -1,0 +1,1026 @@
+[
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Que dit le registre du personnel ?",
+  "passage_attendu": "21 h 32"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Quand la victime a-t-elle été vue vivante pour la dernière fois ?",
+  "passage_attendu": "21 h 18"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Qu'est-ce qui a été trouvé sur la desserte ?",
+  "passage_attendu": "empreinte partielle"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la capitale du Japon ?"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Donne-moi une recette de crêpes."
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Combien font 12 fois 8 ?"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "absente",
+  "question": "Quelle était la marque de la voiture garée devant l'hôtel ?"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Où le bagage a-t-il été laissé ?",
+  "passage_attendu": "consigne 18"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "À quelle heure remonte le dernier achat au kiosque ?",
+  "passage_attendu": "07 h 42"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "A-t-on retrouvé un billet de train composté ?",
+  "passage_attendu": "billet composté"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Explique la photosynthèse."
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Qui a gagné la Coupe du monde de football en 2018 ?"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Quel temps fera-t-il demain à Marseille ?"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "absente",
+  "question": "De quelle couleur était le manteau de la personne disparue ?"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Comment le coffre a-t-il été ouvert ?",
+  "passage_attendu": "code valide"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "La porte a-t-elle été forcée ?",
+  "passage_attendu": "forçage"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Quelle opération a été enregistrée à 22 h 47 ?",
+  "passage_attendu": "22 h 47"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la peine prévue par la loi pour un vol ?"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Traduis « bonjour » en espagnol."
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Comment installer Python sur Windows ?"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "absente",
+  "question": "Quel était le montant volé ?"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Quel est le problème avec les deux factures ?",
+  "passage_attendu": "même numéro"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Qui a validé le premier paiement ?",
+  "passage_attendu": "service achats"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Quel est le rôle de Nabil Tahiri ?",
+  "passage_attendu": "comptable"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Comment calculer la TVA en France ?"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Qui a écrit Les Misérables ?"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Raconte-moi une blague."
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "absente",
+  "question": "Sur quel compte bancaire l'argent a-t-il été versé ?"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Combien de personnes étaient dans le couloir ?",
+  "passage_attendu": "trois personnes"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Où a-t-on retrouvé le sifflet ?",
+  "passage_attendu": "banc 4"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Y a-t-il une caméra dans le vestiaire ?",
+  "passage_attendu": "aucune caméra"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la distance entre la Terre et la Lune ?"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Comment fonctionne une caméra thermique ?"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Bonjour, comment vas-tu ?"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "absente",
+  "question": "L'arbitre a-t-il été blessé au bras ?"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Pendant quelle période les capteurs ont-ils arrêté de transmettre ?",
+  "passage_attendu": "trois capteurs"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Comment le système de secours a-t-il été désactivé ?",
+  "passage_attendu": "manuellement"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "À qui appartient le compte utilisé ?",
+  "passage_attendu": "équipe de maintenance"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Quels sont les symptômes de la grippe ?"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la meilleure marque de téléphone ?"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Quand a eu lieu la Révolution française ?"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "absente",
+  "question": "Quel message le pirate a-t-il laissé sur l'écran ?"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Que montre la photographie de 1998 ?",
+  "passage_attendu": "1998"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Qu'y a-t-il au dos de la photo ?",
+  "passage_attendu": "crayon bleu"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "De quoi a parlé Omar Fassi avec Yanis Naciri ?",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Comment prendre une belle photo de nuit ?"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Qui est le président des États-Unis ?"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Donne-moi des idées de cadeaux d'anniversaire."
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "absente",
+  "question": "Combien d'enfants avait la personne photographiée ?"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Qu'aperçoit-on derrière la fenêtre ?",
+  "passage_attendu": "ombre"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Le négatif original a-t-il été retrouvé ?",
+  "passage_attendu": "négatif original"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "liee",
+  "question": "Quel objet bleu a été remarqué ?",
+  "passage_attendu": "badge magnétique bleu"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Quel est le plus grand océan du monde ?"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Écris un poème sur l'automne."
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la vitesse de la lumière ?"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "absente",
+  "question": "Quel appareil photo a été utilisé ?"
+ },
+ {
+  "id_dossier": "CASE_004",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Où se trouvait le téléphone de la victime ?",
+  "passage_attendu": "table basse"
+ },
+ {
+  "id_dossier": "CASE_004",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Quand le gardien a-t-il été appelé ?",
+  "passage_attendu": "20 h 41"
+ },
+ {
+  "id_dossier": "CASE_004",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Connaît-on l'heure du décès ?",
+  "passage_attendu": "heure du décès"
+ },
+ {
+  "id_dossier": "CASE_004",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Quel est le numéro de téléphone de la police ?"
+ },
+ {
+  "id_dossier": "CASE_004",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la capitale de l'Australie ?"
+ },
+ {
+  "id_dossier": "CASE_004",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Comment faire pousser des tomates ?"
+ },
+ {
+  "id_dossier": "CASE_004",
+  "partie": "validation",
+  "categorie": "absente",
+  "question": "Quelle arme a été utilisée ?"
+ },
+ {
+  "id_dossier": "CASE_010",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Quand date la dernière entrée du journal de bord ?",
+  "passage_attendu": "05 h 30"
+ },
+ {
+  "id_dossier": "CASE_010",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Dans quel état étaient les amarres ?",
+  "passage_attendu": "amarres avant"
+ },
+ {
+  "id_dossier": "CASE_010",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Que manque-t-il à l'inventaire ?",
+  "passage_attendu": "canot de service"
+ },
+ {
+  "id_dossier": "CASE_010",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Comment apprendre à nager ?"
+ },
+ {
+  "id_dossier": "CASE_010",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Qui a peint la Joconde ?"
+ },
+ {
+  "id_dossier": "CASE_010",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la racine carrée de 144 ?"
+ },
+ {
+  "id_dossier": "CASE_010",
+  "partie": "validation",
+  "categorie": "absente",
+  "question": "Quel était le nom du bateau ?"
+ },
+ {
+  "id_dossier": "CASE_018",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Combien de personnes avaient la clé du bureau ?",
+  "passage_attendu": "trois personnes possédaient"
+ },
+ {
+  "id_dossier": "CASE_018",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Quand le tiroir a-t-il été ouvert ?",
+  "passage_attendu": "12 h 30"
+ },
+ {
+  "id_dossier": "CASE_018",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Qu'a-t-on retrouvé près de la corbeille ?",
+  "passage_attendu": "billet déchiré"
+ },
+ {
+  "id_dossier": "CASE_018",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Où acheter un billet pour un concert ?"
+ },
+ {
+  "id_dossier": "CASE_018",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Quel est le meilleur film de l'année ?"
+ },
+ {
+  "id_dossier": "CASE_018",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Comment perdre du poids ?"
+ },
+ {
+  "id_dossier": "CASE_018",
+  "partie": "validation",
+  "categorie": "absente",
+  "question": "Combien d'argent contenait le tiroir ?"
+ },
+ {
+  "id_dossier": "CASE_026",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "D'où viennent les messages envoyés ?",
+  "passage_attendu": "numéros prépayés"
+ },
+ {
+  "id_dossier": "CASE_026",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "De quoi parle le dernier message ?",
+  "passage_attendu": "réunion tenue"
+ },
+ {
+  "id_dossier": "CASE_026",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "L'expéditeur était-il sur place ?",
+  "passage_attendu": "expéditeur sur place"
+ },
+ {
+  "id_dossier": "CASE_026",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Comment envoyer un e-mail avec une pièce jointe ?"
+ },
+ {
+  "id_dossier": "CASE_026",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la population de la Chine ?"
+ },
+ {
+  "id_dossier": "CASE_026",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Résume le film Titanic."
+ },
+ {
+  "id_dossier": "CASE_026",
+  "partie": "validation",
+  "categorie": "absente",
+  "question": "Quel mot de passe a été demandé dans le message ?"
+ },
+ {
+  "id_dossier": "CASE_035",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "À quelle heure le verre s'est-il cassé ?",
+  "passage_attendu": "22 h 16"
+ },
+ {
+  "id_dossier": "CASE_035",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Qu'a fait le personnel à 22 h 21 ?",
+  "passage_attendu": "isolé la zone"
+ },
+ {
+  "id_dossier": "CASE_035",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Quelqu'un a-t-il vu le verre tomber ?",
+  "passage_attendu": "verre tomber"
+ },
+ {
+  "id_dossier": "CASE_035",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Comment est fabriqué le verre ?"
+ },
+ {
+  "id_dossier": "CASE_035",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Quel jour sommes-nous ?"
+ },
+ {
+  "id_dossier": "CASE_035",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Quels sont les ingrédients d'un tajine ?"
+ },
+ {
+  "id_dossier": "CASE_035",
+  "partie": "validation",
+  "categorie": "absente",
+  "question": "La victime a-t-elle été transportée à l'hôpital ?"
+ },
+ {
+  "id_dossier": "CASE_043",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Qu'ont en commun les trois dossiers ?",
+  "passage_attendu": "signatures presque identiques"
+ },
+ {
+  "id_dossier": "CASE_043",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Les dates de naissance sont-elles les mêmes ?",
+  "passage_attendu": "dates de naissance"
+ },
+ {
+  "id_dossier": "CASE_043",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Que remarque-t-on sur les photos d'identité ?",
+  "passage_attendu": "détail d'oreille"
+ },
+ {
+  "id_dossier": "CASE_043",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Comment renouveler mon passeport ?"
+ },
+ {
+  "id_dossier": "CASE_043",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Qui a inventé l'ampoule électrique ?"
+ },
+ {
+  "id_dossier": "CASE_043",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Conseille-moi un bon livre."
+ },
+ {
+  "id_dossier": "CASE_043",
+  "partie": "validation",
+  "categorie": "absente",
+  "question": "Dans quelle ville le suspect est-il né ?"
+ },
+ {
+  "id_dossier": "CASE_052",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "À quelles zones le badge du visiteur donnait-il accès ?",
+  "passage_attendu": "salle d'attente"
+ },
+ {
+  "id_dossier": "CASE_052",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "À quelle heure le visiteur est-il arrivé ?",
+  "passage_attendu": "10 h 04"
+ },
+ {
+  "id_dossier": "CASE_052",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Quelle porte a été ouverte ?",
+  "passage_attendu": "porte secondaire"
+ },
+ {
+  "id_dossier": "CASE_052",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Comment configurer un routeur Wi-Fi ?"
+ },
+ {
+  "id_dossier": "CASE_052",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Combien y a-t-il de continents ?"
+ },
+ {
+  "id_dossier": "CASE_052",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la différence entre la RAM et la ROM ?"
+ },
+ {
+  "id_dossier": "CASE_052",
+  "partie": "validation",
+  "categorie": "absente",
+  "question": "Quels fichiers ont été copiés sur la clé USB ?"
+ },
+ {
+  "id_dossier": "CASE_060",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Quelle erreur contiennent les annotations du plan ?",
+  "passage_attendu": "sorties de secours"
+ },
+ {
+  "id_dossier": "CASE_060",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "Le plan affiché est-il correct ?",
+  "passage_attendu": "plan affiché"
+ },
+ {
+  "id_dossier": "CASE_060",
+  "partie": "validation",
+  "categorie": "liee",
+  "question": "De quand date la copie annotée ?",
+  "passage_attendu": "copie annotée"
+ },
+ {
+  "id_dossier": "CASE_060",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Comment organiser une fête d'anniversaire ?"
+ },
+ {
+  "id_dossier": "CASE_060",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la hauteur de la tour Eiffel ?"
+ },
+ {
+  "id_dossier": "CASE_060",
+  "partie": "validation",
+  "categorie": "hors_sujet",
+  "question": "Pourquoi le ciel est-il bleu ?"
+ },
+ {
+  "id_dossier": "CASE_060",
+  "partie": "validation",
+  "categorie": "absente",
+  "question": "Combien d'invités étaient attendus ?"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "La fenêtre était-elle ouverte ou fermée ?",
+  "passage_attendu": "verrouillée de l'intérieur"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Quand la victime a-t-elle utilisé son ordinateur pour la dernière fois ?",
+  "passage_attendu": "19 h 47"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Comment nettoyer une fenêtre ?"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Quel est le prix d'un ordinateur portable ?"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Quel fichier la victime avait-elle ouvert ?"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Qui a appelé les secours ?"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "À quelle heure la réservation a-t-elle été changée ?",
+  "passage_attendu": "06 h 14"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Qu'a donné la réception au porteur de la carte ?",
+  "passage_attendu": "enveloppe"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Comment réserver un hôtel pas cher ?"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Quelle est la monnaie du Brésil ?"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Quel était le numéro de la chambre ?"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Que contenait l'enveloppe ?"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Combien de temps sépare le dépôt des deux contrats ?",
+  "passage_attendu": "48 heures"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Quelle différence y a-t-il entre les fichiers sources ?",
+  "passage_attendu": "polices différentes"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Comment rédiger un contrat de location ?"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Qui a découvert l'Amérique ?"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Quel est le montant des contrats ?"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Quel notaire a signé les contrats ?"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Où les enveloppes ont-elles été déposées ?",
+  "passage_attendu": "trois endroits"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Les trois expéditeurs sont-ils liés ?",
+  "passage_attendu": "trois expéditeurs"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Combien coûte un timbre ?"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Quel est le plus haut sommet du monde ?"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Quelle somme a été demandée ?"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "De quelle couleur étaient les enveloppes ?"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Quand l'alarme s'est-elle déclenchée ?",
+  "passage_attendu": "14 h 03"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Qu'est-ce qui bloquait le passage ?",
+  "passage_attendu": "chariot de maintenance"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Comment choisir une alarme pour ma maison ?"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Donne-moi trois exercices de sport."
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Quel os la victime s'est-elle cassé ?"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Qui avait laissé la porte ouverte ?"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Où la chaleur était-elle concentrée ?",
+  "passage_attendu": "cloison"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Le compteur électrique a-t-il sauté ?",
+  "passage_attendu": "disjoncté"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Comment éteindre un feu de friteuse ?"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "À quelle température l'eau bout-elle ?"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Combien de pompiers sont intervenus ?"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "À combien s'élèvent les dégâts ?"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Quand la pièce jointe a-t-elle été remplacée ?",
+  "passage_attendu": "après la date limite"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "À qui le journal du serveur attribue-t-il l'opération ?",
+  "passage_attendu": "session partagée"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Comment réussir un entretien d'embauche ?"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Qui a composé la Neuvième Symphonie ?"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Quelle était l'adresse IP utilisée ?"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Quel poste le candidat visait-il ?"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "De quel incident parle la lettre ?",
+  "passage_attendu": "panne survenue"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "liee",
+  "question": "Le papier est-il aussi ancien qu'on le prétend ?",
+  "passage_attendu": "filigrane"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Comment écrire une lettre de motivation ?"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "hors_sujet",
+  "question": "Quel est le symbole chimique de l'or ?"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Qui est le destinataire de la lettre ?"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "absente",
+  "question": "Avec quel stylo la lettre a-t-elle été écrite ?"
+ }
+]

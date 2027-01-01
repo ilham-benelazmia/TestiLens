@@ -5,6 +5,7 @@ Grounded response generation for TestiLens.
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from typing import Protocol
 
@@ -17,6 +18,9 @@ from src.rag.generation.prompt_builder import (
     SYSTEM_PROMPT,
     PromptBuilder,
 )
+
+
+_NEGATION = re.compile(r"\b(?:ne|pas|aucune?|sans|non)\b|\bn['’]", re.IGNORECASE)
 
 
 class ResponseGenerationError(RuntimeError):
@@ -34,6 +38,34 @@ class LLMClientProtocol(Protocol):
 
 
 @dataclass(frozen=True, slots=True)
+class Statement:
+    """One fact of a checked answer, with the exact sentence that proves it."""
+
+    text: str | None  # None: the wording of the LLM was refused, only the proof is shown
+    proof: str
+    witness: str
+    id_passage: str
+    id_chunk: str
+    asked: str = ""  # the interview question this sentence replies to
+
+    def display(self) -> str:
+        source = f"{self.witness}, {self.id_passage}" if self.witness else self.id_passage
+
+        if self.asked:  # "une sortie à 21 h 32" may be what the witness cannot confirm
+            source += f", réponse à « {self.asked} »"
+
+        if self.text is None:
+            return f"- Mots exacts : « {self.proof} » ({source})"
+
+        # Asked "Quelle information ne pouvez-vous pas confirmer ?", the witness only states
+        # the doubtful information. Alone, the statement would look like a sure fact.
+        doubtful = "pas confirmer" in self.asked and not _NEGATION.search(self.text)
+        prefix = "Le témoin ne peut pas confirmer ceci : " if doubtful else ""
+
+        return f"- {prefix}{self.text}\n  Preuve : « {self.proof} » ({source})"
+
+
+@dataclass(frozen=True, slots=True)
 class GeneratedResponse:
     """Generated answer and its evidence traceability."""
 
@@ -41,6 +73,7 @@ class GeneratedResponse:
     sources: tuple[tuple[str, str, str, str], ...]
     context_token_count: int
     is_abstained: bool
+    statements: tuple[Statement, ...] = ()  # filled by VerifiedResponseGenerator
 
     @property
     def is_empty(self) -> bool:
@@ -51,8 +84,8 @@ class ResponseGenerator:
     """Generate evidence-grounded answers from RAG context."""
 
     INSUFFICIENT_CONTEXT_ANSWER = (
-        "The available documents do not contain enough information "
-        "to answer this question."
+        "Les documents disponibles ne contiennent pas assez "
+        "d'informations pour répondre à cette question."
     )
 
     def __init__(

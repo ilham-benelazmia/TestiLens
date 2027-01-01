@@ -15,6 +15,12 @@ from math import isfinite
 from typing import Any
 
 
+# Lowest similarity a passage must reach to support an answer (used by RAGPipeline).
+# Measured for bge-m3 only, with scripts/evaluate_threshold.py. Another embedding
+# model has another score scale and needs its own value.
+DEFAULT_MIN_SIMILARITY = 0.45
+
+
 @dataclass(frozen=True, slots=True)
 class DocumentChunk:
     """

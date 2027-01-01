@@ -142,6 +142,36 @@ def test_json_source_gives_the_same_chunks_as_the_database_source(seeded, tmp_pa
     assert from_json.summary() == from_db.summary()
 
 
+def test_json_dates_and_times_are_added_to_the_right_chunk(seeded, tmp_path):
+    export_like_g3(seeded, tmp_path)
+    path = tmp_path / "CASE_900" / "interview_001.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    start = payload["source"]["passages"][0]["debut"]
+    passage = "CASE_900/interview_001#01"
+
+    def entity(kind, value, status="normalized", **extra):
+        return {"type_entite": kind, "valeur_normalisee": value, "statut_normalisation": status,
+                "id_passage": passage, "debut_original": start + 1, **extra}
+
+    payload["entites"] = [
+        entity("DATE", "2025-03-03"),
+        entity("TIME", "07:42", approximative=False),
+        entity("TIME", "20:00", approximative=True),
+        entity("TIME", None, status="unresolved"),
+        entity("LOCATION", "hall"),
+    ]
+    path.write_text(json.dumps(payload), encoding="utf-8")
+
+    result = build_chunks_from_g3_json(tmp_path)
+    chunks = {c.id_passage: c.metadata for c in result.chunks}
+
+    assert result.ok
+    assert chunks[passage]["date_citee"] == ["2025-03-03"]
+    assert chunks[passage]["heure"] == ["07:42", "20:00"]
+    assert chunks[passage]["heure_approximative"] == ["20:00"]  # never shown as exact
+    assert all("heure" not in m for p, m in chunks.items() if p != passage)
+
+
 def test_json_missing_directory(tmp_path):
     result = build_chunks_from_g3_json(tmp_path / "nope")
     assert not result.ok and result.chunks == []

@@ -10,6 +10,7 @@ from src.rag.indexing.embeddings import HashingEmbeddingService
 from src.rag.indexing.index_builder import (
     IndexBuildError,
     build_index,
+    check_index,
     load_retriever,
 )
 from src.rag.indexing.vector_store import NumpyVectorStore, VectorStoreError
@@ -181,8 +182,75 @@ def test_input_validation(tmp_path):
         build_index(duplicated, CountingEmbedder(), tmp_path / "idx")
     with pytest.raises(IndexBuildError, match="No chunks"):
         build_index([], CountingEmbedder(), tmp_path / "idx")
+    assert not (tmp_path / "idx").exists()
     with pytest.raises(TypeError):
         build_index(corpus(), object(), tmp_path / "idx")
+
+
+@pytest.mark.parametrize("dossier", [None, "CASE_001"])
+def test_an_empty_input_never_erases_an_existing_index(tmp_path, dossier):
+    build_index(corpus(), CountingEmbedder(), tmp_path / "idx")
+
+    with pytest.raises(IndexBuildError, match="not modified"):
+        build_index([], CountingEmbedder(), tmp_path / "idx", id_dossier=dossier)
+
+    assert len(NumpyVectorStore.load(tmp_path / "idx")) == 3
+
+
+def test_max_chars_is_recorded_and_cannot_be_mixed_between_dossiers(tmp_path):
+    build_index(corpus(), CountingEmbedder(), tmp_path / "idx", max_chars=800)
+    assert NumpyVectorStore.load(tmp_path / "idx").max_chars == 800
+
+    with pytest.raises(IndexBuildError, match="max_chars=800"):
+        build_index(corpus()[:2], CountingEmbedder(), tmp_path / "idx",
+                    id_dossier="CASE_001", max_chars=300)
+
+
+# ------------------------------------------------------------------ freshness
+@pytest.fixture()
+def store(tmp_path):
+    build_index(corpus(), HashingEmbeddingService(), tmp_path / "idx")
+    return NumpyVectorStore.load(tmp_path / "idx")
+
+
+def test_a_fresh_index_is_current_for_the_corpus_and_for_one_dossier(store):
+    assert check_index(store, corpus(), expected_model="hashing:512", expected_dimension=512).is_current
+    assert check_index(store, corpus()[:2], id_dossier="CASE_001").is_current
+
+
+def test_added_removed_and_changed_chunks_make_the_index_stale(store):
+    chunks = [
+        corpus()[0],
+        make_chunk("c3", "Une enveloppe verte.", dossier="CASE_002"),
+        make_chunk("c4", "Nouvelle déclaration."),
+    ]
+    status = check_index(store, chunks)
+
+    assert not status.is_current
+    assert status.validation.missing_chunk_ids == ("c4",)
+    assert status.validation.extra_chunk_ids == ("c2",)
+    assert status.validation.changed_chunk_ids == ("c3",)
+    # CASE_002 changed too, but it is out of scope when only CASE_001 is checked
+    only = check_index(store, [chunks[0], chunks[2]], id_dossier="CASE_001").validation
+    assert (only.missing_chunk_ids, only.extra_chunk_ids, only.changed_chunk_ids) == (("c4",), ("c2",), ())
+
+
+def test_changed_offsets_or_metadata_are_detected_even_with_the_same_text(store):
+    chunks = corpus()
+    chunks[0] = replace(chunks[0], source_start=5, source_end=500)
+    chunks[1] = replace(chunks[1], metadata={"type_passage": "declaration", "personne": "Autre"})
+
+    status = check_index(store, chunks)
+
+    assert status.validation.is_current  # the hashes only cover the embedded text
+    assert status.outdated_records == ("c1", "c2") and not status.is_current
+
+
+def test_model_and_dimension_mismatch_are_reported(store):
+    status = check_index(store, corpus(), expected_model="ollama:bge-m3", expected_dimension=1024)
+
+    assert status.validation.model_mismatch and status.validation.dimension_mismatch
+    assert not status.is_current
 
 
 # ------------------------------------------------------------------ wiring
@@ -191,7 +259,9 @@ def test_load_retriever_returns_a_working_adaptive_retriever(tmp_path):
     build_index(corpus(), embedder, tmp_path / "idx")
 
     retriever = load_retriever(embedder, tmp_path / "idx")
-    hits = retriever.retrieve(RetrievalRequest(query="badge magnétique bleu", top_k=2))
+    hits = retriever.retrieve(
+        RetrievalRequest(query="badge magnétique bleu", top_k=2, id_dossier="CASE_001")
+    )
 
     assert isinstance(retriever, AdaptiveRetriever)
     assert hits[0].chunk.chunk_id == "c1"

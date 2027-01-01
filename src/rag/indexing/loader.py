@@ -9,9 +9,10 @@ Two interchangeable sources feed the same chunker:
 
 2. ``build_chunks_from_g3_json(directory)``
    Reads the JSON files exported by G3 (``data/processed/g3_nlp/<CASE>/<interview>.json``).
-   Only the ``metadonnees`` and ``source`` blocks are used (entities/events/relations
-   are ignored). The file is rebuilt into the same ``InterviewData`` object and
-   goes through the same validation rules.
+   The ``metadonnees`` and ``source`` blocks are rebuilt into the same ``InterviewData``
+   object and go through the same validation rules, so the chunks are the same as with the
+   database. In addition, the dates and times found by G3 (``entites``) are added to the
+   chunk metadata (``G3_TIME_KEYS``), where ``search_by_time`` looks for them.
 
 Neither source ever reads ``00_REFERENCE_JSON`` (ground truth reserved for G10).
 
@@ -44,6 +45,11 @@ from src.rag.indexing.chunker import (
     skip_reason,
 )
 from src.rag.schemas import DocumentChunk
+
+# Metadata added from the G3 entities: normalized dates ("2025-03-03") and times ("07:42").
+# heure_approximative repeats the times that G3 marks as approximate ("vers 20 h"), so that an
+# uncertain time is never presented as an exact one (RG10, RG11).
+G3_TIME_KEYS = ("date_citee", "heure", "heure_approximative")
 
 
 @dataclass(frozen=True, slots=True)
@@ -84,6 +90,7 @@ def _add_interview(
     result: ChunkingResult,
     interview: InterviewData,
     config: ChunkingConfig,
+    g3_file: Path | None = None,
 ) -> None:
     """Preprocess + chunk one validated interview and update the result.
 
@@ -92,6 +99,9 @@ def _add_interview(
 
     processed = preprocess_interview(interview)
     chunks = chunk_interview(processed, config)
+
+    if g3_file is not None:
+        _add_g3_times(chunks, g3_file)
 
     known = {chunk.chunk_id for chunk in result.chunks}
     clash = known.intersection(chunk.chunk_id for chunk in chunks)
@@ -226,6 +236,42 @@ def load_interview_from_g3_json(path: str | Path) -> InterviewData:
     )
 
 
+def _add_g3_times(chunks: list[DocumentChunk], path: Path) -> None:
+    """Copy the dates and times that G3 found in each chunk into its metadata."""
+
+    entities = json.loads(path.read_text(encoding="utf-8")).get("entites") or []
+
+    for chunk in chunks:
+        found: dict[str, list[str]] = {}
+
+        for entity in entities:
+            value = entity.get("valeur_normalisee")
+
+            if (
+                entity.get("statut_normalisation") != "normalized"
+                or not isinstance(value, str)
+                or entity.get("id_passage") != chunk.id_passage
+                or not chunk.source_start <= entity["debut_original"] < chunk.source_end
+            ):
+                continue
+
+            if entity.get("type_entite") == "DATE":
+                keys = ["date_citee"]
+            elif entity.get("type_entite") == "TIME":
+                keys = ["heure"]
+                if entity.get("approximative"):
+                    keys.append("heure_approximative")
+            else:
+                continue
+
+            for key in keys:
+                values = found.setdefault(key, [])
+                if value not in values:
+                    values.append(value)
+
+        chunk.metadata.update(found)
+
+
 def build_chunks_from_g3_json(
     directory: str | Path,
     config: ChunkingConfig | None = None,
@@ -242,8 +288,9 @@ def build_chunks_from_g3_json(
 
     for path in sorted(directory.glob("*/*.json")):
         try:
-            _add_interview(result, load_interview_from_g3_json(path), config)
-        except ValueError as exc:
+            interview = load_interview_from_g3_json(path)
+            _add_interview(result, interview, config, g3_file=path)
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
             result.errors.append(
                 LoadFailure(str(path), f"{type(exc).__name__}: {exc}")
             )

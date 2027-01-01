@@ -201,8 +201,16 @@ class ContextManager:
         chunk = hit.chunk
 
         if self.config.include_source_metadata:
+            # Witnesses say "je": without their name the LLM cannot tell who speaks.
+            nom = chunk.metadata.get("personne")
+            role = chunk.metadata.get("role")
+            speaker = ""
+
+            if nom:
+                speaker = f"Témoin: {nom}" + (f" ({role})" if role else "") + " | "
+
             header = (
-                f"[Dossier: {chunk.id_dossier} | "
+                f"[{speaker}Dossier: {chunk.id_dossier} | "
                 f"Entretien: {chunk.id_entretien} | "
                 f"Passage: {chunk.id_passage} | "
                 f"Chunk: {chunk.chunk_id} | "

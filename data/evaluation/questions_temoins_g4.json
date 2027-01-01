@@ -1,0 +1,4005 @@
+[
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Amira Chraïbi ?",
+  "temoin": "Amira Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le voisin de palier ?",
+  "temoin": "Amira Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Amira sur le badge ?",
+  "temoin": "Amira Chraïbi",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Amira sur la voiture ?",
+  "temoin": "Amira Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Comment Amira peut-il situer l'événement ?",
+  "temoin": "Amira Chraïbi",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Amira sur le rendez-vous du lendemain ?",
+  "temoin": "Amira Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Yanis Kettani ?",
+  "temoin": "Yanis Kettani"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le serveuse de la réception ?",
+  "temoin": "Yanis Kettani"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yanis sur le badge ?",
+  "temoin": "Yanis Kettani"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yanis sur l'arme du crime ?",
+  "temoin": "Yanis Kettani"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Yanis Kettani ?",
+  "temoin": "Yanis Kettani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Yanis a-t-il vu la scène ?",
+  "temoin": "Yanis Kettani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Lina Saïdi ?",
+  "temoin": "Lina Saïdi"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le médecin de garde ?",
+  "temoin": "Lina Saïdi"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur le badge ?",
+  "temoin": "Lina Saïdi"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur l'argent volé ?",
+  "temoin": "Lina Saïdi"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Lina ?",
+  "temoin": "Lina Saïdi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Quand Lina a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Lina Saïdi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit-on sur Amira Chraïbi ?"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Nadia El Mansouri ?"
+ },
+ {
+  "id_dossier": "CASE_001",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Amira Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Leïla Zerouali ?",
+  "temoin": "Leïla Zerouali"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le voisine ?",
+  "temoin": "Leïla Zerouali"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Leïla sur le badge ?",
+  "temoin": "Leïla Zerouali",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Leïla sur la voiture ?",
+  "temoin": "Leïla Zerouali"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Comment Leïla peut-il situer l'événement ?",
+  "temoin": "Leïla Zerouali",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Leïla sur le rendez-vous du lendemain ?",
+  "temoin": "Leïla Zerouali"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Anas Ouhaddou ?",
+  "temoin": "Anas Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit l'agent de gare ?",
+  "temoin": "Anas Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Anas sur le badge ?",
+  "temoin": "Anas Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Anas sur l'arme du crime ?",
+  "temoin": "Anas Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Anas Ouhaddou ?",
+  "temoin": "Anas Ouhaddou",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Anas a-t-il vu la scène ?",
+  "temoin": "Anas Ouhaddou",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit-on sur Leïla Zerouali ?"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Yasmine Berrada ?"
+ },
+ {
+  "id_dossier": "CASE_007",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Leïla Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Hicham Tahiri ?",
+  "temoin": "Hicham Tahiri"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit l'agent de sécurité ?",
+  "temoin": "Hicham Tahiri"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Hicham sur le reçu thermique ?",
+  "temoin": "Hicham Tahiri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur la voiture ?",
+  "temoin": "Hicham Tahiri"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Comment Hicham peut-il situer l'événement ?",
+  "temoin": "Hicham Tahiri",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur le rendez-vous du lendemain ?",
+  "temoin": "Hicham Tahiri"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Nadia Gharbi ?",
+  "temoin": "Nadia Gharbi"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le technicien d'alarme ?",
+  "temoin": "Nadia Gharbi"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur le reçu thermique ?",
+  "temoin": "Nadia Gharbi"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur l'arme du crime ?",
+  "temoin": "Nadia Gharbi"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Nadia Gharbi ?",
+  "temoin": "Nadia Gharbi",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Nadia a-t-il vu la scène ?",
+  "temoin": "Nadia Gharbi",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Mehdi Belkacem ?",
+  "temoin": "Mehdi Belkacem"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit l'employée de salle ?",
+  "temoin": "Mehdi Belkacem"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur le reçu thermique ?",
+  "temoin": "Mehdi Belkacem"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur l'argent volé ?",
+  "temoin": "Mehdi Belkacem"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Mehdi ?",
+  "temoin": "Mehdi Belkacem",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Quand Mehdi a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Mehdi Belkacem",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Amira El Mansouri ?",
+  "temoin": "Amira El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le livreur ?",
+  "temoin": "Amira El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Amira sur le reçu thermique ?",
+  "temoin": "Amira El Mansouri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Amira sur la météo ?",
+  "temoin": "Amira El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Amira a-t-il enregistré l'opération ?",
+  "temoin": "Amira El Mansouri",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit-on sur Hicham Tahiri ?"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Anas Idrissi ?"
+ },
+ {
+  "id_dossier": "CASE_014",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Hicham Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Nabil Tahiri ?",
+  "temoin": "Nabil Tahiri"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le comptable ?",
+  "temoin": "Nabil Tahiri"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Nabil sur le reçu thermique ?",
+  "temoin": "Nabil Tahiri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nabil sur la voiture ?",
+  "temoin": "Nabil Tahiri"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Comment Nabil peut-il situer l'événement ?",
+  "temoin": "Nabil Tahiri",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nabil sur le rendez-vous du lendemain ?",
+  "temoin": "Nabil Tahiri"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Salma Gharbi ?",
+  "temoin": "Salma Gharbi"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit l'assistante administrative ?",
+  "temoin": "Salma Gharbi"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Salma sur le reçu thermique ?",
+  "temoin": "Salma Gharbi"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Salma sur l'arme du crime ?",
+  "temoin": "Salma Gharbi"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Salma Gharbi ?",
+  "temoin": "Salma Gharbi",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Salma a-t-il vu la scène ?",
+  "temoin": "Salma Gharbi",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Adam Belkacem ?",
+  "temoin": "Adam Belkacem"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le chargé de clientèle bancaire ?",
+  "temoin": "Adam Belkacem"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Adam sur le reçu thermique ?",
+  "temoin": "Adam Belkacem"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Adam sur l'argent volé ?",
+  "temoin": "Adam Belkacem"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Adam ?",
+  "temoin": "Adam Belkacem",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Quand Adam a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Adam Belkacem",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Yasmine El Mansouri ?",
+  "temoin": "Yasmine El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le fournisseur ?",
+  "temoin": "Yasmine El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Yasmine sur le reçu thermique ?",
+  "temoin": "Yasmine El Mansouri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yasmine sur la météo ?",
+  "temoin": "Yasmine El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Yasmine a-t-il enregistré l'opération ?",
+  "temoin": "Yasmine El Mansouri",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit-on sur Nabil Tahiri ?"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Karim Idrissi ?"
+ },
+ {
+  "id_dossier": "CASE_022",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Nabil Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Salma Zerouali ?",
+  "temoin": "Salma Zerouali"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le personne présente sur place ?",
+  "temoin": "Salma Zerouali"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Salma sur le badge ?",
+  "temoin": "Salma Zerouali",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Salma sur la voiture ?",
+  "temoin": "Salma Zerouali"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Comment Salma peut-il situer l'événement ?",
+  "temoin": "Salma Zerouali",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Salma sur le rendez-vous du lendemain ?",
+  "temoin": "Salma Zerouali"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Adam Ouhaddou ?",
+  "temoin": "Adam Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit l'agent d'accueil ?",
+  "temoin": "Adam Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Adam sur le badge ?",
+  "temoin": "Adam Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Adam sur l'arme du crime ?",
+  "temoin": "Adam Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Adam Ouhaddou ?",
+  "temoin": "Adam Ouhaddou",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Adam a-t-il vu la scène ?",
+  "temoin": "Adam Ouhaddou",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit-on sur Salma Zerouali ?"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Sofia Berrada ?"
+ },
+ {
+  "id_dossier": "CASE_031",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Salma Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Lina Zerouali ?",
+  "temoin": "Lina Zerouali"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le gardien de nuit ?",
+  "temoin": "Lina Zerouali"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Lina sur le badge ?",
+  "temoin": "Lina Zerouali",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur la voiture ?",
+  "temoin": "Lina Zerouali"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Comment Lina peut-il situer l'événement ?",
+  "temoin": "Lina Zerouali",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur le rendez-vous du lendemain ?",
+  "temoin": "Lina Zerouali"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Samir Ouhaddou ?",
+  "temoin": "Samir Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le technicien de maintenance ?",
+  "temoin": "Samir Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur le badge ?",
+  "temoin": "Samir Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur l'arme du crime ?",
+  "temoin": "Samir Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Samir Ouhaddou ?",
+  "temoin": "Samir Ouhaddou",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Samir a-t-il vu la scène ?",
+  "temoin": "Samir Ouhaddou",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit-on sur Lina Zerouali ?"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Amira Berrada ?"
+ },
+ {
+  "id_dossier": "CASE_039",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Lina Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Samir Bennani ?",
+  "temoin": "Samir Bennani"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit l'agent d'état civil ?",
+  "temoin": "Samir Bennani"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Samir sur le reçu thermique ?",
+  "temoin": "Samir Bennani",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur la voiture ?",
+  "temoin": "Samir Bennani"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Comment Samir peut-il situer l'événement ?",
+  "temoin": "Samir Bennani",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur le rendez-vous du lendemain ?",
+  "temoin": "Samir Bennani"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Maya Amrani ?",
+  "temoin": "Maya Amrani"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le collègue ?",
+  "temoin": "Maya Amrani"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Maya sur le reçu thermique ?",
+  "temoin": "Maya Amrani"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Maya sur l'arme du crime ?",
+  "temoin": "Maya Amrani"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Maya Amrani ?",
+  "temoin": "Maya Amrani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Maya a-t-il vu la scène ?",
+  "temoin": "Maya Amrani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Omar Fassi ?",
+  "temoin": "Omar Fassi"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le voisine ?",
+  "temoin": "Omar Fassi"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Omar sur le reçu thermique ?",
+  "temoin": "Omar Fassi"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Omar sur l'argent volé ?",
+  "temoin": "Omar Fassi"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Omar ?",
+  "temoin": "Omar Fassi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Quand Omar a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Omar Fassi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Jade Berrada ?",
+  "temoin": "Jade Berrada"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le responsable des admissions ?",
+  "temoin": "Jade Berrada"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Jade sur le reçu thermique ?",
+  "temoin": "Jade Berrada",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Jade sur la météo ?",
+  "temoin": "Jade Berrada"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Jade a-t-il enregistré l'opération ?",
+  "temoin": "Jade Berrada",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Karim Mouline ?",
+  "temoin": "Karim Mouline"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit l'ancien associé ?",
+  "temoin": "Karim Mouline"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Karim sur le reçu thermique ?",
+  "temoin": "Karim Mouline"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Karim sur le chien du voisin ?",
+  "temoin": "Karim Mouline"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Qu'est-ce que Karim a vérifié après le signalement ?",
+  "temoin": "Karim Mouline",
+  "passage_attendu": "après le signalement"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit-on sur Samir Bennani ?"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Yanis Naciri ?"
+ },
+ {
+  "id_dossier": "CASE_048",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Samir Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Maya Chraïbi ?",
+  "temoin": "Maya Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit l'archiviste ?",
+  "temoin": "Maya Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Que dit Maya sur le badge ?",
+  "temoin": "Maya Chraïbi",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Maya sur la voiture ?",
+  "temoin": "Maya Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Comment Maya peut-il situer l'événement ?",
+  "temoin": "Maya Chraïbi",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Maya sur le rendez-vous du lendemain ?",
+  "temoin": "Maya Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Omar Kettani ?",
+  "temoin": "Omar Kettani"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le photographe ?",
+  "temoin": "Omar Kettani"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Omar sur le badge ?",
+  "temoin": "Omar Kettani"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Omar sur l'arme du crime ?",
+  "temoin": "Omar Kettani"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Omar Kettani ?",
+  "temoin": "Omar Kettani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Omar a-t-il vu la scène ?",
+  "temoin": "Omar Kettani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit Jade Saïdi ?",
+  "temoin": "Jade Saïdi"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "tout",
+  "question": "Que dit le voisin ?",
+  "temoin": "Jade Saïdi"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Jade sur le badge ?",
+  "temoin": "Jade Saïdi"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_absent",
+  "question": "Que dit Jade sur l'argent volé ?",
+  "temoin": "Jade Saïdi"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Jade ?",
+  "temoin": "Jade Saïdi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "sujet_present",
+  "question": "Quand Jade a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Jade Saïdi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit-on sur Maya Chraïbi ?"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Lina El Mansouri ?"
+ },
+ {
+  "id_dossier": "CASE_057",
+  "partie": "calibration",
+  "categorie": "refus",
+  "question": "Que dit Maya Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Nadia Zerouali ?",
+  "temoin": "Nadia Zerouali"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le voisin de palier ?",
+  "temoin": "Nadia Zerouali"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Nadia sur le badge ?",
+  "temoin": "Nadia Zerouali",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur la voiture ?",
+  "temoin": "Nadia Zerouali"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Nadia peut-il situer l'événement ?",
+  "temoin": "Nadia Zerouali",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur le rendez-vous du lendemain ?",
+  "temoin": "Nadia Zerouali"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Mehdi Ouhaddou ?",
+  "temoin": "Mehdi Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le serveuse de la réception ?",
+  "temoin": "Mehdi Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur le badge ?",
+  "temoin": "Mehdi Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur l'arme du crime ?",
+  "temoin": "Mehdi Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Mehdi Ouhaddou ?",
+  "temoin": "Mehdi Ouhaddou",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Mehdi a-t-il vu la scène ?",
+  "temoin": "Mehdi Ouhaddou",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Nadia Zerouali ?"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Inès Berrada ?"
+ },
+ {
+  "id_dossier": "CASE_003",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Nadia Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Inès Chraïbi ?",
+  "temoin": "Inès Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le voisin de palier ?",
+  "temoin": "Inès Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Inès sur le badge ?",
+  "temoin": "Inès Chraïbi",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Inès sur la voiture ?",
+  "temoin": "Inès Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Inès peut-il situer l'événement ?",
+  "temoin": "Inès Chraïbi",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Inès sur le rendez-vous du lendemain ?",
+  "temoin": "Inès Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Hicham Kettani ?",
+  "temoin": "Hicham Kettani"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le serveuse de la réception ?",
+  "temoin": "Hicham Kettani"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur le badge ?",
+  "temoin": "Hicham Kettani"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur l'arme du crime ?",
+  "temoin": "Hicham Kettani"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Hicham Kettani ?",
+  "temoin": "Hicham Kettani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Hicham a-t-il vu la scène ?",
+  "temoin": "Hicham Kettani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Nadia Saïdi ?",
+  "temoin": "Nadia Saïdi"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le médecin de garde ?",
+  "temoin": "Nadia Saïdi"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur le badge ?",
+  "temoin": "Nadia Saïdi"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur l'argent volé ?",
+  "temoin": "Nadia Saïdi"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Nadia ?",
+  "temoin": "Nadia Saïdi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Nadia a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Nadia Saïdi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Inès Chraïbi ?"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Leïla El Mansouri ?"
+ },
+ {
+  "id_dossier": "CASE_005",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Inès Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Yasmine Chraïbi ?",
+  "temoin": "Yasmine Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le voisine ?",
+  "temoin": "Yasmine Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Yasmine sur le badge ?",
+  "temoin": "Yasmine Chraïbi",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yasmine sur la voiture ?",
+  "temoin": "Yasmine Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Yasmine peut-il situer l'événement ?",
+  "temoin": "Yasmine Chraïbi",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yasmine sur le rendez-vous du lendemain ?",
+  "temoin": "Yasmine Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Rachid Kettani ?",
+  "temoin": "Rachid Kettani"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'agent de gare ?",
+  "temoin": "Rachid Kettani"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Rachid sur le badge ?",
+  "temoin": "Rachid Kettani"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Rachid sur l'arme du crime ?",
+  "temoin": "Rachid Kettani"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Rachid Kettani ?",
+  "temoin": "Rachid Kettani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Rachid a-t-il vu la scène ?",
+  "temoin": "Rachid Kettani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Leïla Saïdi ?",
+  "temoin": "Leïla Saïdi"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le collègue de la personne disparue ?",
+  "temoin": "Leïla Saïdi"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Leïla sur le badge ?",
+  "temoin": "Leïla Saïdi"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Leïla sur l'argent volé ?",
+  "temoin": "Leïla Saïdi"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Leïla ?",
+  "temoin": "Leïla Saïdi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Leïla a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Leïla Saïdi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Yasmine Chraïbi ?"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Salma El Mansouri ?"
+ },
+ {
+  "id_dossier": "CASE_009",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Yasmine Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Mehdi Bennani ?",
+  "temoin": "Mehdi Bennani"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le voisine ?",
+  "temoin": "Mehdi Bennani"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Mehdi sur le reçu thermique ?",
+  "temoin": "Mehdi Bennani",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur la voiture ?",
+  "temoin": "Mehdi Bennani"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Mehdi peut-il situer l'événement ?",
+  "temoin": "Mehdi Bennani",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur le rendez-vous du lendemain ?",
+  "temoin": "Mehdi Bennani"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Amira Amrani ?",
+  "temoin": "Amira Amrani"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'agent de gare ?",
+  "temoin": "Amira Amrani"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Amira sur le reçu thermique ?",
+  "temoin": "Amira Amrani"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Amira sur l'arme du crime ?",
+  "temoin": "Amira Amrani"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Amira Amrani ?",
+  "temoin": "Amira Amrani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Amira a-t-il vu la scène ?",
+  "temoin": "Amira Amrani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Yanis Fassi ?",
+  "temoin": "Yanis Fassi"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le collègue de la personne disparue ?",
+  "temoin": "Yanis Fassi"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yanis sur le reçu thermique ?",
+  "temoin": "Yanis Fassi"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yanis sur l'argent volé ?",
+  "temoin": "Yanis Fassi"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Yanis ?",
+  "temoin": "Yanis Fassi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Yanis a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Yanis Fassi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Lina Berrada ?",
+  "temoin": "Lina Berrada"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le chauffeur de taxi ?",
+  "temoin": "Lina Berrada"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Lina sur le reçu thermique ?",
+  "temoin": "Lina Berrada",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur la météo ?",
+  "temoin": "Lina Berrada"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Lina a-t-il enregistré l'opération ?",
+  "temoin": "Lina Berrada",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Samir Mouline ?",
+  "temoin": "Samir Mouline"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le proche de la famille ?",
+  "temoin": "Samir Mouline"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur le reçu thermique ?",
+  "temoin": "Samir Mouline"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur le chien du voisin ?",
+  "temoin": "Samir Mouline"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Qu'est-ce que Samir a vérifié après le signalement ?",
+  "temoin": "Samir Mouline",
+  "passage_attendu": "après le signalement"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Mehdi Bennani ?"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Hicham Naciri ?"
+ },
+ {
+  "id_dossier": "CASE_012",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Mehdi Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Anas Bennani ?",
+  "temoin": "Anas Bennani"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'agent de sécurité ?",
+  "temoin": "Anas Bennani"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Anas sur le reçu thermique ?",
+  "temoin": "Anas Bennani",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Anas sur la voiture ?",
+  "temoin": "Anas Bennani"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Anas peut-il situer l'événement ?",
+  "temoin": "Anas Bennani",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Anas sur le rendez-vous du lendemain ?",
+  "temoin": "Anas Bennani"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Inès Amrani ?",
+  "temoin": "Inès Amrani"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le technicien d'alarme ?",
+  "temoin": "Inès Amrani"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Inès sur le reçu thermique ?",
+  "temoin": "Inès Amrani"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Inès sur l'arme du crime ?",
+  "temoin": "Inès Amrani"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Inès Amrani ?",
+  "temoin": "Inès Amrani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Inès a-t-il vu la scène ?",
+  "temoin": "Inès Amrani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Hicham Fassi ?",
+  "temoin": "Hicham Fassi"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'employée de salle ?",
+  "temoin": "Hicham Fassi"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur le reçu thermique ?",
+  "temoin": "Hicham Fassi"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur l'argent volé ?",
+  "temoin": "Hicham Fassi"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Hicham ?",
+  "temoin": "Hicham Fassi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Hicham a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Hicham Fassi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Nadia Berrada ?",
+  "temoin": "Nadia Berrada"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le livreur ?",
+  "temoin": "Nadia Berrada"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Nadia sur le reçu thermique ?",
+  "temoin": "Nadia Berrada",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur la météo ?",
+  "temoin": "Nadia Berrada"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Nadia a-t-il enregistré l'opération ?",
+  "temoin": "Nadia Berrada",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Mehdi Mouline ?",
+  "temoin": "Mehdi Mouline"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le responsable des inventaires ?",
+  "temoin": "Mehdi Mouline"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur le reçu thermique ?",
+  "temoin": "Mehdi Mouline"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur le chien du voisin ?",
+  "temoin": "Mehdi Mouline"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Qu'est-ce que Mehdi a vérifié après le signalement ?",
+  "temoin": "Mehdi Mouline",
+  "passage_attendu": "après le signalement"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Anas Bennani ?"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Rachid Naciri ?"
+ },
+ {
+  "id_dossier": "CASE_016",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Anas Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Adam Bennani ?",
+  "temoin": "Adam Bennani"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le comptable ?",
+  "temoin": "Adam Bennani"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Adam sur le reçu thermique ?",
+  "temoin": "Adam Bennani",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Adam sur la voiture ?",
+  "temoin": "Adam Bennani"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Adam peut-il situer l'événement ?",
+  "temoin": "Adam Bennani",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Adam sur le rendez-vous du lendemain ?",
+  "temoin": "Adam Bennani"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Yasmine Amrani ?",
+  "temoin": "Yasmine Amrani"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'assistante administrative ?",
+  "temoin": "Yasmine Amrani"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yasmine sur le reçu thermique ?",
+  "temoin": "Yasmine Amrani"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yasmine sur l'arme du crime ?",
+  "temoin": "Yasmine Amrani"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Yasmine Amrani ?",
+  "temoin": "Yasmine Amrani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Yasmine a-t-il vu la scène ?",
+  "temoin": "Yasmine Amrani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Rachid Fassi ?",
+  "temoin": "Rachid Fassi"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le chargé de clientèle bancaire ?",
+  "temoin": "Rachid Fassi"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Rachid sur le reçu thermique ?",
+  "temoin": "Rachid Fassi"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Rachid sur l'argent volé ?",
+  "temoin": "Rachid Fassi"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Rachid ?",
+  "temoin": "Rachid Fassi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Rachid a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Rachid Fassi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Leïla Berrada ?",
+  "temoin": "Leïla Berrada"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le fournisseur ?",
+  "temoin": "Leïla Berrada"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Leïla sur le reçu thermique ?",
+  "temoin": "Leïla Berrada",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Leïla sur la météo ?",
+  "temoin": "Leïla Berrada"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Leïla a-t-il enregistré l'opération ?",
+  "temoin": "Leïla Berrada",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Anas Mouline ?",
+  "temoin": "Anas Mouline"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le membre du conseil ?",
+  "temoin": "Anas Mouline"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Anas sur le reçu thermique ?",
+  "temoin": "Anas Mouline"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Anas sur le chien du voisin ?",
+  "temoin": "Anas Mouline"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Qu'est-ce que Anas a vérifié après le signalement ?",
+  "temoin": "Anas Mouline",
+  "passage_attendu": "après le signalement"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Adam Bennani ?"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Nabil Naciri ?"
+ },
+ {
+  "id_dossier": "CASE_020",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Adam Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Karim Bennani ?",
+  "temoin": "Karim Bennani"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le comptable ?",
+  "temoin": "Karim Bennani"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Karim sur le reçu thermique ?",
+  "temoin": "Karim Bennani",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Karim sur la voiture ?",
+  "temoin": "Karim Bennani"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Karim peut-il situer l'événement ?",
+  "temoin": "Karim Bennani",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Karim sur le rendez-vous du lendemain ?",
+  "temoin": "Karim Bennani"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Sofia Amrani ?",
+  "temoin": "Sofia Amrani"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'assistante administrative ?",
+  "temoin": "Sofia Amrani"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Sofia sur le reçu thermique ?",
+  "temoin": "Sofia Amrani"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Sofia sur l'arme du crime ?",
+  "temoin": "Sofia Amrani"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Sofia Amrani ?",
+  "temoin": "Sofia Amrani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Sofia a-t-il vu la scène ?",
+  "temoin": "Sofia Amrani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Nabil Fassi ?",
+  "temoin": "Nabil Fassi"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le chargé de clientèle bancaire ?",
+  "temoin": "Nabil Fassi"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nabil sur le reçu thermique ?",
+  "temoin": "Nabil Fassi"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nabil sur l'argent volé ?",
+  "temoin": "Nabil Fassi"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Nabil ?",
+  "temoin": "Nabil Fassi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Nabil a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Nabil Fassi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Salma Berrada ?",
+  "temoin": "Salma Berrada"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le fournisseur ?",
+  "temoin": "Salma Berrada"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Salma sur le reçu thermique ?",
+  "temoin": "Salma Berrada",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Salma sur la météo ?",
+  "temoin": "Salma Berrada"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Salma a-t-il enregistré l'opération ?",
+  "temoin": "Salma Berrada",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Adam Mouline ?",
+  "temoin": "Adam Mouline"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le membre du conseil ?",
+  "temoin": "Adam Mouline"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Adam sur le reçu thermique ?",
+  "temoin": "Adam Mouline"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Adam sur le chien du voisin ?",
+  "temoin": "Adam Mouline"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Qu'est-ce que Adam a vérifié après le signalement ?",
+  "temoin": "Adam Mouline",
+  "passage_attendu": "après le signalement"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Karim Bennani ?"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Omar Naciri ?"
+ },
+ {
+  "id_dossier": "CASE_024",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Karim Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Yasmine Chraïbi ?",
+  "temoin": "Yasmine Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le proche de la personne visée ?",
+  "temoin": "Yasmine Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Yasmine sur le badge ?",
+  "temoin": "Yasmine Chraïbi",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yasmine sur la voiture ?",
+  "temoin": "Yasmine Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Yasmine peut-il situer l'événement ?",
+  "temoin": "Yasmine Chraïbi",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yasmine sur le rendez-vous du lendemain ?",
+  "temoin": "Yasmine Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Rachid Kettani ?",
+  "temoin": "Rachid Kettani"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le standardiste ?",
+  "temoin": "Rachid Kettani"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Rachid sur le badge ?",
+  "temoin": "Rachid Kettani"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Rachid sur l'arme du crime ?",
+  "temoin": "Rachid Kettani"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Rachid Kettani ?",
+  "temoin": "Rachid Kettani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Rachid a-t-il vu la scène ?",
+  "temoin": "Rachid Kettani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Leïla Saïdi ?",
+  "temoin": "Leïla Saïdi"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le chauffeur ?",
+  "temoin": "Leïla Saïdi"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Leïla sur le badge ?",
+  "temoin": "Leïla Saïdi"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Leïla sur l'argent volé ?",
+  "temoin": "Leïla Saïdi"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Leïla ?",
+  "temoin": "Leïla Saïdi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Leïla a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Leïla Saïdi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Yasmine Chraïbi ?"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Salma El Mansouri ?"
+ },
+ {
+  "id_dossier": "CASE_029",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Yasmine Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Sofia Chraïbi ?",
+  "temoin": "Sofia Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le personne présente sur place ?",
+  "temoin": "Sofia Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Sofia sur le badge ?",
+  "temoin": "Sofia Chraïbi",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Sofia sur la voiture ?",
+  "temoin": "Sofia Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Sofia peut-il situer l'événement ?",
+  "temoin": "Sofia Chraïbi",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Sofia sur le rendez-vous du lendemain ?",
+  "temoin": "Sofia Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Nabil Kettani ?",
+  "temoin": "Nabil Kettani"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'agent d'accueil ?",
+  "temoin": "Nabil Kettani"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nabil sur le badge ?",
+  "temoin": "Nabil Kettani"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nabil sur l'arme du crime ?",
+  "temoin": "Nabil Kettani"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Nabil Kettani ?",
+  "temoin": "Nabil Kettani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Nabil a-t-il vu la scène ?",
+  "temoin": "Nabil Kettani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Salma Saïdi ?",
+  "temoin": "Salma Saïdi"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le secouriste ?",
+  "temoin": "Salma Saïdi"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Salma sur le badge ?",
+  "temoin": "Salma Saïdi"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Salma sur l'argent volé ?",
+  "temoin": "Salma Saïdi"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Salma ?",
+  "temoin": "Salma Saïdi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Salma a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Salma Saïdi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Sofia Chraïbi ?"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Jade El Mansouri ?"
+ },
+ {
+  "id_dossier": "CASE_033",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Sofia Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Anas Bennani ?",
+  "temoin": "Anas Bennani"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le personne présente sur place ?",
+  "temoin": "Anas Bennani"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Anas sur le reçu thermique ?",
+  "temoin": "Anas Bennani",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Anas sur la voiture ?",
+  "temoin": "Anas Bennani"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Anas peut-il situer l'événement ?",
+  "temoin": "Anas Bennani",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Anas sur le rendez-vous du lendemain ?",
+  "temoin": "Anas Bennani"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Inès Amrani ?",
+  "temoin": "Inès Amrani"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'agent d'accueil ?",
+  "temoin": "Inès Amrani"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Inès sur le reçu thermique ?",
+  "temoin": "Inès Amrani"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Inès sur l'arme du crime ?",
+  "temoin": "Inès Amrani"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Inès Amrani ?",
+  "temoin": "Inès Amrani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Inès a-t-il vu la scène ?",
+  "temoin": "Inès Amrani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Hicham Fassi ?",
+  "temoin": "Hicham Fassi"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le secouriste ?",
+  "temoin": "Hicham Fassi"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur le reçu thermique ?",
+  "temoin": "Hicham Fassi"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur l'argent volé ?",
+  "temoin": "Hicham Fassi"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Hicham ?",
+  "temoin": "Hicham Fassi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Hicham a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Hicham Fassi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Nadia Berrada ?",
+  "temoin": "Nadia Berrada"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le collègue ?",
+  "temoin": "Nadia Berrada"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Nadia sur le reçu thermique ?",
+  "temoin": "Nadia Berrada",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur la météo ?",
+  "temoin": "Nadia Berrada"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Nadia a-t-il enregistré l'opération ?",
+  "temoin": "Nadia Berrada",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Mehdi Mouline ?",
+  "temoin": "Mehdi Mouline"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le responsable du site ?",
+  "temoin": "Mehdi Mouline"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur le reçu thermique ?",
+  "temoin": "Mehdi Mouline"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur le chien du voisin ?",
+  "temoin": "Mehdi Mouline"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Qu'est-ce que Mehdi a vérifié après le signalement ?",
+  "temoin": "Mehdi Mouline",
+  "passage_attendu": "après le signalement"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Anas Bennani ?"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Rachid Naciri ?"
+ },
+ {
+  "id_dossier": "CASE_036",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Anas Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Amira Chraïbi ?",
+  "temoin": "Amira Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le gardien de nuit ?",
+  "temoin": "Amira Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Amira sur le badge ?",
+  "temoin": "Amira Chraïbi",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Amira sur la voiture ?",
+  "temoin": "Amira Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Amira peut-il situer l'événement ?",
+  "temoin": "Amira Chraïbi",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Amira sur le rendez-vous du lendemain ?",
+  "temoin": "Amira Chraïbi"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Yanis Kettani ?",
+  "temoin": "Yanis Kettani"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le technicien de maintenance ?",
+  "temoin": "Yanis Kettani"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yanis sur le badge ?",
+  "temoin": "Yanis Kettani"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yanis sur l'arme du crime ?",
+  "temoin": "Yanis Kettani"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Yanis Kettani ?",
+  "temoin": "Yanis Kettani",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Yanis a-t-il vu la scène ?",
+  "temoin": "Yanis Kettani",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Lina Saïdi ?",
+  "temoin": "Lina Saïdi"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le voisin du bâtiment ?",
+  "temoin": "Lina Saïdi"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur le badge ?",
+  "temoin": "Lina Saïdi"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur l'argent volé ?",
+  "temoin": "Lina Saïdi"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Lina ?",
+  "temoin": "Lina Saïdi",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Lina a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Lina Saïdi",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Amira Chraïbi ?"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Nadia El Mansouri ?"
+ },
+ {
+  "id_dossier": "CASE_041",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Amira Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Omar Tahiri ?",
+  "temoin": "Omar Tahiri"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'agent d'état civil ?",
+  "temoin": "Omar Tahiri"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Omar sur le reçu thermique ?",
+  "temoin": "Omar Tahiri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Omar sur la voiture ?",
+  "temoin": "Omar Tahiri"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Omar peut-il situer l'événement ?",
+  "temoin": "Omar Tahiri",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Omar sur le rendez-vous du lendemain ?",
+  "temoin": "Omar Tahiri"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Jade Gharbi ?",
+  "temoin": "Jade Gharbi"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le collègue ?",
+  "temoin": "Jade Gharbi"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Jade sur le reçu thermique ?",
+  "temoin": "Jade Gharbi"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Jade sur l'arme du crime ?",
+  "temoin": "Jade Gharbi"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Jade Gharbi ?",
+  "temoin": "Jade Gharbi",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Jade a-t-il vu la scène ?",
+  "temoin": "Jade Gharbi",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Karim Belkacem ?",
+  "temoin": "Karim Belkacem"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le voisine ?",
+  "temoin": "Karim Belkacem"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Karim sur le reçu thermique ?",
+  "temoin": "Karim Belkacem"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Karim sur l'argent volé ?",
+  "temoin": "Karim Belkacem"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Karim ?",
+  "temoin": "Karim Belkacem",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Karim a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Karim Belkacem",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Sofia El Mansouri ?",
+  "temoin": "Sofia El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le responsable des admissions ?",
+  "temoin": "Sofia El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Sofia sur le reçu thermique ?",
+  "temoin": "Sofia El Mansouri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Sofia sur la météo ?",
+  "temoin": "Sofia El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Sofia a-t-il enregistré l'opération ?",
+  "temoin": "Sofia El Mansouri",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Omar Tahiri ?"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Samir Idrissi ?"
+ },
+ {
+  "id_dossier": "CASE_046",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Omar Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Yanis Tahiri ?",
+  "temoin": "Yanis Tahiri"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'administratrice réseau ?",
+  "temoin": "Yanis Tahiri"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Yanis sur le reçu thermique ?",
+  "temoin": "Yanis Tahiri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yanis sur la voiture ?",
+  "temoin": "Yanis Tahiri"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Yanis peut-il situer l'événement ?",
+  "temoin": "Yanis Tahiri",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Yanis sur le rendez-vous du lendemain ?",
+  "temoin": "Yanis Tahiri"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Lina Gharbi ?",
+  "temoin": "Lina Gharbi"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'agent d'accueil ?",
+  "temoin": "Lina Gharbi"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur le reçu thermique ?",
+  "temoin": "Lina Gharbi"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur l'arme du crime ?",
+  "temoin": "Lina Gharbi"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Lina Gharbi ?",
+  "temoin": "Lina Gharbi",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Lina a-t-il vu la scène ?",
+  "temoin": "Lina Gharbi",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Samir Belkacem ?",
+  "temoin": "Samir Belkacem"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'analyste ?",
+  "temoin": "Samir Belkacem"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur le reçu thermique ?",
+  "temoin": "Samir Belkacem"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur l'argent volé ?",
+  "temoin": "Samir Belkacem"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Samir ?",
+  "temoin": "Samir Belkacem",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Samir a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Samir Belkacem",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Maya El Mansouri ?",
+  "temoin": "Maya El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le prestataire informatique ?",
+  "temoin": "Maya El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Maya sur le reçu thermique ?",
+  "temoin": "Maya El Mansouri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Maya sur la météo ?",
+  "temoin": "Maya El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Maya a-t-il enregistré l'opération ?",
+  "temoin": "Maya El Mansouri",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Yanis Tahiri ?"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Mehdi Idrissi ?"
+ },
+ {
+  "id_dossier": "CASE_050",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Yanis Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Hicham Tahiri ?",
+  "temoin": "Hicham Tahiri"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'administratrice réseau ?",
+  "temoin": "Hicham Tahiri"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Hicham sur le reçu thermique ?",
+  "temoin": "Hicham Tahiri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur la voiture ?",
+  "temoin": "Hicham Tahiri"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Hicham peut-il situer l'événement ?",
+  "temoin": "Hicham Tahiri",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Hicham sur le rendez-vous du lendemain ?",
+  "temoin": "Hicham Tahiri"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Nadia Gharbi ?",
+  "temoin": "Nadia Gharbi"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'agent d'accueil ?",
+  "temoin": "Nadia Gharbi"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur le reçu thermique ?",
+  "temoin": "Nadia Gharbi"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Nadia sur l'arme du crime ?",
+  "temoin": "Nadia Gharbi"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Nadia Gharbi ?",
+  "temoin": "Nadia Gharbi",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Nadia a-t-il vu la scène ?",
+  "temoin": "Nadia Gharbi",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Mehdi Belkacem ?",
+  "temoin": "Mehdi Belkacem"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'analyste ?",
+  "temoin": "Mehdi Belkacem"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur le reçu thermique ?",
+  "temoin": "Mehdi Belkacem"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Mehdi sur l'argent volé ?",
+  "temoin": "Mehdi Belkacem"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Mehdi ?",
+  "temoin": "Mehdi Belkacem",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Mehdi a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Mehdi Belkacem",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Amira El Mansouri ?",
+  "temoin": "Amira El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le prestataire informatique ?",
+  "temoin": "Amira El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Amira sur le reçu thermique ?",
+  "temoin": "Amira El Mansouri",
+  "passage_attendu": "reçu thermique"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Amira sur la météo ?",
+  "temoin": "Amira El Mansouri"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "À quelle heure Amira a-t-il enregistré l'opération ?",
+  "temoin": "Amira El Mansouri",
+  "passage_attendu": "enregistré une opération"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Hicham Tahiri ?"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Anas Idrissi ?"
+ },
+ {
+  "id_dossier": "CASE_054",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Hicham Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Jade Zerouali ?",
+  "temoin": "Jade Zerouali"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'archiviste ?",
+  "temoin": "Jade Zerouali"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Jade sur le badge ?",
+  "temoin": "Jade Zerouali",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Jade sur la voiture ?",
+  "temoin": "Jade Zerouali"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Jade peut-il situer l'événement ?",
+  "temoin": "Jade Zerouali",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Jade sur le rendez-vous du lendemain ?",
+  "temoin": "Jade Zerouali"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Karim Ouhaddou ?",
+  "temoin": "Karim Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le photographe ?",
+  "temoin": "Karim Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Karim sur le badge ?",
+  "temoin": "Karim Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Karim sur l'arme du crime ?",
+  "temoin": "Karim Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Karim Ouhaddou ?",
+  "temoin": "Karim Ouhaddou",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Karim a-t-il vu la scène ?",
+  "temoin": "Karim Ouhaddou",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Jade Zerouali ?"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Maya Berrada ?"
+ },
+ {
+  "id_dossier": "CASE_055",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Jade Lefebvre ?"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Lina Zerouali ?",
+  "temoin": "Lina Zerouali"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit l'archiviste ?",
+  "temoin": "Lina Zerouali"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Que dit Lina sur le badge ?",
+  "temoin": "Lina Zerouali",
+  "passage_attendu": "badge magnétique"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur la voiture ?",
+  "temoin": "Lina Zerouali"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Comment Lina peut-il situer l'événement ?",
+  "temoin": "Lina Zerouali",
+  "passage_attendu": "horloge de service"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Lina sur le rendez-vous du lendemain ?",
+  "temoin": "Lina Zerouali"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Samir Ouhaddou ?",
+  "temoin": "Samir Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le photographe ?",
+  "temoin": "Samir Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur le badge ?",
+  "temoin": "Samir Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Samir sur l'arme du crime ?",
+  "temoin": "Samir Ouhaddou"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quelle source vient l'information donnée par Samir Ouhaddou ?",
+  "temoin": "Samir Ouhaddou",
+  "passage_attendu": "registre ou du support"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Samir a-t-il vu la scène ?",
+  "temoin": "Samir Ouhaddou",
+  "passage_attendu": "non d'une observation"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit Maya Alaoui ?",
+  "temoin": "Maya Alaoui"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "tout",
+  "question": "Que dit le voisin ?",
+  "temoin": "Maya Alaoui"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Maya sur le badge ?",
+  "temoin": "Maya Alaoui"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_absent",
+  "question": "Que dit Maya sur l'argent volé ?",
+  "temoin": "Maya Alaoui"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "De quel rendez-vous parle Maya ?",
+  "temoin": "Maya Alaoui",
+  "passage_attendu": "rendez-vous prévu"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "sujet_present",
+  "question": "Quand Maya a-t-il échangé avec la victime pour la dernière fois ?",
+  "temoin": "Maya Alaoui",
+  "passage_attendu": "dernier échange"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit-on sur Lina Zerouali ?"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Amira Berrada ?"
+ },
+ {
+  "id_dossier": "CASE_059",
+  "partie": "test",
+  "categorie": "refus",
+  "question": "Que dit Lina Lefebvre ?"
+ }
+]

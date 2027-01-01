@@ -24,6 +24,11 @@ class OllamaConfig:
     model: str = "llama3.2:latest"
     timeout: int = 120
     temperature: float = 0.2
+    # Tokens the model can read and write in one call. Without it, Ollama may use
+    # 4096 and silently drop part of a long context (ContextConfig.max_tokens).
+    num_ctx: int = 8192
+    # Longest answer, in tokens. None: no limit.
+    num_predict: int | None = None
 
     def __post_init__(self) -> None:
         if not isinstance(self.base_url, str) or not self.base_url.strip():
@@ -41,6 +46,14 @@ class OllamaConfig:
             or not 0.0 <= self.temperature <= 2.0
         ):
             raise ValueError("temperature must be between 0 and 2.")
+
+        if type(self.num_ctx) is not int or self.num_ctx <= 0:
+            raise ValueError("num_ctx must be a positive integer.")
+
+        if self.num_predict is not None and (
+            type(self.num_predict) is not int or self.num_predict <= 0
+        ):
+            raise ValueError("num_predict must be a positive integer or None.")
 
     @property
     def chat_url(self) -> str:
@@ -61,7 +74,10 @@ class OllamaClient:
         prompt: str,
         *,
         system_prompt: str | None = None,
+        response_format: dict | None = None,
     ) -> str:
+        """response_format: JSON schema the answer must follow (Ollama "format")."""
+
         if not isinstance(prompt, str) or not prompt.strip():
             raise ValueError("prompt must be a non-empty string.")
 
@@ -86,8 +102,15 @@ class OllamaClient:
             "stream": False,
             "options": {
                 "temperature": self.config.temperature,
+                "num_ctx": self.config.num_ctx,
             },
         }
+
+        if self.config.num_predict is not None:
+            payload["options"]["num_predict"] = self.config.num_predict
+
+        if response_format is not None:
+            payload["format"] = response_format
 
         request = Request(
             self.config.chat_url,
@@ -107,6 +130,12 @@ class OllamaClient:
             ) from exc
 
         except (URLError, TimeoutError, OSError) as exc:
+            if isinstance(getattr(exc, "reason", exc), TimeoutError):
+                raise LLMClientError(
+                    f"Ollama did not answer within {self.config.timeout:g} seconds. "
+                    "Try again, or raise `timeout` in OllamaConfig."
+                ) from exc
+
             raise LLMClientError(
                 f"Could not connect to Ollama at {self.config.base_url}."
             ) from exc

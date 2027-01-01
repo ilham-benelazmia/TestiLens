@@ -1,7 +1,8 @@
 """G4 (Ilham) - Indexing side of the RAG: from interviews to DocumentChunk objects.
 
 Part 1 : loading, passage selection, chunking  -> list[DocumentChunk]
-Part 2 : embeddings + vector store (not implemented here yet)
+Part 2 : embeddings, vector store, index builder and freshness check
+         (``embeddings``, ``vector_store``, ``index_builder``; import them directly)
 """
 
 from src.rag.indexing.chunker import (

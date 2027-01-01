@@ -10,8 +10,11 @@
 * **synchronizing**: chunks that disappeared from the corpus are removed. With
   ``id_dossier`` only that dossier is synchronized and the others are left untouched;
 * **safe**: embeddings are computed BEFORE anything is written, so an embedding failure
-  (e.g. Ollama down) leaves the existing index intact.
+  (e.g. Ollama down) leaves the existing index intact. An empty chunk list is refused, so a
+  wrong input directory can never erase the index.
 
+``check_index`` tells whether the index still matches the interviews, without embedding anything
+(it feeds Sara's ``validate_index`` with the expected hashes, model and dimension).
 ``load_retriever`` connects the index to the existing ``AdaptiveRetriever``.
 """
 
@@ -27,7 +30,9 @@ import numpy as np
 
 from src.ingestion.config import PROJECT_ROOT
 from src.rag.indexing.chunker import build_embedding_text
+from src.rag.indexing.loader import G3_TIME_KEYS
 from src.rag.indexing.vector_store import NumpyVectorStore, VectorStoreError
+from src.rag.retrieval.index_validation import IndexValidationResult, validate_index
 from src.rag.retrieval.ranking import RankingConfig
 from src.rag.retrieval.retriever import AdaptiveRetriever, RetrieverConfig
 from src.rag.schemas import DocumentChunk
@@ -66,6 +71,87 @@ def content_hash(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+def expected_hashes(
+    chunks: Sequence[DocumentChunk],
+    text_fn: Callable[[DocumentChunk], str] = build_embedding_text,
+) -> dict[str, str]:
+    """``chunk_id -> hash`` that an up-to-date index must contain for ``chunks``."""
+
+    return {chunk.chunk_id: content_hash(text_fn(chunk)) for chunk in chunks}
+
+
+@dataclass(frozen=True, slots=True)
+class IndexStatus:
+    """Freshness of an index compared with the current interviews."""
+
+    validation: IndexValidationResult  # text to embed, model, dimension
+    outdated_records: tuple[str, ...]  # same text, but other offsets or metadata
+
+    @property
+    def is_current(self) -> bool:
+        return self.validation.is_current and not self.outdated_records
+
+    def summary(self) -> str:
+        v = self.validation
+        return (
+            f"current={self.is_current} missing={len(v.missing_chunk_ids)} "
+            f"extra={len(v.extra_chunk_ids)} changed={len(v.changed_chunk_ids)} "
+            f"outdated_records={len(self.outdated_records)} "
+            f"model_mismatch={v.model_mismatch} dimension_mismatch={v.dimension_mismatch}"
+        )
+
+
+def _record(chunk: DocumentChunk) -> tuple:
+    """What must be identical in the index. G3 times are left out: they are optional
+    and only exist when the chunks come from the G3 JSON files."""
+
+    return (
+        chunk.text, chunk.id_dossier, chunk.id_entretien, chunk.id_passage,
+        chunk.source_start, chunk.source_end, chunk.chunk_index,
+        {k: v for k, v in chunk.metadata.items() if k not in G3_TIME_KEYS},
+    )
+
+
+def check_index(
+    store: NumpyVectorStore,
+    chunks: Sequence[DocumentChunk],
+    *,
+    id_dossier: str | None = None,
+    expected_model: str | None = None,
+    expected_dimension: int | None = None,
+) -> IndexStatus:
+    """Compare the index with ``chunks`` (read-only, no embedding computed).
+
+    With ``id_dossier``, ``chunks`` are those of that dossier and only it is compared.
+    """
+
+    hashes = expected_hashes(chunks)
+
+    if id_dossier is not None:
+        # The other dossiers are out of scope: expect them exactly as they are stored.
+        for cid in store.chunk_ids():
+            if store.get_chunk(cid).id_dossier != id_dossier:
+                hashes.setdefault(cid, store.get_hash(cid))
+
+    validation = validate_index(
+        store,
+        hashes,
+        expected_model=expected_model,
+        expected_dimension=expected_dimension,
+    )
+    changed = set(validation.changed_chunk_ids)
+
+    return IndexStatus(
+        validation=validation,
+        outdated_records=tuple(sorted(
+            c.chunk_id for c in chunks
+            if c.chunk_id in store
+            and c.chunk_id not in changed
+            and _record(store.get_chunk(c.chunk_id)) != _record(c)
+        )),
+    )
+
+
 def build_index(
     chunks: Sequence[DocumentChunk],
     embedding_service,
@@ -74,8 +160,12 @@ def build_index(
     id_dossier: str | None = None,
     rebuild: bool = False,
     text_fn: Callable[[DocumentChunk], str] = build_embedding_text,
+    max_chars: int | None = None,
 ) -> IndexReport:
-    """Create or synchronize the persisted index with ``chunks``."""
+    """Create or synchronize the persisted index with ``chunks``.
+
+    ``max_chars`` (the chunking option used) is only recorded in the index.
+    """
 
     index_dir = Path(index_dir)
     model_name = getattr(embedding_service, "model_name", None)
@@ -87,6 +177,13 @@ def build_index(
         raise TypeError("embedding_service must implement embed_documents().")
 
     chunks = list(chunks)
+
+    if not chunks:
+        raise IndexBuildError(
+            "No chunks to index"
+            + (f" for {id_dossier}" if id_dossier is not None else "")
+            + ". The existing index was not modified."
+        )
 
     ids = [chunk.chunk_id for chunk in chunks]
     if len(ids) != len(set(ids)):
@@ -116,6 +213,17 @@ def build_index(
                 f"{model_name!r}. Rebuild the whole index (without a dossier filter)."
             )
         # else: the model changed -> every vector is stale, start again.
+
+    if (
+        store is not None
+        and id_dossier is not None
+        and None not in (max_chars, store.max_chars)
+        and max_chars != store.max_chars
+    ):
+        raise IndexBuildError(
+            f"The index was built with max_chars={store.max_chars}, not {max_chars}. "
+            "Use the same value or rebuild the whole index (without a dossier filter)."
+        )
 
     if store is not None and id_dossier is None:
         scope = set(store.chunk_ids())
@@ -154,9 +262,6 @@ def build_index(
             raise IndexBuildError("The embedding service returned an invalid matrix.")
 
     if store is None:
-        if new_vectors is None:
-            raise IndexBuildError("No chunks to index.")
-
         store = NumpyVectorStore(model_name, int(new_vectors.shape[1]))
 
     elif new_vectors is not None and new_vectors.shape[1] != store.dimension:
@@ -182,6 +287,7 @@ def build_index(
 
         store.upsert(chunk, vector, hashes[chunk.chunk_id])
 
+    store.max_chars = max_chars
     store.save(index_dir)
 
     return IndexReport(

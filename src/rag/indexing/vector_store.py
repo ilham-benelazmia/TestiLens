@@ -6,18 +6,21 @@ and simple. It implements the ``VectorStore`` contract of ``AdaptiveRetriever``:
     search(query_embedding, *, top_k, filters) -> list[VectorSearchHit]
 
 Guarantees
-* Metadata **pre-filtering**: ``id_dossier`` / ``id_entretien`` filters are applied BEFORE
-  ranking, so another dossier can never crowd out the right one in the top-k.
+* Metadata **pre-filtering**: ``id_dossier`` / ``id_entretien`` / ``id_personne`` filters are
+  applied BEFORE ranking, so another dossier (or another person) can never crowd out the
+  right one in the top-k.
 * Scores are cosine similarities **clamped to [0, 1]** (``VectorSearchHit`` rejects
   anything else): ``max(0, cos)``. A negative cosine means "unrelated" and becomes 0.
 * Deterministic ordering: ties are broken by ``chunk_id``.
 * The model name and the vector dimension are stored with the index and checked on load
   and on every search.
-* Saving is atomic at directory level (write to a temporary directory, then swap).
+* Saving is atomic at directory level (write to a temporary directory, then swap); if the
+  swap itself fails, the previous index is put back.
+* ``updated_at`` and ``max_chars`` tell when and how the index was built.
 
 On-disk layout of an index directory::
 
-    manifest.json    version, model_name, dimension, count, updated_at
+    manifest.json    version, model_name, dimension, count, updated_at, max_chars
     vectors.npy      float32 matrix (count, dimension), L2-normalized, rows sorted by chunk_id
     chunks.jsonl     one DocumentChunk (+ content_hash) per line, same order as the rows
 """
@@ -35,7 +38,7 @@ import numpy as np
 from src.rag.schemas import DocumentChunk, VectorSearchHit
 
 STORE_VERSION = 1
-FILTER_FIELDS = ("id_dossier", "id_entretien", "id_passage")
+FILTER_FIELDS = ("id_dossier", "id_entretien", "id_passage", "id_personne")
 
 _MANIFEST = "manifest.json"
 _VECTORS = "vectors.npy"
@@ -44,6 +47,15 @@ _CHUNKS = "chunks.jsonl"
 
 class VectorStoreError(RuntimeError):
     """Raised for an invalid, corrupted or incompatible index."""
+
+
+def _filter_value(chunk: DocumentChunk, name: str):
+    """Value of a filterable field; the person is stored in the chunk metadata."""
+
+    if name == "id_personne":
+        return chunk.metadata.get("id_personne")
+
+    return getattr(chunk, name)
 
 
 class NumpyVectorStore:
@@ -59,6 +71,10 @@ class NumpyVectorStore:
         self.model_name = model_name
         self.dimension = dimension
 
+        # Set by save() / load(). max_chars is None for an index built before it was recorded.
+        self.updated_at: str | None = None
+        self.max_chars: int | None = None
+
         self._chunks: dict[str, DocumentChunk] = {}
         self._vectors: dict[str, np.ndarray] = {}
         self._hashes: dict[str, str] = {}
@@ -73,6 +89,20 @@ class NumpyVectorStore:
 
     def chunk_ids(self) -> list[str]:
         return sorted(self._chunks)
+
+    def dossiers(self) -> list[str]:
+        """Dossiers present in the index."""
+
+        return sorted({chunk.id_dossier for chunk in self._chunks.values()})
+
+    def entretiens(self, id_dossier: str) -> list[str]:
+        """Interviews of one dossier present in the index."""
+
+        return sorted({
+            chunk.id_entretien
+            for chunk in self._chunks.values()
+            if chunk.id_dossier == id_dossier
+        })
 
     def get_chunk(self, chunk_id: str) -> DocumentChunk:
         return self._chunks[chunk_id]
@@ -144,7 +174,7 @@ class NumpyVectorStore:
 
             fields = {
                 name: np.array(
-                    [getattr(self._chunks[i], name) for i in ids], dtype=object
+                    [_filter_value(self._chunks[i], name) for i in ids], dtype=object
                 )
                 for name in FILTER_FIELDS
             }
@@ -210,6 +240,9 @@ class NumpyVectorStore:
         temporary = path.with_name(path.name + ".tmp")
         previous = path.with_name(path.name + ".old")
 
+        if previous.exists() and not path.exists():
+            previous.rename(path)  # interrupted swap: ".old" is the only copy left
+
         for leftover in (temporary, previous):
             if leftover.exists():
                 shutil.rmtree(leftover)
@@ -242,6 +275,7 @@ class NumpyVectorStore:
                 "dimension": self.dimension,
                 "count": len(ids),
                 "updated_at": datetime.now(timezone.utc).isoformat(),
+                "max_chars": self.max_chars,
             }
 
             (temporary / _MANIFEST).write_text(
@@ -252,8 +286,11 @@ class NumpyVectorStore:
                 path.rename(previous)
 
             temporary.rename(path)
+            self.updated_at = manifest["updated_at"]
 
         except BaseException:
+            if previous.exists() and not path.exists():
+                previous.rename(path)
             shutil.rmtree(temporary, ignore_errors=True)
             raise
 
@@ -324,6 +361,8 @@ class NumpyVectorStore:
                 raise VectorStoreError("The index files are inconsistent.")
 
             store = cls(model_name, dimension)
+            store.updated_at = manifest.get("updated_at")
+            store.max_chars = manifest.get("max_chars")
 
             for row, record in zip(matrix, records):
                 chunk = DocumentChunk(

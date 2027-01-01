@@ -306,6 +306,10 @@ class AdaptiveRetriever:
         # 2. Build mandatory dossier and optional interview filters.
         filters = self._build_filters(request)
 
+        # Filter by person before the selection, or their passages could be missed.
+        if id_personne is not None:
+            filters["id_personne"] = id_personne
+
         # 3. Retrieve semantic candidates.
         candidate_k = self._candidate_count(request)
 

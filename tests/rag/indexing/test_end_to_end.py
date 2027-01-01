@@ -6,19 +6,23 @@ and the two command-line scripts."""
 from __future__ import annotations
 
 import importlib.util
+import json
 from pathlib import Path
 
 import pytest
 
+from src.ingestion.db import init_db, make_engine, make_session_factory
 from src.ingestion.text_utils import normalize_ws
 from src.nlp.data_loader.interview_loader import load_interview
 from src.rag.context.context_manager import ContextManager
 from src.rag.indexing.embeddings import HashingEmbeddingService
 from src.rag.indexing.index_builder import build_index, load_retriever
-from src.rag.indexing.loader import build_chunks
+from src.rag.indexing.loader import build_chunks, build_chunks_from_g3_json
+from src.rag.indexing.vector_store import NumpyVectorStore
 from src.rag.memory.memory_manager import MemoryManager
 from src.rag.pipeline.rag_pipeline import RAGPipeline
 from src.rag.generation.response_generator import ResponseGenerator
+from src.rag.retrieval.temporal_search import search_by_time
 from src.rag.schemas import RetrievalRequest
 
 from .conftest import add_dossier, add_interview, make_interview
@@ -74,12 +78,51 @@ def test_retrieval_finds_the_right_testimony_with_traceable_offsets(corpus_db, i
         assert normalize_ws(transcript[chunk.source_start:chunk.source_end]) == chunk.text
 
 
-def test_without_filter_the_best_dossier_wins(index_dir):
+def test_each_dossier_only_sees_its_own_testimony(index_dir):
+    """The dossier is mandatory (G4.1): the best match never comes from another dossier."""
     retriever = load_retriever(HashingEmbeddingService(), index_dir)
+    query = "enveloppe rouge comptoir"
 
-    hits = retriever.retrieve(RetrievalRequest(query="enveloppe rouge comptoir", top_k=1))
+    own = retriever.retrieve(RetrievalRequest(query=query, top_k=1, id_dossier="CASE_901"))
+    other = retriever.retrieve(RetrievalRequest(query=query, top_k=10, id_dossier="CASE_900"))
 
-    assert hits[0].chunk.id_dossier == "CASE_901"
+    assert "enveloppe rouge" in own[0].chunk.text
+    assert other and {h.chunk.id_dossier for h in other} == {"CASE_900"}
+
+    with pytest.raises(TypeError):
+        RetrievalRequest(query=query, top_k=1)
+
+
+def test_every_indexed_chunk_keeps_its_source_metadata(corpus_db, index_dir):
+    store = NumpyVectorStore.load(index_dir)
+
+    with corpus_db() as session:
+        expected = {c.chunk_id: c for c in build_chunks(session).chunks}
+
+    assert {cid: store.get_chunk(cid) for cid in store.chunk_ids()} == expected
+    for chunk in expected.values():
+        assert chunk.metadata["id_personne"].startswith(chunk.id_dossier + "/")
+        assert chunk.metadata["personne"] == "Awa Test"
+        assert chunk.metadata["role"] and chunk.metadata["numero_session"] == 1
+
+
+def test_g3_times_in_the_index_are_found_by_the_temporal_search(corpus_db, tmp_path):
+    export_like_g3(corpus_db, tmp_path / "g3")
+    path = tmp_path / "g3" / "CASE_900" / "interview_001.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    passage = payload["source"]["passages"][0]
+    payload["entites"] = [{
+        "type_entite": "TIME", "valeur_normalisee": "21:18", "statut_normalisation": "normalized",
+        "approximative": False, "id_passage": passage["id_passage"], "debut_original": passage["debut"],
+    }]
+    path.write_text(json.dumps(payload), encoding="utf-8")
+    build_index(build_chunks_from_g3_json(tmp_path / "g3").chunks,
+                HashingEmbeddingService(), tmp_path / "idx")
+
+    request = RetrievalRequest(query="badge", id_dossier="CASE_900")
+    hits = load_retriever(HashingEmbeddingService(), tmp_path / "idx").retrieve(request)
+
+    assert [h.chunk.id_passage for h in search_by_time(hits, request, "21:18")] == [passage["id_passage"]]
 
 
 def test_full_pipeline_with_context_memory_and_generation(index_dir):
@@ -125,7 +168,7 @@ def test_ask_script(index_dir, capsys):
 def test_ask_script_without_index(tmp_path, capsys):
     ask = load_script("ask")
 
-    code = ask.main(["badge", "--embedder", "hashing", "--index-dir", str(tmp_path / "none")])
+    code = ask.main(["badge", "--dossier", "CASE_900", "--embedder", "hashing", "--index-dir", str(tmp_path / "none")])
 
     assert code == 1 and "No index" in capsys.readouterr().out
 
@@ -134,9 +177,124 @@ def test_ask_script_refuses_an_index_built_with_another_model(index_dir, capsys)
     ask = load_script("ask")
 
     # the index was built with hashing:512; the Ollama embedder has another model name
-    code = ask.main(["badge", "--embedder", "ollama", "--index-dir", str(index_dir)])
+    code = ask.main(["badge", "--dossier", "CASE_900", "--embedder", "ollama", "--index-dir", str(index_dir)])
 
     assert code == 1 and "Rebuild" in capsys.readouterr().out
+
+
+def ask_args(index_dir, *extra):
+    return ["badge bleu", "--embedder", "hashing", "--index-dir", str(index_dir), *extra]
+
+
+def test_ask_script_requires_a_dossier(index_dir, capsys):
+    with pytest.raises(SystemExit) as stop:
+        load_script("ask").main(ask_args(index_dir))
+
+    assert stop.value.code == 2 and "--dossier" in capsys.readouterr().err
+
+
+def test_ask_script_checks_the_answer_unless_no_check(index_dir, capsys, monkeypatch):
+    """The LLM invents a time: refused twice, the exact words are shown instead."""
+
+    from src.rag.generation.llm_client import OllamaClient
+
+    invented = '{"affirmations": [{"phrase": 1, "texte": "Un badge a été vu à 3 h 33."}]}'
+    calls = []
+    ask = load_script("ask")
+
+    def generate(self, prompt, **options):
+        calls.append(options)
+        return invented
+
+    monkeypatch.setattr(OllamaClient, "generate", generate)
+    args = ask_args(index_dir, "--dossier", "CASE_900", "--generate")
+
+    assert ask.main(args) == 0
+    answer = capsys.readouterr().out.split("ANSWER:")[1]
+    assert "3 h 33" not in answer and len(calls) == 2
+
+    assert ask.main([*args, "--no-check"]) == 0
+    assert "3 h 33" in capsys.readouterr().out.split("ANSWER:")[1]
+
+
+def test_ask_script_explains_an_unknown_dossier_or_interview(index_dir, capsys):
+    ask = load_script("ask")
+
+    assert ask.main(ask_args(index_dir, "--dossier", "CASE_404")) == 1
+    assert "CASE_404 is not in the index" in capsys.readouterr().out
+
+    assert ask.main(ask_args(index_dir, "--dossier", "CASE_900", "--entretien", "interview_009")) == 1
+    assert "Available: CASE_900/interview_001" in capsys.readouterr().out
+
+    # the short interview id is completed with the dossier
+    assert ask.main(ask_args(index_dir, "--dossier", "CASE_900", "--entretien", "interview_001")) == 0
+
+
+def use_file_database(monkeypatch, tmp_path, script):
+    """Give a script its own database with one interview of CASE_900."""
+    engine = make_engine(f"sqlite:///{(tmp_path / 'app.sqlite').as_posix()}")
+    init_db(engine)
+    database = make_session_factory(engine)
+    add_dossier(database, "CASE_900")
+    add_interview(database, make_interview())
+    monkeypatch.setattr(script, "DB_PATH", tmp_path / "app.sqlite")
+    monkeypatch.setattr(script, "make_engine", lambda: engine)
+    return database
+
+
+def test_ask_script_warns_when_the_index_is_out_of_date(tmp_path, monkeypatch, capsys):
+    ask = load_script("ask")
+    database = use_file_database(monkeypatch, tmp_path, ask)
+    with database() as session:
+        build_index(build_chunks(session).chunks, HashingEmbeddingService(), tmp_path / "idx")
+
+    assert ask.main(ask_args(tmp_path / "idx", "--dossier", "CASE_900")) == 0
+    assert "WARNING" not in capsys.readouterr().out
+
+    add_interview(database, make_interview(code="interview_002", nom="Autre Témoin"))
+
+    assert ask.main(ask_args(tmp_path / "idx", "--dossier", "CASE_900")) == 0
+    assert "changed since the index was built" in capsys.readouterr().out
+
+
+def test_build_index_check_reports_freshness_and_writes_nothing(tmp_path, monkeypatch, capsys):
+    script = load_script("build_index")
+    database = use_file_database(monkeypatch, tmp_path, script)
+    args = ["--embedder", "hashing", "--index-dir", str(tmp_path / "idx")]
+
+    assert script.main(args + ["--check"]) == 1  # no index yet
+    assert not (tmp_path / "idx").exists()
+    assert script.main(args) == 0
+    assert script.main(args + ["--check"]) == 0
+    assert "up to date" in capsys.readouterr().out
+
+    add_interview(database, make_interview(code="interview_002", nom="Autre Témoin"))
+    before = (tmp_path / "idx" / "manifest.json").read_bytes()
+
+    assert script.main(args + ["--check"]) == 1
+    assert "missing=3" in capsys.readouterr().out
+    assert (tmp_path / "idx" / "manifest.json").read_bytes() == before
+
+
+def test_build_index_script_refuses_an_unknown_dossier(tmp_path, monkeypatch, capsys):
+    script = load_script("build_index")
+    use_file_database(monkeypatch, tmp_path, script)
+
+    assert script.main(["--embedder", "hashing", "--index-dir", str(tmp_path / "idx"),
+                        "--dossier", "CASE_404"]) == 1
+    assert "CASE_404 is not in the database" in capsys.readouterr().out
+
+
+def test_build_index_script_with_an_empty_g3_folder_keeps_the_index(corpus_db, tmp_path, capsys):
+    export_like_g3(corpus_db, tmp_path / "g3")
+    (tmp_path / "empty").mkdir()
+    script = load_script("build_index")
+    args = ["--embedder", "hashing", "--index-dir", str(tmp_path / "idx"), "--g3-json"]
+
+    assert script.main(args + [str(tmp_path / "g3")]) == 0
+    assert script.main(args + [str(tmp_path / "empty")]) == 1
+    assert "not modified" in capsys.readouterr().out
+    assert len(NumpyVectorStore.load(tmp_path / "idx")) == 6
 
 
 def test_build_index_script_from_g3_json_is_idempotent(corpus_db, tmp_path, capsys):

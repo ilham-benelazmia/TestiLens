@@ -39,6 +39,12 @@ COMPLETENESS:
 14. Avoid repeating the same information.
 15. Do not add irrelevant details.
 
+SPEAKERS:
+
+    Each passage was said by the person written after "Témoin" in its header.
+    In that passage, "je" means this person. Name the witness in the answer,
+    and never attribute their words to someone else.
+
 SOURCE TRACEABILITY:
 
 16. When source identifiers are available, identify the supporting

@@ -3,5 +3,6 @@
   "model_name": "ollama:bge-m3",
   "dimension": 1024,
   "count": 645,
-  "updated_at": "2026-12-20T12:05:01.094342+00:00"
+  "updated_at": "2026-12-31T15:49:58.451598+00:00",
+  "max_chars": 800
 }

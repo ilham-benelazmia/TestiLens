@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 import pytest
 
@@ -86,6 +87,33 @@ def test_unknown_dossier_gives_no_results_instead_of_other_dossiers():
     store = make_store([(make_chunk("a"), [1, 0, 0])])
 
     assert store.search([1, 0, 0], top_k=5, filters={"id_dossier": "CASE_404"}) == []
+
+
+def test_person_filter_is_applied_before_ranking():
+    # five closer passages of another person must not crowd out the only passage of P2
+    entries = [(make_chunk(f"p1_{i}", id_personne="CASE_001/P1"), [1, 0.01 * i, 0]) for i in range(5)]
+    entries.append((make_chunk("p2", id_personne="CASE_001/P2"), [0, 1, 0]))
+    entries.append((make_chunk("unknown"), [1, 0, 0]))  # no person in the metadata
+    store = make_store(entries)
+
+    hits = store.search([1, 0, 0], top_k=1,
+                        filters={"id_dossier": "CASE_001", "id_personne": "CASE_001/P2"})
+
+    assert [h.chunk.chunk_id for h in hits] == ["p2"]
+    assert store.search([1, 0, 0], top_k=5, filters={
+        "id_dossier": "CASE_002", "id_personne": "CASE_001/P2"}) == []
+
+
+def test_dossiers_and_entretiens_list_the_content():
+    store = make_store([
+        (make_chunk("a", entretien="CASE_001/interview_002"), [1, 0, 0]),
+        (make_chunk("b", entretien="CASE_001/interview_001"), [1, 0, 0]),
+        (make_chunk("c", dossier="CASE_002"), [1, 0, 0]),
+    ])
+
+    assert store.dossiers() == ["CASE_001", "CASE_002"]
+    assert store.entretiens("CASE_001") == ["CASE_001/interview_001", "CASE_001/interview_002"]
+    assert store.entretiens("CASE_404") == []
 
 
 @pytest.mark.parametrize("filters", [{"nope": "x"}, {"id_dossier": ""}, {"id_dossier": 3}])
@@ -194,6 +222,37 @@ def test_overwriting_an_index_leaves_no_temporary_directories(tmp_path):
 
     assert sorted(p.name for p in tmp_path.iterdir()) == ["idx"]
     assert NumpyVectorStore.load(tmp_path / "idx").chunk_ids() == ["z"]
+
+
+def test_version_information_is_kept_and_older_manifests_still_load(tmp_path):
+    store = sample_store()
+    store.max_chars = 800
+    store.save(tmp_path / "idx")
+    loaded = NumpyVectorStore.load(tmp_path / "idx")
+    assert loaded.max_chars == 800 and loaded.updated_at == store.updated_at is not None
+
+    path = tmp_path / "idx" / "manifest.json"
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    del manifest["max_chars"]  # index built before this field existed
+    path.write_text(json.dumps(manifest), encoding="utf-8")
+    assert NumpyVectorStore.load(tmp_path / "idx").max_chars is None
+
+
+def test_previous_index_is_put_back_if_the_swap_fails(tmp_path, monkeypatch):
+    sample_store().save(tmp_path / "idx")
+    real_rename = Path.rename
+
+    def fail_on_new_index(self, target):
+        if self.name == "idx.tmp":
+            raise PermissionError("locked by another program")
+        return real_rename(self, target)
+
+    monkeypatch.setattr(Path, "rename", fail_on_new_index)
+    with pytest.raises(PermissionError):
+        make_store([(make_chunk("z"), [1, 0, 0])]).save(tmp_path / "idx")
+
+    assert NumpyVectorStore.load(tmp_path / "idx").chunk_ids() == ["a", "b", "c"]
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["idx"]
 
 
 def test_empty_store_roundtrip(tmp_path):

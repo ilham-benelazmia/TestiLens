@@ -3,7 +3,7 @@
 Usage (from the project root):
     python scripts/build_chunks.py                       # all dossiers from the G2 database
     python scripts/build_chunks.py --dossier CASE_001    # one dossier
-    python scripts/build_chunks.py --g3-json data/processed/g3_nlp   # from G3 JSON exports
+    python scripts/build_chunks.py --g3-json data/processed/g3_nlp_final   # from G3 JSON exports
     python scripts/build_chunks.py --preview 5           # show the first 5 chunks
 
 The database is the one built by ``scripts/load_dataset.py`` (data/db/app.sqlite).
@@ -19,6 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.ingestion.config import DB_PATH
 from src.ingestion.db import make_engine, make_session_factory
+from src.ingestion.repository import DossierInconnu
 from src.rag.indexing import (
     ChunkingConfig,
     build_chunks,
@@ -34,6 +35,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--preview", type=int, default=0, help="print N chunks")
     args = parser.parse_args(argv)
 
+    if args.max_chars <= 0:
+        parser.error("--max-chars must be a positive integer")
+
     config = ChunkingConfig(max_chars=args.max_chars)
 
     if args.g3_json:
@@ -46,6 +50,9 @@ def main(argv: list[str] | None = None) -> int:
         try:
             with make_session_factory(engine)() as session:
                 result = build_chunks(session, args.dossier, config)
+        except DossierInconnu:
+            print(f"ERROR: {args.dossier} is not in the database.")
+            return 1
         finally:
             engine.dispose()
 

@@ -7,8 +7,11 @@ Usage (from the project root):
     python scripts/build_index.py --embedder hashing      # offline lexical fallback, no model needed
     python scripts/build_index.py --model nomic-embed-text
     python scripts/build_index.py --dossier CASE_025      # synchronize one dossier only
-    python scripts/build_index.py --g3-json data/processed/g3_nlp   # chunks from G3 JSON exports
+    python scripts/build_index.py --g3-json data/processed/g3_nlp_final   # chunks from the G3 JSON
+                                                          # exports, with the G3 dates and times
     python scripts/build_index.py --rebuild               # ignore the existing index
+    python scripts/build_index.py --check                 # is the index up to date? (writes nothing,
+                                                          # Ollama not needed; exit code 1 if not)
 
 Running it twice is safe: unchanged chunks are not embedded again.
 For real semantic search with Ollama: `ollama pull bge-m3` once beforehand.
@@ -23,15 +26,56 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.ingestion.config import DB_PATH
 from src.ingestion.db import make_engine, make_session_factory
+from src.ingestion.repository import DossierInconnu
 from src.rag.indexing.chunker import ChunkingConfig
 from src.rag.indexing.embeddings import EmbeddingError, create_embedding_service
 from src.rag.indexing.index_builder import (
     DEFAULT_INDEX_DIR,
     IndexBuildError,
     build_index,
+    check_index,
 )
 from src.rag.indexing.loader import build_chunks, build_chunks_from_g3_json
-from src.rag.indexing.vector_store import VectorStoreError
+from src.rag.indexing.vector_store import NumpyVectorStore, VectorStoreError
+
+
+def print_check(chunks, service, index_dir, id_dossier) -> int:
+    """Print the version and freshness of the index; 0 = up to date."""
+
+    store = NumpyVectorStore.load(index_dir)
+    status = check_index(
+        store,
+        chunks,
+        id_dossier=id_dossier,
+        expected_model=service.model_name,
+        # only the hashing embedder knows its dimension without computing an embedding
+        expected_dimension=getattr(service, "dimension", None),
+    )
+
+    print(
+        f"INDEX  : model={store.model_name} dim={store.dimension} "
+        f"index_chunks={len(store)} updated_at={store.updated_at} dir={index_dir}"
+    )
+    print("CHECK  :", status.summary())
+
+    v = status.validation
+    for label, ids in (
+        ("missing", v.missing_chunk_ids),
+        ("extra", v.extra_chunk_ids),
+        ("changed", v.changed_chunk_ids),
+        ("outdated record", status.outdated_records),
+    ):
+        for chunk_id in ids[:5]:
+            print(f"  {label}: {chunk_id}")
+        if len(ids) > 5:
+            print(f"  {label}: ... and {len(ids) - 5} more")
+
+    if status.is_current:
+        print("The index is up to date.")
+        return 0
+
+    print("The index is out of date: run scripts/build_index.py again.")
+    return 1
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -43,7 +87,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--model", help="Ollama embedding model (default: bge-m3)")
     parser.add_argument("--max-chars", type=int, default=ChunkingConfig().max_chars)
     parser.add_argument("--rebuild", action="store_true", help="ignore the existing index")
+    parser.add_argument("--check", action="store_true",
+                        help="only report whether the index is up to date (writes nothing)")
     args = parser.parse_args(argv)
+
+    if args.max_chars <= 0:
+        parser.error("--max-chars must be a positive integer")
 
     config = ChunkingConfig(max_chars=args.max_chars)
 
@@ -58,6 +107,9 @@ def main(argv: list[str] | None = None) -> int:
         try:
             with make_session_factory(engine)() as session:
                 result = build_chunks(session, args.dossier, config)
+        except DossierInconnu:
+            print(f"ERROR: {args.dossier} is not in the database.")
+            return 1
         finally:
             engine.dispose()
 
@@ -75,12 +127,17 @@ def main(argv: list[str] | None = None) -> int:
     # 2. Embeddings + index (Part 2)
     try:
         service = create_embedding_service(args.embedder, args.model)
+
+        if args.check:
+            return print_check(result.chunks, service, args.index_dir, args.dossier)
+
         report = build_index(
             result.chunks,
             service,
             args.index_dir,
             id_dossier=args.dossier,
             rebuild=args.rebuild,
+            max_chars=config.max_chars,
         )
     except (EmbeddingError, IndexBuildError, VectorStoreError) as exc:
         print(f"ERROR: {exc}")

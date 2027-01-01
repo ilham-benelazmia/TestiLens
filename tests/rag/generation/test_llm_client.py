@@ -115,3 +115,35 @@ def test_empty_answer_is_rejected(mock_urlopen):
 def test_rejects_empty_prompt():
     with pytest.raises(ValueError):
         OllamaClient().generate(" ")
+
+
+def test_config_rejects_invalid_num_ctx():
+    with pytest.raises(ValueError):
+        OllamaConfig(num_ctx=0)
+
+
+@patch("src.rag.generation.llm_client.urlopen")
+def test_generate_sends_the_context_size(mock_urlopen):
+    response = MagicMock()
+    response.read.return_value = b'{"message": {"content": "ok"}}'
+    mock_urlopen.return_value.__enter__.return_value = response
+
+    OllamaClient().generate("Hello")
+
+    payload = json.loads(mock_urlopen.call_args.args[0].data.decode("utf-8"))
+
+    assert payload["options"] == {"temperature": 0.2, "num_ctx": 8192}
+
+
+@patch("src.rag.generation.llm_client.urlopen")
+@pytest.mark.parametrize("error", [TimeoutError("timed out"), URLError(TimeoutError("timed out"))])
+def test_a_slow_answer_is_not_reported_as_a_connection_problem(mock_urlopen, error):
+    mock_urlopen.side_effect = error
+
+    with pytest.raises(LLMClientError, match="did not answer within 120 seconds"):
+        OllamaClient().generate("Hello")
+
+
+def test_config_rejects_an_invalid_length_limit():
+    with pytest.raises(ValueError):
+        OllamaConfig(num_predict=0)

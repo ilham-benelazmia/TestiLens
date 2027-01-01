@@ -11,7 +11,11 @@ from __future__ import annotations
 from dataclasses import dataclass, replace
 from typing import Protocol
 
-from src.rag.schemas import RetrievalRequest, VectorSearchHit
+from src.rag.schemas import (
+    DEFAULT_MIN_SIMILARITY,
+    RetrievalRequest,
+    VectorSearchHit,
+)
 from src.rag.context.context_manager import ContextResult
 from src.rag.generation.response_generator import (
     GeneratedResponse,
@@ -70,13 +74,20 @@ class RAGPipelineResult:
 
 
 class RAGPipeline:
-    """Coordinates retrieval, memory, context and response generation."""
+    """
+    Coordinates retrieval, memory, context and response generation.
+
+    min_similarity is the lowest similarity accepted for any question, even when
+    the request asks for less. A request can only be stricter.
+    """
 
     def __init__(
         self,
         retriever: RetrieverProtocol,
         context_manager: ContextManagerProtocol,
         response_generator: ResponseGenerator | None = None,
+        *,
+        min_similarity: float = DEFAULT_MIN_SIMILARITY,
     ) -> None:
 
         if not callable(getattr(retriever, "retrieve", None)):
@@ -93,6 +104,14 @@ class RAGPipeline:
                 "response_generator must implement generate()."
             )
 
+        if (
+            isinstance(min_similarity, bool)
+            or not isinstance(min_similarity, (int, float))
+            or not 0.0 <= min_similarity <= 1.0
+        ):
+            raise ValueError("min_similarity must be between 0 and 1.")
+
+        self.min_similarity = min_similarity
         self.retriever = retriever
         self.context_manager = context_manager
         self.response_generator = response_generator
@@ -116,6 +135,10 @@ class RAGPipeline:
 
         if not isinstance(request, RetrievalRequest):
             raise TypeError("request must be a RetrievalRequest.")
+
+        # Passages below the threshold are unrelated to the question.
+        if request.min_similarity < self.min_similarity:
+            request = replace(request, min_similarity=self.min_similarity)
 
         # 1. Adaptive retrieval
         try:
@@ -177,6 +200,10 @@ class RAGPipeline:
         """
         Execute the complete RAG pipeline:
         retrieval -> memory/context -> prompt -> LLM -> answer.
+
+        When no passage matches this question, the answer is an abstention and
+        the LLM is not called, even if the session remembers earlier passages:
+        those were found for another question.
         """
 
         if self.response_generator is None:
@@ -190,10 +217,20 @@ class RAGPipeline:
             request=request,
         )
 
+        if not pipeline_result.retrieved_hits:
+            pipeline_result = replace(
+                pipeline_result,
+                context_result=ContextResult(text="", hits=(), token_count=0),
+            )
+
+        # The retriever may make a vague question more precise for the LLM.
+        rephrase = getattr(self.retriever, "question_for_llm", None)
+        question = rephrase(request) if callable(rephrase) else request.query
+
         # 2. Generate a grounded answer
         try:
             generated_response = self.response_generator.generate(
-                query=request.query,
+                query=question,
                 context=pipeline_result.context_result,
             )
         except Exception as exc:
@@ -205,6 +242,14 @@ class RAGPipeline:
             raise RAGPipelineError(
                 "Response generator returned an invalid result."
             )
+
+        # The retriever may know why nothing was found, e.g. two witnesses "Amira".
+        explain = getattr(self.retriever, "no_answer_message", None)
+
+        if not pipeline_result.retrieved_hits and callable(explain):
+            message = explain(pipeline_result.request)
+            if message:
+                generated_response = replace(generated_response, answer=message)
 
         # 3. Return the complete result
         return replace(

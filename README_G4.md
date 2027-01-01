@@ -31,7 +31,8 @@ PHASE B: answering (online, every question)
      -> remember the evidence for follow-up questions       (memory)
      -> build a bounded context with source headers         (context)
      -> grounded prompt -> local LLM                        (generation)
-     -> answer + sources                                    (pipeline)
+     -> each statement checked against one exact sentence   (generation)
+     -> answer + proofs + sources                           (pipeline)
 ```
 
 The most important rules of the project are enforced in code: every chunk stays traceable to its
@@ -59,7 +60,8 @@ Both phases speak the same three objects, which is what made the two halves inde
 - `DocumentChunk`: a searchable piece of testimony. Fields: `chunk_id`, `text`, `id_dossier`,
   `id_entretien`, `id_passage`, `source_start`, `source_end` (offsets in the original transcript),
   `chunk_index`, `metadata`.
-- `RetrievalRequest`: the question, `top_k`, `min_similarity`, optional `id_dossier` / `id_entretien`.
+- `RetrievalRequest`: the question, the **mandatory** `id_dossier`, `top_k`, `min_similarity`, optional `id_entretien`.
+  `RAGPipeline` raises `min_similarity` to `DEFAULT_MIN_SIMILARITY` (0.45, measured for `bge-m3`) when the request asks for less.
 - `VectorSearchHit`: a chunk and its similarity, always between 0 and 1.
 
 Identifier conventions (from G2): dossier `CASE_001`, interview `CASE_001/interview_001`
@@ -75,11 +77,15 @@ chunk `CASE_001/interview_001#03:chunk:0`.
 | `src/rag/schemas.py` | The shared data contracts above, with strict validation. |
 | `src/rag/retrieval/retriever.py` | `AdaptiveRetriever`. Embeds the question, asks the vector store for 3x more candidates than needed, applies the ranking. It does not know how embeddings or the store work; it only requires two small interfaces (`embed_query`, `search`). |
 | `src/rag/retrieval/ranking.py` | `rank_hits`: re-applies dossier/interview filters as a safety net, removes duplicates, applies `min_similarity`, sorts deterministically, optionally limits chunks per passage, keeps `top_k`. |
-| `src/rag/memory/memory_manager.py` | `MemoryManager`: per-session memory of retrieved evidence, isolated between sessions, with inactivity TTL and least-recently-used eviction. Lets a follow-up question ("and who said that?") reuse earlier evidence. |
-| `src/rag/context/context_manager.py` | `ContextManager`: merges new results with remembered ones, deduplicates, formats each chunk with a source header (dossier, interview, passage, chunk, score, offsets) and respects a token budget. |
+| `src/rag/retrieval/reranker.py` | `OnnxReranker` (bge-reranker-v2-m3, local, optional) and `RerankingRetriever`, which wraps the retriever and keeps only the passages that answer the question (relevance >= 0.01). |
+| `src/rag/retrieval/witness_search.py` | `WitnessRetriever`: recognises a witness (name or role) in the question and searches only their passages, using the metadata of the index. Wraps the retriever and the reranker; used by `scripts/ask.py`. |
+| `src/rag/memory/memory_manager.py` | `MemoryManager`: per-session memory of retrieved evidence, isolated between sessions, with inactivity TTL and least-recently-used eviction. Lets a follow-up question ("and who said that?") reuse earlier evidence, but only if that question also finds a passage of its own. |
+| `src/rag/context/context_manager.py` | `ContextManager`: merges new results with remembered ones, deduplicates, formats each chunk with a source header (witness, dossier, interview, passage, chunk, score, offsets) and respects a token budget. |
 | `src/rag/generation/prompt_builder.py` | Strict system prompt and user prompt: use only the evidence, never invent facts or identifiers, say when evidence is insufficient, cite sources. |
-| `src/rag/generation/llm_client.py` | `OllamaClient`: HTTP client for the local Ollama `/api/chat` (default model `llama3.2:latest`, temperature 0.2) using only the standard library. |
+| `src/rag/generation/llm_client.py` | `OllamaClient`: HTTP client for the local Ollama `/api/chat` (default model `llama3.2:latest`, temperature 0.2, context `num_ctx` 8192) using only the standard library. |
 | `src/rag/generation/response_generator.py` | Guard rails: never calls the LLM without evidence (returns an "insufficient information" answer), wraps errors, rejects empty answers. |
+| `src/rag/generation/verified_generator.py` | `VerifiedResponseGenerator`, used by `scripts/ask.py`: the LLM links each statement to one numbered sentence, the code checks it and shows the exact sentence as proof. One retry, then the witness's exact words are shown instead. |
+| `src/rag/generation/answer_checker.py` | The check itself, with fixed rules and no AI: times, dates, numbers, names, colours, negations and words taken from another sentence. |
 | `src/rag/pipeline/rag_pipeline.py` | `RAGPipeline.run()` (retrieval + memory + context) and `run_and_generate()` (+ LLM answer). |
 
 All of it is covered by unit tests with fake embedders, fake vector stores and a fake LLM
@@ -108,7 +114,9 @@ normalized-to-original offset mapping), `normalize_ws`, and the `DocumentChunk` 
 
 Decisions:
 - **Source**: the G2 database by default. G3 JSON exports are also supported (`--g3-json`) and
-  give identical chunks. `00_REFERENCE_JSON` is never read.
+  give identical chunks, plus the dates and times found by G3 in the metadata (`date_citee`, `heure`,
+  `heure_approximative`), where the temporal search looks for them. Use the official export
+  `data/processed/g3_nlp_final`. `00_REFERENCE_JSON` is never read.
 - **What is indexed**: declarations and answers. **Skipped**: the three questions (identical
   boilerplate in all 215 interviews) and answers flagged `doublon_de` (verbatim copy of the
   declaration; they would waste top-k slots).
@@ -125,18 +133,22 @@ Decisions:
 |---|---|
 | `embeddings.py` | `OllamaEmbeddingService` (semantic, default model `bge-m3`, via Ollama `/api/embed`) and `HashingEmbeddingService` (offline, lexical, for tests and as a fallback). Both expose `embed_query` and `embed_documents` and return normalized vectors. |
 | `vector_store.py` | `NumpyVectorStore`: exact cosine search, persistence, integrity checks. |
-| `index_builder.py` | `build_index` (create or synchronize the index) and `load_retriever` (open the index and return the existing `AdaptiveRetriever`). |
+| `index_builder.py` | `build_index` (create or synchronize the index), `expected_hashes` / `check_index` (is the index up to date?) and `load_retriever` (open the index and return the existing `AdaptiveRetriever`). |
 | `scripts/build_index.py` | Chunks -> embeddings -> index. |
 | `scripts/ask.py` | Question -> retriever -> memory -> context (-> LLM answer). |
+| `scripts/download_reranker.py` | Downloads the reranker once (590 MB). |
+| `scripts/evaluate_witnesses.py` | Measures the questions about a witness on `data/evaluation/questions_temoins_g4.json`. |
+| `scripts/evaluate_threshold.py` | Measures the similarity and reranker thresholds on `data/evaluation/questions_seuil_g4.json`. |
 
 Vector store guarantees:
-- Metadata **pre-filtering** by `id_dossier`, `id_entretien`, `id_passage` before ranking, so another
+- Metadata **pre-filtering** by `id_dossier`, `id_entretien`, `id_passage`, `id_personne` before ranking, so another
   dossier can never push the right testimony out of the top-k.
 - Scores are `max(0, cosine)` clipped to 1, as `VectorSearchHit` requires.
 - Deterministic order (ties broken by `chunk_id`).
 - The model name and vector dimension are saved with the index; loading or querying with another
   model is refused ("Rebuild the index").
-- Saved atomically (temporary directory, then swap). Files: `manifest.json`, `vectors.npy`, `chunks.jsonl`.
+- The build date (`updated_at`) and `max_chars` are saved too.
+- Saved atomically (temporary directory, then swap; the previous index is put back if the swap fails). Files: `manifest.json`, `vectors.npy`, `chunks.jsonl`.
 - With about 650 chunks, brute-force search is exact and instant; no vector database is needed.
 
 Index builder guarantees:
@@ -145,6 +157,10 @@ Index builder guarantees:
   refresh the stored record without re-embedding; chunks removed from the corpus are removed.
 - `--dossier` synchronizes one dossier and leaves the others untouched.
 - An embedding failure (for example Ollama stopped) happens before any write, so the existing index survives.
+- An empty input (wrong folder, unknown dossier) is refused and never erases the index.
+- `check_index` compares the index with the current interviews without embedding anything: missing, extra
+  and changed chunks (through `validate_index`), model, dimension, and also offsets or metadata that
+  changed while the text did not. `build_index.py --check` prints it, and `ask.py` uses it to warn.
 - It aborts if Part 1 reports errors, since a partial index would silently drop those chunks.
 
 ### G3 batch exporter (support task)
@@ -233,6 +249,7 @@ ollama pull bge-m3                       # embeddings
 
 # 6. G4: build the vector index, then try a question
 python scripts/build_index.py            # expected: chunks=645 (if no passage was split)
+python scripts/build_index.py --check    # is the index up to date? (Ollama not needed)
 python scripts/ask.py "Que dit le registre ?" --dossier CASE_001            # evidence only
 python scripts/ask.py "Que dit le registre ?" --dossier CASE_001 --generate # with the LLM answer
 
@@ -260,9 +277,14 @@ Notes:
 |---|---|
 | `Database not found` | Run `scripts/load_dataset.py` first. |
 | `Could not connect to Ollama` | Start Ollama (`ollama serve` or open the app). |
+| `Ollama did not answer within ... seconds` | The computer is slow for this question. Try again, or raise `timeout` in `OllamaConfig`. |
 | `HTTP 404 ... is the model pulled?` | `ollama pull bge-m3` or `ollama pull llama3.2`. |
 | `The index was built with model ..., not ...` | Rebuild: `python scripts/build_index.py --rebuild`. |
 | `No index in data/index/g4` | Run `scripts/build_index.py`. |
+| `the following arguments are required: --dossier` | Give the case to search, e.g. `--dossier CASE_001`. |
+| `CASE_xxx is not in the index` | Check the identifier, or run `scripts/build_index.py`. |
+| `WARNING: the interviews of ... changed since the index was built` | Run `scripts/build_index.py` (only the changes are embedded). |
+| `No chunks to index` | Wrong `--g3-json` folder or dossier. The index was not modified. |
 | `Modèle spaCy 'fr_core_news_sm' indisponible` | `pip install -r requirements.txt` again. |
 | `Aborted: fix the errors first` (build_index) | Read the printed per-interview errors; usually a data problem in G2/G3. |
 
@@ -275,8 +297,9 @@ Notes:
 | Inspect the chunks without indexing | `python scripts/build_chunks.py --preview 5` |
 | One dossier only | add `--dossier CASE_025` to `build_chunks.py`, `build_index.py`, `run_g3_batch.py`, `ask.py` |
 | Resume the G3 export | `python scripts/run_g3_batch.py --skip-existing` |
+| Check that the index is up to date | `python scripts/build_index.py --check` |
 | Rebuild the index from scratch | `python scripts/build_index.py --rebuild` |
-| Index from the G3 JSON files | `python scripts/build_index.py --g3-json data/processed/g3_nlp` |
+| Index from the G3 JSON files | `python scripts/build_index.py --g3-json data/processed/g3_nlp_final` |
 
 ---
 
@@ -284,7 +307,8 @@ Notes:
 
 Current limits: session memory lives in RAM only; questions are not indexed; semantic quality depends on
 the embedding model (`bge-m3` recommended, the hashing fallback is lexical); generation quality depends
-on `llama3.2`; there is no automatic evaluation against the ground truth yet.
+on `llama3.2` (its statements are checked, but a statement that uses only words of its sentence and
+twists the meaning can still pass, so read the proof shown under it); there is no automatic evaluation against the ground truth yet.
 
 Natural next steps that plug into the existing interfaces (none of these is implemented yet):
 - **Evaluation (G10)**: measure retrieval and answer quality against `00_REFERENCE_JSON`, for example
